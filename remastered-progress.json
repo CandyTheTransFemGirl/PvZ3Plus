@@ -1,11 +1,11 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 499,
+  "revision": 500,
   "level": 0,
   "stars": 0,
   "wins": 0,
   "losses": 0,
-  "coins": 1000,
+  "coins": 400,
   "wild": 25,
   "potion": 0,
   "wanted": null,
@@ -240,11 +240,10 @@
       "seen": false
     }
   },
-  "history": [],
-  "xp": {
-    "peashooter": 0,
-    "sunflower": 0
-  },
+  "history": [
+    "Upgraded Sunflower and Peashooter to level 2 for 600 coins and 50 Meteorite Shards."
+  ],
+  "xp": {},
   "upcomingUpdates": [],
   "plantPass": null,
   "plantPassRules": {
@@ -25246,7 +25245,7 @@
     "plantScaling": {
       "approved": true,
       "baseLevel": 1,
-      "maxLevel": 20,
+      "maxLevel": 10,
       "multiplierPerLevel": 1.15,
       "formula": "round(baseStat * 1.15 ** (level - 1))",
       "fields": [
@@ -25270,149 +25269,12 @@
       "requiredForSimulatedCombat": true
     },
     "mastery": {
-      "approved": true,
-      "unlockLevel": 20,
-      "eligibleTiers": [
-        1
-      ],
-      "additionalEligibleIds": [
-        "lightningreed",
-        "gatlingpea"
-      ],
-      "exclusive": true,
-      "inheritedThroughFusion": false,
-      "appliedAfterLevelScaling": true,
-      "forms": {
-        "peashooter": {
-          "damageMultiplier": 2,
-          "attackIntervalMultiplier": 0.7,
-          "everyFifthAttack": "Giant piercing pea"
-        },
-        "sunflower": {
-          "sunProductionMultiplier": 2,
-          "productionIntervalMultiplier": 0.75,
-          "everyFourthProduction": "Accelerates nearby plants"
-        },
-        "wallnut": {
-          "healthMultiplier": 3,
-          "healFraction": 0.02,
-          "healInterval": 5,
-          "fatalHitSurvivalOnce": true,
-          "restoreFraction": 0.25
-        },
-        "lightningreed": {
-          "damageMultiplier": 2,
-          "chainTargetsMultiplier": 2,
-          "everyFifthAttack": "Storm"
-        },
-        "gatlingpea": {
-          "damageMultiplier": 2.5,
-          "projectilesMultiplier": 2,
-          "everyFifthVolley": "Continuous-fire burst"
-        },
-        "bopchoy": {
-          "name": "Jade Fist",
-          "design": "Golden gloves and jade headband",
-          "healthMultiplier": 3,
-          "damageMultiplier": 4,
-          "attackIntervalMultiplier": 0.5,
-          "specialMechanic": "Every fifth attack strikes all zombies within two tiles, stunning for 3s."
-        },
-        "cabbagepult": {
-          "name": "Siege King",
-          "design": "Golden catapult leaves",
-          "damageMultiplier": 4,
-          "attackIntervalMultiplier": 0.6,
-          "specialMechanic": "Every fourth lob deals triple damage in a 3×3 area."
-        },
-        "iceberglettuce": {
-          "name": "Absolute Zero",
-          "design": "Golden frost crown",
-          "healthMultiplier": 3,
-          "damageMultiplier": 3,
-          "specialMechanic": "Freeze effects last twice as long; every fifth activation freezes its entire lane for 8s."
-        },
-        "limebomb": {
-          "name": "Citrus Cataclysm",
-          "design": "Golden rind and lime aura",
-          "damageMultiplier": 5,
-          "healthMultiplier": 3,
-          "specialMechanic": "Explosion covers a 5×5 area and leaves damaging citrus residue for 10s."
-        },
-        "potatomine": {
-          "name": "Seismic Titan",
-          "design": "Golden armour and crystal detonator",
-          "damageMultiplier": 5,
-          "healthMultiplier": 3,
-          "specialMechanic": "Arms in 1s; explosion covers 3×3 and triggers a second blast after 2s."
-        },
-        "spikeweed": {
-          "name": "Thorn Dominion",
-          "design": "Golden steel spikes",
-          "healthMultiplier": 4,
-          "damageMultiplier": 4,
-          "attackIntervalMultiplier": 0.5,
-          "specialMechanic": "Slows zombies on its tile by 50%; every fifth hit damages all zombies in its lane."
-        },
-        "sunshroom": {
-          "name": "Solar Monarch",
-          "design": "Golden mushroom cap and halo",
-          "healthMultiplier": 3,
-          "sunProductionMultiplier": 4,
-          "productionIntervalMultiplier": 0.5,
-          "specialMechanic": "Starts fully grown; every fifth production doubles nearby sun producers' next output."
-        },
-        "tanglekelp": {
-          "name": "Abyssal Sovereign",
-          "design": "Golden seaweed and teal crown",
-          "healthMultiplier": 4,
-          "damageMultiplier": 4,
-          "specialMechanic": "Grabs up to three targets per activation; survives its first three normally consumptive activations."
-        },
-        "umbrellaleaf": {
-          "name": "Celestial Canopy",
-          "design": "Golden canopy and emerald veins",
-          "healthMultiplier": 4,
-          "specialMechanic": "Protects a 5×5 area; reflects intercepted attacks and grants protected plants 50% damage reduction."
-        },
-        "zaptail": {
-          "name": "Thunder Monarch",
-          "design": "Golden tail and electric halo",
-          "healthMultiplier": 3,
-          "damageMultiplier": 4,
-          "attackIntervalMultiplier": 0.5,
-          "specialMechanic": "Every fifth attack chains across the entire lawn, stunning targets for 2s."
-        },
-        "cinderwood": {
-          "name": "Inferno Sovereign",
-          "design": "Golden bark and white-hot flame",
-          "healthMultiplier": 4,
-          "damageMultiplier": 4,
-          "specialMechanic": "Fire amplification is tripled; nearby attacking plants gain burning attacks."
-        },
-        "blover": {
-          "name": "Tempest Emperor",
-          "design": "Golden leaves and cyclone aura",
-          "healthMultiplier": 3,
-          "specialMechanic": "Blows away flying zombies across the lawn; pushes ground zombies three tiles back and slows them for 8s."
-        },
-        "aloevera": {
-          "name": "Immortal Bloom",
-          "design": "Golden aloe leaves and healing halo",
-          "healthMultiplier": 4,
-          "healingMultiplier": 5,
-          "specialMechanic": "Heals a 3×3 area; every fifth heal grants a shield equal to 50% of each target's maximum HP."
-        }
-      },
+      "approved": false,
+      "forms": {},
       "abilityMilestones": {
-        "5": "First native ability",
-        "10": "Second native ability",
-        "15": "Chosen native ability +55%",
-        "20": "Master Form for eligible plants"
-      },
-      "duplicateAbilityBonus": 0.15,
-      "improvedAbilityBonus": 0.55,
-      "requiredForSimulatedCombat": true
+        "5": "First native perk",
+        "10": "Second native perk"
+      }
     },
     "fusionRecipeOverrides": {
       "kernelcorn": [
@@ -25479,6 +25341,180 @@
     "customContent": false,
     "statsSource": "reference/decoded/36.0.95/unit-stats.json"
   },
-  "meteorShards": 100,
-  "meteorChunks": 35
+  "meteorShards": 50,
+  "meteorChunks": 35,
+  "upgradeCosts": {
+    "1": {
+      "2": {
+        "coins": 300,
+        "meteorShards": 25,
+        "meteorChunks": 0,
+        "seeds": 0
+      },
+      "3": {
+        "coins": 1000,
+        "meteorShards": 75,
+        "meteorChunks": 0,
+        "seeds": 0
+      },
+      "4": {
+        "coins": 2500,
+        "meteorShards": 200,
+        "meteorChunks": 0,
+        "seeds": 0
+      },
+      "5": {
+        "coins": 0,
+        "meteorShards": 0,
+        "meteorChunks": 0,
+        "seeds": 100
+      },
+      "6": {
+        "coins": 4000,
+        "meteorShards": 0,
+        "meteorChunks": 75,
+        "seeds": 0
+      },
+      "7": {
+        "coins": 7000,
+        "meteorShards": 0,
+        "meteorChunks": 100,
+        "seeds": 0
+      },
+      "8": {
+        "coins": 11000,
+        "meteorShards": 0,
+        "meteorChunks": 125,
+        "seeds": 0
+      },
+      "9": {
+        "coins": 17000,
+        "meteorShards": 0,
+        "meteorChunks": 155,
+        "seeds": 0
+      },
+      "10": {
+        "coins": 0,
+        "meteorShards": 0,
+        "meteorChunks": 0,
+        "seeds": 250
+      }
+    },
+    "2": {
+      "2": {
+        "coins": 500,
+        "meteorShards": 50,
+        "meteorChunks": 0,
+        "seeds": 0
+      },
+      "3": {
+        "coins": 1500,
+        "meteorShards": 150,
+        "meteorChunks": 0,
+        "seeds": 0
+      },
+      "4": {
+        "coins": 4000,
+        "meteorShards": 350,
+        "meteorChunks": 0,
+        "seeds": 0
+      },
+      "5": {
+        "coins": 0,
+        "meteorShards": 0,
+        "meteorChunks": 0,
+        "seeds": 200
+      },
+      "6": {
+        "coins": 6000,
+        "meteorShards": 0,
+        "meteorChunks": 95,
+        "seeds": 0
+      },
+      "7": {
+        "coins": 9000,
+        "meteorShards": 0,
+        "meteorChunks": 120,
+        "seeds": 0
+      },
+      "8": {
+        "coins": 14000,
+        "meteorShards": 0,
+        "meteorChunks": 150,
+        "seeds": 0
+      },
+      "9": {
+        "coins": 20000,
+        "meteorShards": 0,
+        "meteorChunks": 230,
+        "seeds": 0
+      },
+      "10": {
+        "coins": 0,
+        "meteorShards": 0,
+        "meteorChunks": 0,
+        "seeds": 500
+      }
+    },
+    "3": {
+      "2": {
+        "coins": 800,
+        "meteorShards": 100,
+        "meteorChunks": 0,
+        "seeds": 0
+      },
+      "3": {
+        "coins": 2000,
+        "meteorShards": 250,
+        "meteorChunks": 0,
+        "seeds": 0
+      },
+      "4": {
+        "coins": 5000,
+        "meteorShards": 700,
+        "meteorChunks": 0,
+        "seeds": 0
+      },
+      "5": {
+        "coins": 0,
+        "meteorShards": 0,
+        "meteorChunks": 0,
+        "seeds": 400
+      },
+      "6": {
+        "coins": 8000,
+        "meteorShards": 0,
+        "meteorChunks": 115,
+        "seeds": 0
+      },
+      "7": {
+        "coins": 12500,
+        "meteorShards": 0,
+        "meteorChunks": 145,
+        "seeds": 0
+      },
+      "8": {
+        "coins": 18000,
+        "meteorShards": 0,
+        "meteorChunks": 225,
+        "seeds": 0
+      },
+      "9": {
+        "coins": 24000,
+        "meteorShards": 0,
+        "meteorChunks": 340,
+        "seeds": 0
+      },
+      "10": {
+        "coins": 0,
+        "meteorShards": 0,
+        "meteorChunks": 0,
+        "seeds": 1000
+      }
+    }
+  },
+  "plantLevels": {
+    "peashooter": 2,
+    "sunflower": 2
+  }
 }
