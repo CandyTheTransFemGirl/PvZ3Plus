@@ -1,12 +1,12 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 512,
+  "revision": 513,
   "level": 0,
   "stars": 0,
   "wins": 0,
   "losses": 0,
   "coins": 400,
-  "wild": 25,
+  "wild": 0,
   "potion": 0,
   "wanted": null,
   "seeds": {},
@@ -36,7 +36,7 @@
       "seen": true
     },
     "wallnut": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "zaptail": {
@@ -241,7 +241,8 @@
     }
   },
   "history": [
-    "Upgraded Sunflower and Peashooter to level 2 for 600 coins and 50 Meteorite Shards."
+    "Upgraded Sunflower and Peashooter to level 2 for 600 coins and 50 Meteorite Shards.",
+    "Unlocked Wall-nut using 25 Wild Seeds."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -25733,6 +25734,7 @@
   },
   "plantLevels": {
     "peashooter": 2,
-    "sunflower": 2
+    "sunflower": 2,
+    "wallnut": 1
   }
 }
