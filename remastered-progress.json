@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 502,
+  "revision": 503,
   "level": 0,
   "stars": 0,
   "wins": 0,
@@ -244,7 +244,110 @@
     "Upgraded Sunflower and Peashooter to level 2 for 600 coins and 50 Meteorite Shards."
   ],
   "xp": {},
-  "upcomingUpdates": [],
+  "upcomingUpdates": [
+    {
+      "id": "contentupdate2",
+      "updateName": "Content Update 2",
+      "content": [
+        "Lily Pad",
+        "Yuzooka Tree",
+        "Burst Thistle",
+        "Plantern",
+        "Brieologist",
+        "Bungee Zombie"
+      ],
+      "plantCount": 10,
+      "zombieCount": 7,
+      "confirmed": true,
+      "releaseAt": "2026-12-03T21:00:00Z"
+    },
+    {
+      "id": "frostroot",
+      "content": [
+        "Frostroot",
+        "Snowy content",
+        "Frostroot Plant Pass",
+        "New plants",
+        "Swiss Stallion",
+        "Brain Freeze Basin",
+        "Snow stage zombies",
+        "Snow event"
+      ],
+      "zombie": "Swiss Stallion",
+      "previewOnly": true,
+      "confirmed": true,
+      "releaseAt": "2026-12-05T18:00:00Z"
+    },
+    {
+      "id": "dirtsheet20261222",
+      "updateName": "RC 1 — Sewer Expansion Update",
+      "content": [
+        "Key Lye Pie (featured plant)",
+        "Tire Zombie (featured zombie)",
+        "1 mystery plant",
+        "2 mystery Sewer zombies"
+      ],
+      "featuredPlant": "keylyepie",
+      "featuredZombie": "tirezombie",
+      "plantCount": 2,
+      "zombieCount": 3,
+      "version": "RC 1",
+      "phase": "Release Candidate",
+      "confirmed": true,
+      "releaseAt": "2026-12-22"
+    },
+    {
+      "id": "thunderchoy",
+      "zombie": "Strongman Zombie",
+      "content": [
+        "Thunder Choy",
+        "Strongman Zombie"
+      ],
+      "timezone": "Europe/London",
+      "version": "RC 2",
+      "phase": "Release Candidate",
+      "updateName": "RC 2 — Thunder Choy",
+      "confirmed": true,
+      "releaseAt": "2026-12-20T22:00:00Z"
+    },
+    {
+      "id": "cowbell",
+      "zombie": "Stealth Imp",
+      "content": [
+        "Cowbell",
+        "Stealth Imp",
+        "New stage",
+        "Alarm Bells",
+        "Slay Bells",
+        "Echo Pea",
+        "Clap Choy",
+        "Bass Bristle",
+        "Snapper-pult",
+        "Sonic-Shroom",
+        "Waveshooter",
+        "Sonic-pult",
+        "Boombox Wood"
+      ],
+      "timezone": "Europe/London",
+      "version": "RC 3",
+      "phase": "Release Candidate",
+      "updateName": "RC 3 — Cowbell",
+      "confirmed": true,
+      "releaseAt": "2027-01-12T20:00:00Z"
+    },
+    {
+      "id": "mystery20270205",
+      "content": [
+        "???"
+      ],
+      "version": "1.0",
+      "updateName": "Version 1.0 — The Big Update",
+      "exitsBeta": false,
+      "phase": "Full Release",
+      "confirmed": true,
+      "releaseAt": "2027-02-05T17:00:00Z"
+    }
+  ],
   "plantPass": null,
   "plantPassRules": {
     "featuredPlantUnlock": "pass-only while featured pass active",
@@ -294,23 +397,6 @@
     "secretAchievement": {
       "unlocked": false
     }
-  },
-  "plantExpansionUpdate": {
-    "trigger": "After Snow-Bellista Plant Pass ends",
-    "datePendingConfirmation": false,
-    "rename": {
-      "Aloe Vera": "Aloe"
-    },
-    "plants": [
-      "4-Leaf Blover",
-      "56-Leaf Blover",
-      "Inferno"
-    ],
-    "zombies": [
-      "Electrician"
-    ],
-    "additionalIssues": 2,
-    "confirmed": false
   },
   "mailboxRules": {
     "teaserLeadDays": [
@@ -25252,7 +25338,16 @@
     "temporaryAccessCounts": false
   },
   "gems": 100,
-  "releaseSchedule": {},
+  "releaseSchedule": {
+    "keylyepie": {
+      "updateLabel": "Sewer Expansion Update",
+      "confirmed": false
+    },
+    "tirezombie": {
+      "updateLabel": "Sewer Expansion Update",
+      "confirmed": false
+    }
+  },
   "adventureMaxLevel": null,
   "adventureIssues": [],
   "playerRoles": {
