@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 500,
+  "revision": 501,
   "level": 0,
   "stars": 0,
   "wins": 0,
@@ -6316,7 +6316,8 @@
             "sender": "PeaCake12",
             "body": "Interesting reference in upcomingUpdates.1.id: balancepatch1. This is file evidence, not an announcement.",
             "createdAt": "2026-11-28T13:01:04.486998Z",
-            "replyTo": null
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATAMINE_036710480F904F6D8FED0FDC54E86AEB"
           },
           {
             "id": "datamine-4f8c19c273fc44f7bd554caf03ecac2e",
@@ -6324,7 +6325,8 @@
             "sender": "CloudBean18",
             "body": "Anyone seen this? upcomingUpdates.9.id contains contentupdate4.",
             "createdAt": "2026-11-28T20:50:46.518600Z",
-            "replyTo": null
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATAMINE_4F8C19C273FC44F7BD554CAF03ECAC2E"
           },
           {
             "id": "datamine-300a98c82a7b4cb6bf5bd68bae5e090e",
@@ -6332,7 +6334,8 @@
             "sender": "CloudBean18",
             "body": "Found something in upcomingUpdates.4.id: dirtsheet20261222. Not sure what it means yet.",
             "createdAt": "2026-11-29T01:42:41.444435Z",
-            "replyTo": null
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATAMINE_300A98C82A7B4CB6BF5BD68BAE5E090E"
           },
           {
             "id": "datamine-36dbe83856bb444189459f40ea20f4f7",
@@ -6340,7 +6343,8 @@
             "sender": "PeaCake12",
             "body": "Interesting reference in upcomingUpdates.11.id: contentupdate6. This is file evidence, not an announcement.",
             "createdAt": "2026-11-29T09:28:17.314901Z",
-            "replyTo": null
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATAMINE_36DBE83856BB444189459F40EA20F4F7"
           },
           {
             "id": "datamine-0c80ba0dface419bace985eb8e1dd429",
@@ -6348,7 +6352,8 @@
             "sender": "PixelBee74",
             "body": "Found something in upcomingUpdates.10.id: contentupdate5. Not sure what it means yet.",
             "createdAt": "2026-11-29T18:06:11.673116Z",
-            "replyTo": null
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATAMINE_0C80BA0DFACE419BACE985EB8E1DD429"
           },
           {
             "id": "datamine-86924c5fb4c14616a0edda09504b4a96",
@@ -6356,7 +6361,8 @@
             "sender": "PeaCake12",
             "body": "Found something in upcomingUpdates.2.id: contentupdate2. Not sure what it means yet.",
             "createdAt": "2026-11-30T00:02:26.394293Z",
-            "replyTo": null
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATAMINE_86924C5FB4C14616A0EDDA09504B4A96"
           },
           {
             "id": "datamine-0046aa2f914f4258a656ac5dd2afc034",
@@ -6364,7 +6370,26 @@
             "sender": "PeaCake12",
             "body": "Found something in upcomingUpdates.0.releaseAt: 2026-11-26T16:30:00Z. Not sure what it means yet.",
             "createdAt": "2026-11-30T07:55:26.765380Z",
-            "replyTo": null
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATAMINE_0046AA2F914F4258A656AC5DD2AFC034"
+          },
+          {
+            "id": "data-push-17e6a0f327f50195de0ee379deeab67180f2cf79",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: remastered-progress.json. Checking what changed.",
+            "createdAt": "2026-11-30T21:17:56.352Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_17E6A0F327F50195DE0EE379DEEAB67180F2CF79"
+          },
+          {
+            "id": "data-push-0c95dc6b32d1050851a7f1525945713c0365d320",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-11-30T21:17:56.352Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_0C95DC6B32D1050851A7F1525945713C0365D320"
           }
         ],
         "typing": [],
@@ -6572,9 +6597,55 @@
             "3d2223c236755fea1a861a78c5e66a91a39c9ca6",
             "82155b41631eeecf9e189ce7e0ec3cf2e5ea3052",
             "459c0cf3c6c2472ca9633ace220aa8bddf52ede5",
-            "41ef49947737fa3fc8cdacc798d97d2e9a93fa58"
+            "41ef49947737fa3fc8cdacc798d97d2e9a93fa58",
+            "17e6a0f327f50195de0ee379deeab67180f2cf79",
+            "0c95dc6b32d1050851a7f1525945713c0365d320",
+            "ce7363202735dd413a9c450fe9a7f49ec620ca0f",
+            "d15f6dbe50abafc00f2243470477a6939449976a",
+            "7d78063755ac2e1d6af4229bcab6773cea164968"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "17e6a0f327f50195de0ee379deeab67180f2cf79",
+              "at": "2026-11-30T21:11:40Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "0c95dc6b32d1050851a7f1525945713c0365d320",
+              "at": "2026-11-30T21:11:47Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "ce7363202735dd413a9c450fe9a7f49ec620ca0f",
+              "at": "2026-11-30T21:13:09Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "d15f6dbe50abafc00f2243470477a6939449976a",
+              "at": "2026-11-30T21:13:12Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "7d78063755ac2e1d6af4229bcab6773cea164968",
+              "at": "2026-11-30T21:16:50Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
