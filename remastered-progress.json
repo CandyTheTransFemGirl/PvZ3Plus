@@ -1,12 +1,12 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 498,
+  "revision": 499,
   "level": 0,
   "stars": 0,
   "wins": 0,
   "losses": 0,
-  "coins": 0,
-  "wild": 0,
+  "coins": 1000,
+  "wild": 25,
   "potion": 0,
   "wanted": null,
   "seeds": {},
@@ -25222,7 +25222,7 @@
     "requiresOwnedFusionIngredients": true,
     "temporaryAccessCounts": false
   },
-  "gems": 0,
+  "gems": 100,
   "releaseSchedule": {},
   "adventureMaxLevel": null,
   "adventureIssues": [],
@@ -25478,5 +25478,7 @@
     "nextLevel": 1,
     "customContent": false,
     "statsSource": "reference/decoded/36.0.95/unit-stats.json"
-  }
+  },
+  "meteorShards": 100,
+  "meteorChunks": 35
 }
