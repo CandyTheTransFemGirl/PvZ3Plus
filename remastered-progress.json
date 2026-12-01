@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 595,
+  "revision": 596,
   "level": 5,
   "stars": 15,
   "wins": 5,
@@ -7406,6 +7406,24 @@
             "createdAt": "2026-12-01T05:28:09.769Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATA_PUSH_FA6B75B04139F7B55F631D52D41C8D703DD69FE1"
+          },
+          {
+            "id": "data-push-ee7df46ab248a0c89823ad9946eb3d5ccc82b577",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: animations.json. Checking what changed.",
+            "createdAt": "2026-12-01T05:42:37.667Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_EE7DF46AB248A0C89823AD9946EB3D5CCC82B577"
+          },
+          {
+            "id": "data-push-473175dbbb41fea410a838862bd73c59333bbe22",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-12-01T05:42:37.668Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_473175DBBB41FEA410A838862BD73C59333BBE22"
           }
         ],
         "typing": [],
@@ -7661,9 +7679,37 @@
             "43abfdf4eab4d24c1d288f9d0453af01b30674ff",
             "47833ea6f00680cdbff59fa3aba28fe204050f9e",
             "48acc1cec15b9b5b56612822609c91198a59debe",
-            "fa6b75b04139f7b55f631d52d41c8d703dd69fe1"
+            "fa6b75b04139f7b55f631d52d41c8d703dd69fe1",
+            "ee7df46ab248a0c89823ad9946eb3d5ccc82b577",
+            "473175dbbb41fea410a838862bd73c59333bbe22",
+            "66b9eed8aed9ce0757e505012ccd850ffc96af05"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "ee7df46ab248a0c89823ad9946eb3d5ccc82b577",
+              "at": "2026-12-01T05:33:55Z",
+              "files": [
+                "animations.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "473175dbbb41fea410a838862bd73c59333bbe22",
+              "at": "2026-12-01T05:35:25Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "66b9eed8aed9ce0757e505012ccd850ffc96af05",
+              "at": "2026-12-01T05:42:23Z",
+              "files": [
+                "animations.json"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
