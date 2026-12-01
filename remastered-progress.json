@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 616,
+  "revision": 617,
   "level": 6,
   "stars": 16,
   "wins": 6,
@@ -231,7 +231,7 @@
     "Welcome gift claimed 2026-12-01: 100 Wild Seeds, 300 Meteorite Shards, 50 Meteorite Chunks, 750 coins, 100 gems, 1 level-5 Dust.",
     "Unlocked Twin Sunflower and Devastater for 50 Wild Seeds each. Consumed the welcome gift Level 5 Dust on Twin Sunflower (level 1 to 5). Upgraded Devastater to level 2 for 500 coins and 50 Meteorite Shards.",
     "Adventure Level 5 simulated attempt: defeat at 163.7s, 24 of 41 scheduled zombies defeated, 1953 sun remaining, lawnmower spent. Simulation outcomes count toward persistent playthrough progress.",
-    "Adventure Level 5 simulated retry: victory, corrected ending. At 377.7s the final mower knocked tutorial Es-Garg-ot back to its starting position without damage. Continued from the previous simulated state using conservative remaining HP of 68; planted level 2 Peashooter in lane 3 column 7 for 100 sun at 378s. Three shots (23 damage each) finished boss by approximately 381.5s using prior simulation timing. All 41 scheduled zombies defeated, at least 1635 sun remaining, one star and existing rewards retained. Advanced to Level 6."
+    "Adventure Level 5 corrected full replay: victory at 256.7s, all 41 scheduled zombies defeated, 1575 sun remaining, 12 non-mine plants lost, 1/1 mower charge retained. Tutorial Es-Garg-ot received 50% neutral damage and 300% explosive damage; final Bamboo Shoots hit dealt 510 damage. Five Twin Sunflowers, seven Bamboo Shoots and three Peashooters survived. Existing one star and rewards retained; Level 6 unlocked. Approximate simulation, damage rounding and exact score unverified."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -26756,6 +26756,28 @@
         "Trout-house",
         "tutorial variants"
       ]
+    },
+    "esgargotDamageMatchups": {
+      "source": "reference/combat-complete/CombatDatabase/DamageTypes/value.json",
+      "damageTypeId": 18,
+      "appliesTo": [
+        "esgargot",
+        "esgargotftue",
+        "esgargotftuea",
+        "esgargotftuec",
+        "esgargotobstacle"
+      ],
+      "multipliers": {
+        "neutral": 0.5,
+        "cold": 0.5,
+        "electric": 0.5,
+        "acidic": 0.5,
+        "sonic": 0.5,
+        "explosive": 3,
+        "fire": 1
+      },
+      "fireProvisional": true,
+      "roundingUnverified": true
     }
   },
   "bugReports": [],
