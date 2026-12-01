@@ -1,12 +1,12 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 557,
-  "level": 2,
-  "stars": 6,
-  "wins": 2,
+  "revision": 558,
+  "level": 3,
+  "stars": 9,
+  "wins": 3,
   "losses": 1,
   "coins": 100,
-  "wild": 10,
+  "wild": 15,
   "potion": 0,
   "wanted": null,
   "seeds": {
@@ -15,7 +15,7 @@
   "records": {
     "cabbagepult": {
       "owned": true,
-      "seen": false
+      "seen": true
     },
     "iceberglettuce": {
       "owned": false,
@@ -39,7 +39,7 @@
     },
     "wallnut": {
       "owned": true,
-      "seen": false
+      "seen": true
     },
     "zaptail": {
       "owned": false,
@@ -70,7 +70,7 @@
       "seen": false
     },
     "slingpea": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "snowpea": {
@@ -99,7 +99,7 @@
     },
     "balloonzombie": {
       "owned": false,
-      "seen": false
+      "seen": true
     },
     "browncoat": {
       "owned": false,
@@ -220,7 +220,8 @@
     "T1 Adventure Tutorial: simulated victory, 3 stars, 4 zombies defeated, no plants lost. Earned 5 Wild Seeds, 25 Wall-nut seeds (duplicate), Tall-nut and Peanut. Earlier invalid attempts excluded.",
     "Upgraded Wall-nut to level 2 for 300 coins and 25 Meteorite Shards.",
     "T2 attempt 1: simulated defeat at 98.1s, 8/9 zombies defeated.",
-    "T2 attempt 2: simulated victory at 74.25s, 3 stars, 6318 points, 9/9 zombies defeated, no plants lost. Earned 5 Wild Seeds and unlocked Cabbage-pult and Slaw Slinger."
+    "T2 attempt 2: simulated victory at 74.25s, 3 stars, 6318 points, 9/9 zombies defeated, no plants lost. Earned 5 Wild Seeds and unlocked Cabbage-pult and Slaw Slinger.",
+    "T3: simulated victory at 73.05s, 3 stars, 6643 points, 9/9 zombies defeated, no plants lost. Earned 5 Wild Seeds and unlocked Sling-pea."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -26379,7 +26380,8 @@
     "tallnut": 1,
     "peanut": 1,
     "cabbagepult": 1,
-    "slawslinger": 1
+    "slawslinger": 1,
+    "slingpea": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
