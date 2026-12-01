@@ -1,0 +1,58 @@
+name: Inspect combat scaling
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/inspect-combat-scaling.yml'
+permissions:
+  contents: write
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract scaling records
+        run: |
+          python - <<'PY'
+          import json,re,pathlib
+          src=pathlib.Path('reference/decoded/36.0.95')
+          out=pathlib.Path('reference/scaling-inspection')
+          out.mkdir(parents=True,exist_ok=True)
+          pattern=re.compile(r'level|scal|multiplier|upgrad|modifier|loadingtime|attackcooldown|sunbonus',re.I)
+          ids={'1574343753','767410389'}
+          summary={}
+          for f in src.glob('*.json'):
+              if f.name not in ['CombatDatabase.json','PerksAndHazardsConfig.json','AlmanacConfig.json','BoardMechanicsDatabase.json']: continue
+              data=json.loads(f.read_text())
+              matches=[]
+              keys={}
+              def walk(x,path):
+                  if isinstance(x,dict):
+                      for k,v in x.items():
+                          p=path+[k]
+                          if pattern.search(k):
+                              rec=keys.setdefault(k,{'count':0,'examples':[]})
+                              rec['count']+=1
+                              if len(rec['examples'])<3: rec['examples'].append({'path':p,'value':v if len(json.dumps(v))<1500 else str(type(v))})
+                          if str(v) in ids if isinstance(v,(str,int)) else False:
+                              if len(json.dumps(x))<10000: matches.append({'path':path,'record':x})
+                          if isinstance(v,str) and 'bambooshoots' in v.lower():
+                              if len(json.dumps(x))<30000: matches.append({'path':path,'record':x})
+                          walk(v,p)
+                  elif isinstance(x,list):
+                      for i,v in enumerate(x): walk(v,path+[i])
+              walk(data,[])
+              summary[f.name]={'rootKeys':list(data) if isinstance(data,dict) else [],'matchedKeys':list(keys),'records':len(matches)}
+              (out/(f.stem+'-keys.json')).write_text(json.dumps(keys,indent=2))
+              for i in range(0,len(matches),10):
+                  (out/(f.stem+'-records-'+str(i//10)+'.json')).write_text(json.dumps(matches[i:i+10],indent=2))
+          (out/'summary.json').write_text(json.dumps(summary,indent=2))
+          print(json.dumps(summary,indent=2))
+          PY
+      - name: Commit inspection
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add reference/scaling-inspection
+          git diff --cached --quiet || git commit -m "Export combat scaling inspection"
+          git push
