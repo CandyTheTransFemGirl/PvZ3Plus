@@ -1,0 +1,67 @@
+name: Audit zombie defenses
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/audit-zombie-defenses.yml'
+      - 'reference/decoded/36.0.95/CombatDatabase.json'
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Export defense reference
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path('reference/combat-complete')
+          def load(path):
+              return json.loads((root/path).read_text())
+          def records(path):
+              return [load(x['path']) for x in load(path+'/index.json')]
+          units=records('CombatDatabase/Units')
+          abilities={a['Id']:a for a in records('CombatDatabase/Abilities')}
+          almanac=load('AlmanacConfig/Zombies/index.json')
+          damage=load('CombatDatabase/DamageTypes/value.json')
+          states=load('CombatDatabase/StateInteractionConfig/value.json')
+          types={x['Id']:x for x in damage['DamageTypes']}
+          rows=[]
+          for u in units:
+              if u.get('Faction',{}).get('name')!='Zombies':
+                  continue
+              key=u.get('LookupKey',u.get('Alias'))
+              dt=u.get('DamageTypeId')
+              multipliers={}
+              for a in types.values():
+                  if not a['Name'].startswith('plant_'):
+                      continue
+                  match=next((m for m in a.get('DamageTypeMatchups',[]) if m['Id']==dt),None)
+                  factor=1
+                  if match:
+                      kind=match['Matchup']['name']
+                      factor=match.get('PercentModifierOverride',damage.get('StrongAgainstPercentModifier',100) if kind=='Strong' else damage.get('WeakAgainstPercentModifier',100) if kind=='Weak' else 100)/100
+                  multipliers[a['Name']]=factor
+              ids={a['Id'] for b in u.get('Behaviors',[]) for a in b.get('Abilities',[])}
+              rows.append(dict(key=key,name=u.get('Name'),id=u['Id'],almanac=any(a['Alias']==key for a in almanac),damageTypeId=dt,damageType=types.get(dt,{}).get('Name'),multipliers=multipliers,attributes=u.get('Attributes',[]),tags=u.get('Tags',[]),stats={a['key']:a['value'] for a in u.get('CustomData',[]) if any(k in a['key'].lower() for k in ('health','armor','resist','block','shield'))},abilityIds=sorted(ids),abilityNames=[abilities[i].get('Name') for i in sorted(ids) if i in abilities]))
+          out=Path('reference/zombie-defense-audit')
+          out.mkdir(parents=True,exist_ok=True)
+          def write(name,obj):
+              (out/name).write_text(json.dumps(obj,indent=2,ensure_ascii=False)+'\n')
+          write('summary.json',{'zombieUnitCount':len(rows),'almanacCount':len(almanac),'almanacAliases':[a['Alias'] for a in almanac],'unmatchedAlmanacAliases':[a['Alias'] for a in almanac if not any(r['key']==a['Alias'] for r in rows)],'units':[{k:r[k] for k in ('key','name','id','almanac','damageTypeId','damageType','multipliers','attributes')} for r in rows],'notes':['Multipliers are derived from explicit damage type configuration; missing matchups default to 1 provisionally. Runtime rounding unverified. Almanac entries may use spawner aliases; availability is not inferred from unit presence.']})
+          write('damage-types.json',damage)
+          write('state-interactions.json',states)
+          for r in rows:
+              write(str(r['id'])+'.json',dict(r,abilities=[abilities[i] for i in r['abilityIds'] if i in abilities]))
+          PY
+      - name: Commit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reference/zombie-defense-audit
+          if ! git diff --cached --quiet; then
+            git commit -m "Export zombie defense audit"
+            git push
+          fi
