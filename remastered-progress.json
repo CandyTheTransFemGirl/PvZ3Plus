@@ -1,12 +1,12 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 558,
-  "level": 3,
-  "stars": 9,
-  "wins": 3,
+  "revision": 559,
+  "level": 4,
+  "stars": 12,
+  "wins": 4,
   "losses": 1,
   "coins": 100,
-  "wild": 15,
+  "wild": 20,
   "potion": 0,
   "wanted": null,
   "seeds": {
@@ -26,7 +26,7 @@
       "seen": true
     },
     "potatomine": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "spikeweed": {
@@ -46,7 +46,7 @@
       "seen": false
     },
     "bambooshoots": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "devastater": {
@@ -221,7 +221,8 @@
     "Upgraded Wall-nut to level 2 for 300 coins and 25 Meteorite Shards.",
     "T2 attempt 1: simulated defeat at 98.1s, 8/9 zombies defeated.",
     "T2 attempt 2: simulated victory at 74.25s, 3 stars, 6318 points, 9/9 zombies defeated, no plants lost. Earned 5 Wild Seeds and unlocked Cabbage-pult and Slaw Slinger.",
-    "T3: simulated victory at 73.05s, 3 stars, 6643 points, 9/9 zombies defeated, no plants lost. Earned 5 Wild Seeds and unlocked Sling-pea."
+    "T3: simulated victory at 73.05s, 3 stars, 6643 points, 9/9 zombies defeated, no plants lost. Earned 5 Wild Seeds and unlocked Sling-pea.",
+    "T4: simulated victory at 74.6s, 3 stars, 7397 points, 11/11 zombies defeated, 1 scripted obstacle treated as stationary and destroyed, no plants lost. Earned 5 Wild Seeds and unlocked Potato Mine and Bamboo Shoots."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -26381,7 +26382,9 @@
     "peanut": 1,
     "cabbagepult": 1,
     "slawslinger": 1,
-    "slingpea": 1
+    "slingpea": 1,
+    "potatomine": 1,
+    "bambooshoots": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
