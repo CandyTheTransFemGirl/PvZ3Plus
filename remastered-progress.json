@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 529,
+  "revision": 530,
   "level": 0,
   "stars": 0,
   "wins": 0,
@@ -249,7 +249,11 @@
       "zombie": "Swiss Stallion",
       "previewOnly": true,
       "confirmed": true,
-      "releaseAt": "2026-12-05T18:00:00Z"
+      "releaseAt": "2026-12-12T18:00:00Z",
+      "previewAt": "2026-12-05T18:00:00Z",
+      "passStartAt": "2026-12-12T18:00:00Z",
+      "plantObtainableAt": "2026-12-12T18:00:00Z",
+      "zombieEncounterableAt": "2026-12-12T18:00:00Z"
     },
     {
       "id": "dirtsheet20261222",
@@ -267,7 +271,7 @@
       "version": "RC 1",
       "phase": "Release Candidate",
       "confirmed": true,
-      "releaseAt": "2026-12-22"
+      "releaseAt": "2026-12-22T22:00:00Z"
     },
     {
       "id": "thunderchoy",
@@ -281,14 +285,18 @@
       "phase": "Release Candidate",
       "updateName": "RC 2 — Thunder Choy",
       "confirmed": true,
-      "releaseAt": "2026-12-20T22:00:00Z"
+      "releaseAt": "2026-12-27T22:00:00Z",
+      "previewAt": "2026-12-20T22:00:00Z",
+      "passStartAt": "2026-12-27T22:00:00Z",
+      "plantObtainableAt": "2026-12-27T22:00:00Z",
+      "zombieEncounterableAt": "2026-12-27T22:00:00Z",
+      "previewOnly": true
     },
     {
       "id": "cowbell",
-      "zombie": "Stealth Imp",
       "content": [
         "Cowbell",
-        "Stealth Imp",
+        "Unrevealed stealthy zombie",
         "New stage",
         "Alarm Bells",
         "Slay Bells",
@@ -25570,6 +25578,20 @@
     "balloonatic": {
       "releaseAt": "2026-11-25T19:00:00Z",
       "updateLabel": "Snow-Bellista update"
+    },
+    "frostroot": {
+      "previewAt": "2026-12-05T18:00:00Z",
+      "releaseAt": "2026-12-12T18:00:00Z",
+      "passStartAt": "2026-12-12T18:00:00Z",
+      "plantObtainableAt": "2026-12-12T18:00:00Z",
+      "group": "Upcoming"
+    },
+    "thunderchoy": {
+      "previewAt": "2026-12-20T22:00:00Z",
+      "releaseAt": "2026-12-27T22:00:00Z",
+      "passStartAt": "2026-12-27T22:00:00Z",
+      "plantObtainableAt": "2026-12-27T22:00:00Z",
+      "group": "Tier 3"
     }
   },
   "adventureMaxLevel": null,
@@ -25894,6 +25916,10 @@
     "previewMinutes": 5,
     "hideUndated": true,
     "plantAvailability": "release-or-pass-start",
-    "zombieEncounterableBeforeRelease": false
+    "zombieEncounterableBeforeRelease": false,
+    "explicitPreviewOverridesDefault": true
+  },
+  "plantExpansionUpdate": {
+    "releaseAt": "2026-12-08T17:00:00Z"
   }
 }
