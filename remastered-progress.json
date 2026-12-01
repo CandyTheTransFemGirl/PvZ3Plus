@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 526,
+  "revision": 527,
   "level": 0,
   "stars": 0,
   "wins": 0,
@@ -6663,6 +6663,24 @@
             "createdAt": "2026-11-30T21:57:04.050Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATA_PUSH_E50B9377AF354604660E1658C51081C6DCA58B8F"
+          },
+          {
+            "id": "data-push-fbfbb41491c23d359aeb37ef4b78338e36887940",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: remastered-progress.json. Checking what changed.",
+            "createdAt": "2026-12-01T02:15:07.530Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_FBFBB41491C23D359AEB37EF4B78338E36887940"
+          },
+          {
+            "id": "data-push-4edc89416f73df7b63aa7515aac387ecada800d6",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-12-01T02:15:07.532Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_4EDC89416F73DF7B63AA7515AAC387ECADA800D6"
           }
         ],
         "typing": [],
@@ -6884,9 +6902,28 @@
             "d71473b30db4b93bf163d7af5dd0df44af619f69",
             "685696de5d4e5b9173226a44bf51a3e1f861ef64",
             "e50b9377af354604660e1658c51081c6dca58b8f",
-            "b69e92fcda60b261d649bdc71942983a3ed8795a"
+            "b69e92fcda60b261d649bdc71942983a3ed8795a",
+            "fbfbb41491c23d359aeb37ef4b78338e36887940",
+            "4edc89416f73df7b63aa7515aac387ecada800d6"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "fbfbb41491c23d359aeb37ef4b78338e36887940",
+              "at": "2026-11-30T22:00:24Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "4edc89416f73df7b63aa7515aac387ecada800d6",
+              "at": "2026-11-30T22:00:28Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
