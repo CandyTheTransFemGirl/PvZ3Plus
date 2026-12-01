@@ -1,0 +1,51 @@
+name: Export Adventure lawn layouts
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/export-adventure-layouts.yml'
+      - 'reference/decoded/36.0.95/LevelLayoutDatabase.json'
+permissions:
+  contents: write
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Export exact layouts
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          data=json.loads(Path('reference/decoded/36.0.95/LevelLayoutDatabase.json').read_text())
+          out=Path('LevelRef/layouts')
+          out.mkdir(parents=True,exist_ok=True)
+          for collection in ['LevelLayouts','UnitLayouts']:
+              folder=out/collection
+              folder.mkdir(exist_ok=True)
+              seen=set()
+              for index,record in enumerate(data[collection]):
+                  ident=record.get('Id',0)
+                  name=str(ident)+'.json'
+                  if name in seen:
+                      name=str(ident)+'_index_'+str(index)+'.json'
+                  seen.add(name)
+                  p=folder/name
+                  p.write_text(json.dumps(record,indent=2)+'\n')
+                  assert json.loads(p.read_text())==record
+              print(collection,len(seen))
+          matches=[r for r in data['LevelLayouts'] if r.get('Id',0)==14]
+          print('Layout 14:',json.dumps(matches,indent=2))
+          assert len(matches)==1
+          PY
+      - name: Commit layouts
+        run: |
+          git config user.name "PvZ3 Remastered Layout Exporter"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add LevelRef/layouts/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Export original lawn layouts by ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
