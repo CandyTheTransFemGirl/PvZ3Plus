@@ -1,0 +1,68 @@
+name: Inspect decoded adventure data
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/inspect-adventure-data.yml'
+permissions:
+  contents: write
+concurrency:
+  group: adventure-data-inspection
+  cancel-in-progress: false
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Inspect original JSON and export evidence
+        run: |
+          python - <<'PY'
+          import json, re, hashlib, collections
+          from pathlib import Path
+          root=Path('reference/decoded/36.0.95')
+          out=Path('LevelRef')
+          out.mkdir(exist_ok=True)
+          report={}
+          for filename in ['PvZ3PlusLevels.json','LevelLayoutDatabase.json']:
+              raw=(root/filename).read_bytes()
+              data=json.loads(raw)
+              counts=collections.Counter()
+              ids=set()
+              samples={}
+              arrays=[]
+              def walk(obj,path='$'):
+                  if isinstance(obj,dict):
+                      for k,v in obj.items():
+                          counts[k]+=1
+                          if k not in samples and isinstance(v,(str,int,float,bool,type(None))):
+                              samples[k]=str(v)[:200]
+                          walk(v,path+'.'+k)
+                  elif isinstance(obj,list):
+                      arrays.append({'path':path,'count':len(obj),'first_item_keys':list(obj[0])[:40] if obj and isinstance(obj[0],dict) else []})
+                      for x in obj:
+                          walk(x,path+'[]')
+                  elif isinstance(obj,str):
+                      ids.update(re.findall(r'Arc\d+_Issue_\d+_Level\d+[A-Za-z0-9_]*',obj,re.I))
+              walk(data)
+              arrays.sort(key=lambda x:x['count'],reverse=True)
+              def preview(o,depth=0):
+                  if depth>5:return '<nested>'
+                  if isinstance(o,dict):return {k:preview(v,depth+1) for k,v in list(o.items())[:20]}
+                  if isinstance(o,list):return [preview(x,depth+1) for x in o[:2]]
+                  return o[:250] if isinstance(o,str) else o
+              report[filename]={'bytes':len(raw),'sha256':hashlib.sha256(raw).hexdigest(),'root_type':type(data).__name__,'root_keys':list(data)[:100] if isinstance(data,dict) else [],'root_count':len(data) if isinstance(data,(dict,list)) else None,'largest_arrays':arrays[:20],'field_counts':dict(counts.most_common(100)),'scalar_examples':samples,'adventure_id_count':len(ids),'adventure_ids_first_30':sorted(ids)[:30],'sample':preview(data)}
+              (out/(filename+'.sample.json')).write_text(json.dumps(preview(data),indent=2)+'\n')
+          (out/'adventure-inspection.json').write_text(json.dumps(report,indent=2)+'\n')
+          print(json.dumps({k:{a:v[a] for a in ['root_type','root_keys','root_count','adventure_id_count','adventure_ids_first_30','largest_arrays']} for k,v in report.items()},indent=2))
+          PY
+      - name: Commit inspection results
+        run: |
+          git config user.name "PvZ3 Remastered Data Inspector"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add LevelRef/adventure-inspection.json LevelRef/*.sample.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Export decoded adventure database inspection"
+          git pull --rebase origin main
+          git push origin HEAD:main
