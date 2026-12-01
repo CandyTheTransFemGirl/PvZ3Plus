@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 553,
+  "revision": 554,
   "level": 1,
   "stars": 3,
   "wins": 1,
@@ -7098,6 +7098,15 @@
             "createdAt": "2026-12-01T04:07:41.743Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATA_PUSH_C1A9F2C176212D9B4F278F4651895FBBC2D6477F"
+          },
+          {
+            "id": "data-push-342d5e33ee60dd9e6d5f1676d6f98aa829585716",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: remastered-progress.json. Checking what changed.",
+            "createdAt": "2026-12-01T04:08:56.207Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_342D5E33EE60DD9E6D5F1676D6F98AA829585716"
           }
         ],
         "typing": [],
@@ -7337,9 +7346,19 @@
             "f093024a8b3aaf13635465e8a70130ad20b61d00",
             "d16df7a9f5e8ea0668c2735bbb67c5b00f19c793",
             "c8d4cd24dfc759d559d103d9509ee921827689d8",
-            "c1a9f2c176212d9b4f278f4651895fbbc2d6477f"
+            "c1a9f2c176212d9b4f278f4651895fbbc2d6477f",
+            "342d5e33ee60dd9e6d5f1676d6f98aa829585716"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "342d5e33ee60dd9e6d5f1676d6f98aa829585716",
+              "at": "2026-12-01T04:08:42Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
