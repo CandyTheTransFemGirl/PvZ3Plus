@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 539,
+  "revision": 540,
   "level": 0,
   "stars": 0,
   "wins": 0,
@@ -6779,6 +6779,15 @@
             "createdAt": "2026-12-01T02:56:39.542Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATAMINE_LIVE_CANDY_1796093799539_Y3ZCUWNXQWC"
+          },
+          {
+            "id": "data-push-af0b5f214bce16381cb61d442a214614dc1e6904",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-12-01T02:58:38.479Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_AF0B5F214BCE16381CB61D442A214614DC1E6904"
           }
         ],
         "typing": [],
@@ -7010,9 +7019,19 @@
             "16f0bb183dbd7ad93cfb3ac526071672c2624f89",
             "e16dddb7133ec7f823a99a5ba983f595b6ff44b6",
             "d93660a92423703d58594af2b3c9bc0c73a3330f",
-            "e92271781bdafc816e646477690806d34f009fc0"
+            "e92271781bdafc816e646477690806d34f009fc0",
+            "af0b5f214bce16381cb61d442a214614dc1e6904"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "af0b5f214bce16381cb61d442a214614dc1e6904",
+              "at": "2026-12-01T02:57:59Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            }
+          ]
         },
         "activeInvestigation": {
           "id": "datamine-live-candy-1796093799539-y3zcuwnxqwc",
