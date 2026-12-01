@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 528,
+  "revision": 529,
   "level": 0,
   "stars": 0,
   "wins": 0,
@@ -25889,5 +25889,11 @@
     "peashooter": 2,
     "sunflower": 2,
     "wallnut": 1
+  },
+  "releaseRules": {
+    "previewMinutes": 5,
+    "hideUndated": true,
+    "plantAvailability": "release-or-pass-start",
+    "zombieEncounterableBeforeRelease": false
   }
 }
