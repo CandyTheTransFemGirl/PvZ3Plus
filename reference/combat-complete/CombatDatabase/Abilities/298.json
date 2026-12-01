@@ -1,0 +1,108 @@
+{
+  "Id": 1904820185,
+  "Name": "Zombie_BuzzBox_Reset",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 881915032,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "DistanceFromHouse": {
+          "DistanceFromHouseInCentigrids": 600,
+          "Comparison": {
+            "number": 1,
+            "name": "ComparisonGreaterOrEqual"
+          }
+        }
+      }
+    ],
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ChangeMovementSpeed": {
+                      "SpeedXInCentigridsPerSec": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ChangeBehaviorState": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "Id": 244415520,
+  "Name": "Plant_TrapUnits_DestroyOnContact",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 9999,
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            1,
+            8
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 1599588387
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      100900256,
+      11
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 7,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "DestroySelf": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

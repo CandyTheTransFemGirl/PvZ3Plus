@@ -1,0 +1,232 @@
+{
+  "Id": 676966844,
+  "Name": "Obstacle_SlimyRain_ApplySlimed ",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 7,
+      "name": "PlantsAndZombies"
+    },
+    "MaxTargets": 9999,
+    "TargetCriteria": [
+      {
+        "StatComparison": {
+          "StatType": {
+            "number": 74,
+            "name": "SlimedStat"
+          },
+          "Comparison": {
+            "number": 2,
+            "name": "ComparisonLessThanOrEqual"
+          },
+          "StatValue": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      {
+        "Tags": {
+          "Tags": [
+            1467617585,
+            2051430947,
+            826077481,
+            356470628,
+            27,
+            298390607
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      0,
+      5,
+      1,
+      1467741446,
+      2104739275,
+      2100635465
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 673835732,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      356470628,
+                      29
+                    ],
+                    "EvaluationType": {
+                      "number": 2,
+                      "name": "MustNotHaveAnyOf"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 74,
+                            "name": "SlimedStat"
+                          },
+                          "Value": {
+                            "Base": 1,
+                            "ScaledValue": {}
+                          },
+                          "ReplaceSelf": true
+                        }
+                      ],
+                      "Duration": {
+                        "Permanent": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyDamageType": {
+                      "DamageTypeId": 1485690251
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 6,
+              "name": "Zombies"
+            },
+            "MaxTargets": 9999,
+            "TargetCriteria": [
+              {
+                "StatComparison": {
+                  "StatType": {
+                    "number": 74,
+                    "name": "SlimedStat"
+                  },
+                  "Comparison": {
+                    "number": 1,
+                    "name": "ComparisonGreaterOrEqual"
+                  },
+                  "StatValue": {
+                    "Base": 1,
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            ],
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            },
+            "Tags": [
+              0,
+              5,
+              1467741446,
+              2104739275,
+              1073628375,
+              2100635465
+            ]
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

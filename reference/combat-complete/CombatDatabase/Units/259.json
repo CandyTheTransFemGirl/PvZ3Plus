@@ -1,0 +1,184 @@
+{
+  "Id": 412675226,
+  "Name": "Lifeguard Garg",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_zombie_lifeguardgarg",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "Base": 28,
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 100,
+    "HeightInCentigrids": 575,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "Score": 500,
+      "SortPriority": 11,
+      "HasScoreDecayRatePerSecondOverride": true,
+      "ScoreDecayRatePerSecondOverride": 15
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "X": -25,
+        "Y": 400
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 74,
+            "name": "SlimedStat"
+          },
+          "Value": {
+            "Base": 1,
+            "ScaledValue": {}
+          },
+          "ReplaceSelf": true
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          5772
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          2850
+        ]
+      }
+    },
+    {
+      "key": "Movement Speed",
+      "value": {
+        "Values": [
+          28
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          3000
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "lifeguardgarg",
+  "Tags": [
+    1382142219,
+    826244634
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 172951925,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 394780753,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1552167787,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 965549238,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 1346784345,
+  "ThreatVectorIds": [
+    4,
+    18,
+    72,
+    21
+  ],
+  "LookupKey": "lifeguardgarg",
+  "WeakAgainstUnitIds": [
+    463813287
+  ],
+  "WeaknessCutoffForRecommendations": 1
+}

@@ -1,0 +1,29 @@
+{
+  "Id": 2140694534,
+  "Name": "Small_Sweep_Bottom_Hiker_HikerArmor",
+  "Spawns": [
+    {
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 14000,
+      "UnitLookupKey": "buckethead"
+    }
+  ]
+}

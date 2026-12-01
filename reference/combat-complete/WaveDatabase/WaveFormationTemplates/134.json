@@ -1,0 +1,23 @@
+{
+  "Id": 2060175013,
+  "Name": "Test_Formation_Screendoor_Parasol_Combo_2x",
+  "Spawns": [
+    {
+      "UnitLookupKey": "screendoorzombie"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "screendoorzombie"
+    },
+    {
+      "SpawnDelayInMs": 5000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 5000,
+      "UnitLookupKey": "parasolzombie"
+    }
+  ],
+  "AllowVerticalRandomOffset": true
+}

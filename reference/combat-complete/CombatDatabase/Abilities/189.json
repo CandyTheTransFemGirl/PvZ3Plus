@@ -1,0 +1,96 @@
+{
+  "Id": 1589725452,
+  "Name": "Zombie_EsGargot_Death_Removeself",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "Base": 500,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 500,
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "Base": 5000,
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1349721248,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "DistanceFromHouse": {
+                    "DistanceFromHouseInCentigrids": 1400,
+                    "Comparison": {
+                      "number": 1,
+                      "name": "ComparisonGreaterOrEqual"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "DestroySelf": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ]
+}

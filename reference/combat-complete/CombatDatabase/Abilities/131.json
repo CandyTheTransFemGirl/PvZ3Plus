@@ -1,0 +1,162 @@
+{
+  "Id": 1395339388,
+  "Name": "Zombie_Balloon_Pop_FTUE",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "IsLockedToTargets": true,
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 1
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      0
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2009201351,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "HealthThreshold": {
+          "HealthPercent": {
+            "Base": 72,
+            "ScaledValue": {}
+          }
+        }
+      }
+    ],
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 1870,
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ChangeMovementSpeed": {
+                      "SpeedXInCentigridsPerSec": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "MovementSpeed"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "RemoveTag": {
+                      "Tag": 7
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "RemoveStat": {
+                      "Stat": {
+                        "number": 22,
+                        "name": "FlyingStat"
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ChangeMaterial": {
+                      "Material": {
+                        "number": 2,
+                        "name": "MaterialOrganic"
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Transform": {
+                      "TransformationId": 1,
+                      "OnlyChangeAnimationState": true
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ChangeState": {}
+                  }
+                },
+                {
+                  "Effect": {
+                    "ChangeBehaviorState": {
+                      "BehaviorId": 1
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 50,
+        "name": "SpecialAbility"
+      }
+    }
+  ],
+  "PlayAnimationWhileStunned": true
+}

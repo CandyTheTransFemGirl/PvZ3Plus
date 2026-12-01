@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "snowmanimps",
+  "Id": 89,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 6713,
+      "SpawnWeight": 15,
+      "FeaturedSpawnWeight": 30,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 10
+          }
+        }
+      ],
+      "UnitTier": 4
+    }
+  }
+}

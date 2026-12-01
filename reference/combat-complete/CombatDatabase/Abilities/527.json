@@ -1,0 +1,168 @@
+{
+  "Id": 584612007,
+  "Name": "Obstacle_InkPuddle_Secondary",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 5,
+      "name": "Plants"
+    },
+    "MaxTargets": 1,
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            1938688859
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 1
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      5
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "Base": 500,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 500,
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1198797107,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      1938688859
+                    ],
+                    "EvaluationType": {
+                      "number": 2,
+                      "name": "MustNotHaveAnyOf"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 3,
+                            "name": "AttackSpeedRawStat"
+                          },
+                          "ValueType": {
+                            "number": 1,
+                            "name": "PercentValueType"
+                          },
+                          "Value": {
+                            "Base": -50,
+                            "ScaledValue": {}
+                          },
+                          "StackId": 2009201542,
+                          "ReplaceSelf": true
+                        },
+                        {
+                          "Stat": {
+                            "number": 35,
+                            "name": "CooldownSpeedPercentStat"
+                          },
+                          "ValueType": {
+                            "number": 1,
+                            "name": "PercentValueType"
+                          },
+                          "Value": {
+                            "Base": -50,
+                            "ScaledValue": {}
+                          },
+                          "StackId": 2009201542,
+                          "ReplaceSelf": true
+                        },
+                        {
+                          "Stat": {
+                            "number": 73,
+                            "name": "InkedStat"
+                          },
+                          "Value": {
+                            "Base": 1,
+                            "ScaledValue": {}
+                          }
+                        }
+                      ],
+                      "Duration": {
+                        "Timed": {
+                          "TimeInMs": {
+                            "Base": 600,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

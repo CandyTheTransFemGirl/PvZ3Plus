@@ -1,0 +1,269 @@
+{
+  "Id": 1857145784,
+  "Name": "Iceberg Lettuce Tier 3: Freezar Salad",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_freezarsalad",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 75,
+      "IsSelectableInLoadout": true
+    }
+  },
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          1350,
+          1553,
+          1785,
+          2053,
+          2361,
+          2715,
+          3123,
+          3591,
+          4130,
+          4749
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          1980,
+          2277,
+          2619,
+          3011,
+          3463,
+          3982,
+          4580,
+          5267,
+          6057,
+          6965
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          848,
+          975,
+          1121,
+          1290,
+          1483,
+          1706,
+          1961,
+          2256,
+          2594,
+          2983
+        ]
+      }
+    },
+    {
+      "key": "FreezeDuration",
+      "value": {
+        "Values": [
+          16000,
+          16000,
+          16000,
+          16000,
+          16000,
+          16000,
+          16000,
+          16000,
+          16000,
+          16000
+        ]
+      }
+    },
+    {
+      "key": "ChillDuration",
+      "value": {
+        "Values": [
+          16000,
+          16000,
+          16000,
+          16000,
+          16000,
+          16000,
+          16000,
+          16000,
+          16000,
+          16000
+        ]
+      }
+    },
+    {
+      "key": "MaxUnitsSpawned",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "MaxTargets",
+      "value": {
+        "Values": [
+          10
+        ]
+      }
+    },
+    {
+      "key": "NumberOfCharges",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "freezarsalad",
+  "Tags": [
+    1,
+    1938688859,
+    798155374
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 194954593,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 244415520,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 7,
+  "ThreatVectorIds": [
+    61,
+    2,
+    69,
+    96
+  ],
+  "LookupKey": "freezarsalad"
+}

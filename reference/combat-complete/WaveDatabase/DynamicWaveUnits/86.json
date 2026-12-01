@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "slippingimp",
+  "Id": 85,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 3832,
+      "SpawnWeight": 10,
+      "FeaturedSpawnWeight": 20,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 15
+          }
+        }
+      ],
+      "UnitTier": 4
+    }
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "Id": 653839629,
+  "Name": "Plant_NumbingCabbage_CounterAttack",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "Priority": {
+      "number": 10,
+      "name": "TargetPrioritizeUnitAndPushedObstacles"
+    },
+    "IsLockedToTargets": true,
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 150,
+            "BackwardDistanceInCentrids": 150
+          },
+          {
+            "Lane": -1,
+            "ForwardDistanceInCentrids": 150,
+            "BackwardDistanceInCentrids": 150
+          },
+          {
+            "Lane": 1,
+            "ForwardDistanceInCentrids": 150,
+            "BackwardDistanceInCentrids": 150
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      1,
+      5,
+      0,
+      2100635465
+    ],
+    "SecondaryPriorities": [
+      {
+        "number": 4,
+        "name": "TargetPrioritizeClosestToHouse"
+      }
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "Base": 1000,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 1000,
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "Base": 1000,
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 82928469,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 300,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 1000,
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ChangeStatBaseValue": {
+                      "Stat": {
+                        "number": 2,
+                        "name": "DamageStat"
+                      },
+                      "BaseValue": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SecondaryDamage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 8,
+                            "name": "FreezeStat"
+                          },
+                          "Value": {
+                            "Base": 1,
+                            "ScaledValue": {}
+                          }
+                        }
+                      ],
+                      "Duration": {
+                        "Timed": {
+                          "TimeInMs": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "FreezeDuration",
+                                "ScaledBy": {
+                                  "number": 1,
+                                  "name": "UnitLevel"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 10,
+                        "name": "Ice"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 2,
+              "name": "Enemies"
+            },
+            "MaxTargets": 999,
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 3
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            },
+            "Tags": [
+              0,
+              5,
+              2100635465,
+              1
+            ]
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 500,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ChangeStatBaseValue": {
+                      "Stat": {
+                        "number": 2,
+                        "name": "DamageStat"
+                      },
+                      "BaseValue": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "Damage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Transform": {
+                      "OnlyChangeAnimationState": true
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ChangeBehaviorState": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 51,
+        "name": "SpecialAbility2"
+      }
+    }
+  ]
+}

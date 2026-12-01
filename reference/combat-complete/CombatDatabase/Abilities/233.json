@@ -1,0 +1,186 @@
+{
+  "Id": 1711763150,
+  "Name": "Plant_Lychee_Primary",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 9,
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 3
+      }
+    },
+    "UseMinMaxTargets": true,
+    "MinMaxTargets": {
+      "Min": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "TargetsPierced",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      },
+      "Max": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "TargetsPierced",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      }
+    },
+    "Tags": [
+      1
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1319967940,
+  "TriggerData": {
+    "Trigger": {
+      "number": 6,
+      "name": "OnTakeAnyDamage"
+    },
+    "TriggerConstraints": [
+      {
+        "Stat": {
+          "StatType": {
+            "number": 1,
+            "name": "HealthStat"
+          },
+          "Comparison": {
+            "number": 1,
+            "name": "ComparisonGreaterOrEqual"
+          },
+          "StatValue": {
+            "Base": 25,
+            "ScaledValue": {}
+          }
+        }
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Melee": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 150,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 150,
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 1,
+                        "name": "Melee"
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ArmorPiercing": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 2,
+              "name": "Enemies"
+            },
+            "MaxTargets": 5,
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 3
+              }
+            },
+            "UseMinMaxTargets": true,
+            "MinMaxTargets": {
+              "Min": {
+                "IsScaled": true,
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "TargetsPierced",
+                    "ScaledBy": {
+                      "number": 1,
+                      "name": "UnitLevel"
+                    }
+                  }
+                }
+              },
+              "Max": {
+                "IsScaled": true,
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "TargetsPierced",
+                    "ScaledBy": {
+                      "number": 1,
+                      "name": "UnitLevel"
+                    }
+                  }
+                }
+              }
+            },
+            "Tags": [
+              1
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

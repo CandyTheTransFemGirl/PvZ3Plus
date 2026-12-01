@@ -1,0 +1,108 @@
+{
+  "Id": 640994883,
+  "Name": "reaction_icexcheesed",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_obstacle_icexcheesed",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          9999,
+          9999,
+          9999,
+          9999,
+          9999,
+          9999,
+          9999,
+          9999,
+          9999,
+          9999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22,
+          22
+        ]
+      }
+    }
+  ],
+  "Alias": "cheesedfrostnova",
+  "Tags": [
+    1,
+    -2007542801
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 274931582,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "ThreatVectorIds": [
+    61,
+    2,
+    69,
+    96
+  ],
+  "LookupKey": "cheesedfrostnova"
+}

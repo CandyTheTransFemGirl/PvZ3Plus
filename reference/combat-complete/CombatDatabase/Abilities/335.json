@@ -1,0 +1,101 @@
+{
+  "Id": 2000508991,
+  "Name": "Obstacle_InkPuddle_DestroyPuddle",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 10,
+      "name": "FactionlessUnits"
+    },
+    "MaxTargets": 1,
+    "TargetCriteria": [
+      {
+        "SpecificUnit": {
+          "UnitId": 2009201542
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 1
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "IgnoreAfterSpawnTargetableDelay": true
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1198797107,
+  "TriggerData": {
+    "Trigger": {
+      "number": 1,
+      "name": "OnActivate"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Melee": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "RemoveUnit": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

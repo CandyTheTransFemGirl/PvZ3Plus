@@ -1,0 +1,42 @@
+{
+  "Id": 647729150,
+  "Name": "rogue_perk_mopotatoes",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201530
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 2091589499,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "3",
+        "18"
+      ]
+    }
+  ]
+}

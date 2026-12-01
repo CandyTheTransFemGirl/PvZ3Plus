@@ -1,0 +1,129 @@
+{
+  "Id": 963297868,
+  "Name": "Obstacle_AcidRain_Primary",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 7,
+      "name": "PlantsAndZombies"
+    },
+    "MaxTargets": 9999,
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            1577809005,
+            310534797
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      0,
+      5
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "AcidRainTick"
+          }
+        }
+      },
+      "Max": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "AcidRainTick"
+          }
+        }
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "AcidRainCooldown"
+        }
+      }
+    }
+  },
+  "SourceUnitId": 900821684,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "Base": 15,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "Damage"
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 13,
+                        "name": "AcidRain"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ]
+}

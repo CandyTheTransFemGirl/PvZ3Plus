@@ -1,0 +1,141 @@
+{
+  "Id": 975425199,
+  "Name": "Boost_VaseBreakerHammer_Destroy",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            1134214690
+          ],
+          "MustHaveTags": true
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 1
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2135943436,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Destroy": {
+                      "DeathPresentationTag": "Default"
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "DestroySelf": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

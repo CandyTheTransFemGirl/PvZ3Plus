@@ -1,0 +1,109 @@
+{
+  "Id": 1071459275,
+  "Name": "rogue_spwnr_lightning2",
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    },
+    {
+      "key": "LightningSpawnRateMin",
+      "value": {
+        "Values": [
+          22000
+        ]
+      }
+    },
+    {
+      "key": "LightningSpawnRateMax",
+      "value": {
+        "Values": [
+          22000
+        ]
+      }
+    },
+    {
+      "key": "LightningSpawnInitialDelay",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "minSpawn",
+      "value": {
+        "Values": [
+          4
+        ]
+      }
+    },
+    {
+      "key": "maxSpawn",
+      "value": {
+        "Values": [
+          6
+        ]
+      }
+    }
+  ],
+  "Alias": "lightningstormnewspawner",
+  "Tags": [
+    1748911849
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 833398433,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "ThreatVectorIds": [
+    109
+  ],
+  "LookupKey": "rogue_spwnr_lightning2"
+}

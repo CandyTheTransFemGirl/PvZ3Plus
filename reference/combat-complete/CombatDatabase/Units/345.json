@@ -1,0 +1,240 @@
+{
+  "Id": 952559319,
+  "Name": "Iceberg Lettuce Tier 2: Winter Greens OnDeath Freeze",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {}
+  },
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          675,
+          776,
+          893,
+          1027,
+          1181,
+          1358,
+          1561,
+          1796,
+          2065,
+          2375
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          617,
+          710,
+          816,
+          938,
+          1079,
+          1241,
+          1427,
+          1641,
+          1887,
+          2171
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          265,
+          305,
+          350,
+          403,
+          463,
+          533,
+          613,
+          705,
+          811,
+          932
+        ]
+      }
+    },
+    {
+      "key": "FreezeDuration",
+      "value": {
+        "Values": [
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000
+        ]
+      }
+    },
+    {
+      "key": "MaxUnitsSpawned",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "MaxTargets",
+      "value": {
+        "Values": [
+          5
+        ]
+      }
+    },
+    {
+      "key": "NumberOfCharges",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "ChillDuration",
+      "value": {
+        "Values": [
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000,
+          12000
+        ]
+      }
+    }
+  ],
+  "Alias": "wintergreensondeath",
+  "Tags": [
+    1,
+    1938688859,
+    -2007542801,
+    798155374
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 410927491,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 7,
+  "ThreatVectorIds": [
+    61,
+    2,
+    69,
+    96
+  ],
+  "LookupKey": "wintergreensondeath"
+}

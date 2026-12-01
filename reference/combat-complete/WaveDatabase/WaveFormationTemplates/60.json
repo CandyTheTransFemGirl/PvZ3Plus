@@ -1,0 +1,40 @@
+{
+  "Id": 1529682827,
+  "Name": "Med_Double_Wall_HikerArmor_Balloon_Parasol_CampGarg",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "zscoutleader"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 1000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 1000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 3000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 3000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 5000,
+      "UnitLookupKey": "balloonzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 5000,
+      "UnitLookupKey": "balloonzombie"
+    }
+  ]
+}

@@ -1,0 +1,321 @@
+{
+  "Id": 1721868345,
+  "Name": "Plant_Snowpea_PlantFood",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 900
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      21
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 296582663,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LinearProjectile": {
+              "SpeedInCentigridsPerSec": 800,
+              "SpawnOffsetInCentigrids": {},
+              "PassThroughTargets": {
+                "Base": 9999,
+                "ScaledValue": {}
+              },
+              "AdditionalPassThroughTargets": {
+                "ScaledValue": {}
+              },
+              "HorizontalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              },
+              "VerticalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              }
+            }
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 175,
+            "AdditionalActionsPerCycle": {
+              "ScaledBy": {
+                "number": 3,
+                "name": "PlantFoodLevel"
+              },
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 200,
+              "ScaledBy": {
+                "number": 3,
+                "name": "PlantFoodLevel"
+              },
+              "ScaledValue": {}
+            },
+            "IsUnaffectedByAttackSpeed": true,
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 5,
+                            "name": "ChillPercentStat"
+                          },
+                          "Value": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "PF_ChillSpeedReduction",
+                                "ScaledBy": {
+                                  "number": 3,
+                                  "name": "PlantFoodLevel"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ],
+                      "Duration": {
+                        "Timed": {
+                          "TimeInMs": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "PF_ChillDuration",
+                                "ScaledBy": {
+                                  "number": 3,
+                                  "name": "PlantFoodLevel"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 10,
+                        "name": "Ice"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 2,
+              "name": "Enemies"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "Lane": {
+                "Lanes": [
+                  {
+                    "ForwardDistanceInCentrids": 800
+                  }
+                ]
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            },
+            "Tags": [
+              396119170,
+              21
+            ]
+          }
+        },
+        {
+          "ActionType": {
+            "LinearProjectile": {
+              "SpeedInCentigridsPerSec": 667,
+              "SpawnOffsetInCentigrids": {},
+              "PassThroughTargets": {
+                "ScaledValue": {}
+              },
+              "AdditionalPassThroughTargets": {
+                "ScaledValue": {}
+              },
+              "HorizontalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              },
+              "VerticalOffset": {
+                "Min": {
+                  "Base": -10,
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "Base": 20,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          },
+          "ActionCycle": {
+            "DelayBetweenActionsInMs": 75,
+            "AdditionalActionsPerCycle": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "PF_ExtraShots",
+                  "ScaledBy": {
+                    "number": 3,
+                    "name": "PlantFoodLevel"
+                  }
+                }
+              }
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "IsUnaffectedByAttackSpeed": true,
+            "ScalableDelayBetweenActionsInMs": {
+              "Base": 75,
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DeathPresentationTag": "Default",
+                      "DamageOverride": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 5,
+                            "name": "ChillPercentStat"
+                          },
+                          "Value": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "PF_ChillSpeedReduction",
+                                "ScaledBy": {
+                                  "number": 3,
+                                  "name": "PlantFoodLevel"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ],
+                      "Duration": {
+                        "Timed": {
+                          "TimeInMs": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "PF_ChillDuration",
+                                "ScaledBy": {
+                                  "number": 3,
+                                  "name": "PlantFoodLevel"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 10,
+        "name": "PlantFoodAbility"
+      }
+    }
+  ]
+}

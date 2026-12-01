@@ -1,0 +1,142 @@
+{
+  "Id": 1101377058,
+  "Name": "Plant_Zaptail_Primary",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            7
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 1200
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1608932968,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Chain": {
+              "TargetPatternId": 1446151216,
+              "MaxHits": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "PercentChanceToChain": {
+                "Base": 100,
+                "ScaledValue": {}
+              },
+              "StatModifiedPerBounce": {
+                "number": 1,
+                "name": "Damage"
+              }
+            }
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 300,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "AttackSpeed",
+                  "ScaledBy": {
+                    "number": 1,
+                    "name": "UnitLevel"
+                  }
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DeathPresentationTag": "Default",
+                      "DamageOverride": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "Damage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ],
+  "HasRandomDelayBeforeStarting": true,
+  "RapidFireEligible": true
+}

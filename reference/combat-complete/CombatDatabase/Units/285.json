@@ -1,0 +1,93 @@
+{
+  "Id": 550844538,
+  "Name": "Zombie_Shocktopus_InkExplosion",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    },
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 100,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          500
+        ]
+      }
+    }
+  ],
+  "Alias": "shocktopusinkexplosion",
+  "Tags": [
+    1,
+    1487905435,
+    -2007542801
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1589287871,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "LookupKey": "shocktopusinkexplosion"
+}

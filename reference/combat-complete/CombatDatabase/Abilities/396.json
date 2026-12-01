@@ -1,0 +1,124 @@
+{
+  "Id": 2139442593,
+  "Name": "Zombie_VolleyballDeflector_Deflect",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 6,
+      "name": "Zombies"
+    },
+    "MaxTargets": 1,
+    "TargetCriteria": [
+      {
+        "SpecificUnit": {
+          "UnitId": 925920945
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "BackwardDistanceInCentrids": 1200
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      2100706593
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1031485316,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LobberProjectile": {
+              "FlightTimeInMs": 750,
+              "MaxHeightInCentiGrids": 400,
+              "OnlyHitsTarget": true,
+              "HomingStrengthInCentigridsPerSec": 1000
+            }
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SpikeDamage"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

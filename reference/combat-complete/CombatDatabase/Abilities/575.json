@@ -1,0 +1,94 @@
+{
+  "Id": 729510267,
+  "Name": "Zombie_ZomBee_Charge_C",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 869414082,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 2000,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ChangeMovementSpeed": {
+                      "SpeedXInCentigridsPerSec": {
+                        "Base": 60,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 50,
+        "name": "SpecialAbility"
+      }
+    }
+  ]
+}

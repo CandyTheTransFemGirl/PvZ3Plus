@@ -1,0 +1,139 @@
+{
+  "Id": 1913482741,
+  "Name": "Boost_Sod_RemoveSoilOrWater",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "RemoveUnit": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 10,
+              "name": "FactionlessUnits"
+            },
+            "MaxTargets": 999,
+            "TargetCriteria": [
+              {
+                "AnyOf": {
+                  "Criteria": [
+                    {
+                      "SpecificUnit": {
+                        "UnitId": 1754400075
+                      }
+                    },
+                    {
+                      "SpecificUnit": {
+                        "UnitId": 841180829
+                      }
+                    },
+                    {
+                      "SpecificUnit": {
+                        "UnitId": 2009201564
+                      }
+                    },
+                    {
+                      "SpecificUnit": {
+                        "UnitId": 2009201570
+                      }
+                    },
+                    {
+                      "SpecificUnit": {
+                        "UnitId": 2069876574
+                      }
+                    }
+                  ]
+                }
+              }
+            ],
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 1
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

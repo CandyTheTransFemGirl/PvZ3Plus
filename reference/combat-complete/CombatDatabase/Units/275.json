@@ -1,0 +1,196 @@
+{
+  "Id": 494521323,
+  "Name": "Swinging Conehead",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_zombie_lineswingerconehead",
+  "AlternativePrefabName": "prefab.lvl_zombie_lineswingerconehead_female",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "MovementSpeed"
+          }
+        }
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 350,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "Score": 100,
+      "SortPriority": -1,
+      "HasScoreDecayRatePerSecondOverride": true,
+      "ScoreDecayRatePerSecondOverride": 6
+    }
+  },
+  "Attributes": [
+    {
+      "Armor": {
+        "ArmorValue": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "ArmorValue"
+            }
+          }
+        },
+        "NumStacks": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "ArmorStacks"
+            }
+          }
+        }
+      }
+    },
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          2104739275
+        ]
+      }
+    },
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          0
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          266
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          266
+        ]
+      }
+    },
+    {
+      "key": "ArmorStacks",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "DamageBlockedByArmor",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          20
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1000
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          266
+        ]
+      }
+    }
+  ],
+  "Alias": "lineswingerconehead",
+  "Tags": [
+    1038490783
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 621265889,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 1,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 489440665,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 6,
+    "name": "MaterialPlastic"
+  },
+  "DamageTypeId": 1690919164,
+  "ThreatVectorIds": [
+    7
+  ],
+  "LookupKey": "lineswingerconehead",
+  "WeakAgainstUnitIds": [
+    1996874717
+  ],
+  "WeaknessCutoffForRecommendations": 1
+}

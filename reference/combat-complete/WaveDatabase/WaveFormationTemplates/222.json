@@ -1,0 +1,34 @@
+{
+  "Id": 751705203,
+  "Name": "Small_Mini_C_Center_Top_VolcanoArmor_Screen_Batter",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "screendoorzombie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "screendoorzombie"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "batterzombie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "batterzombie"
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "Id": 662537302,
+  "Name": "Devastater OnDeath Explosion",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisibleexplosion",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "LoadoutSortOrder": 4
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1969569547
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          675,
+          776,
+          893,
+          1027,
+          1181,
+          1358,
+          1561,
+          1796,
+          2065,
+          2375
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          882,
+          1014,
+          1166,
+          1341,
+          1543,
+          1774,
+          2040,
+          2346,
+          2698,
+          3103
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          378,
+          435,
+          500,
+          575,
+          661,
+          760,
+          874,
+          1005,
+          1156,
+          1330
+        ]
+      }
+    },
+    {
+      "key": "KnockbackDistance",
+      "value": {
+        "Values": [
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45,
+          45
+        ]
+      }
+    },
+    {
+      "key": "MaxUnitsSpawned",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "devastaterondeath",
+  "Tags": [
+    1,
+    100900256,
+    1938688859,
+    -2007542801
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 803779353,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 17,
+  "ThreatVectorIds": [
+    61,
+    2,
+    21,
+    69
+  ],
+  "LookupKey": "devastatermineondeath"
+}

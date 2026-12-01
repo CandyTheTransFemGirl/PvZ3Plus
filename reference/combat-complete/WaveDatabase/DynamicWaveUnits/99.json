@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "surveillancezombie",
+  "Id": 97,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 13426,
+      "SpawnWeight": 15,
+      "FeaturedSpawnWeight": 40,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 10
+          }
+        }
+      ],
+      "UnitTier": 3
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "Id": 427511025,
+  "Name": "Plant_Perk_LivingSap_OnDeath",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 8,
+      "name": "BoardLocation"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "BoardLocation": {
+        "TargetPatternId": 1
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1718215108,
+  "TriggerData": {
+    "Trigger": {
+      "number": 5,
+      "name": "OnDeath"
+    },
+    "TriggerConstraints": [
+      {
+        "SelfDied": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 1789125785,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        }
+                      },
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "SpawnAtExactXPosition": true,
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      },
+                      "RuntimeStatOverrides": [
+                        {
+                          "Key": {
+                            "number": 2,
+                            "name": "DamageStat"
+                          },
+                          "Value": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "RuntimeStat": {
+                                "Stat": {
+                                  "number": 2,
+                                  "name": "DamageStat"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

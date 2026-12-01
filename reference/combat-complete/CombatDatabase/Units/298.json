@@ -1,0 +1,95 @@
+{
+  "Id": 630433227,
+  "Name": "Sod (Boost)",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_sod",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Plant": {
+      "DoesNotOccupyEntireCell": true
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1969569547,
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000
+        ]
+      }
+    }
+  ],
+  "Alias": "sod",
+  "Tags": [
+    192958736
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1063511864,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "sodboost"
+}

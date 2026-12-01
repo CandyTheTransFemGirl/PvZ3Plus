@@ -1,0 +1,34 @@
+{
+  "Id": 1398145507,
+  "Name": "Small_Mini_Fork_Center_Basic",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 1,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "browncoat"
+    }
+  ]
+}

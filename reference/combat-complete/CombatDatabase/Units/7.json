@@ -1,0 +1,244 @@
+{
+  "Id": 1038651042,
+  "Name": "Solar Pea Tier 2 Hybrid",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_solarpea",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 150,
+      "IsSelectableInLoadout": true,
+      "LoadoutSortOrder": 3
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "X": 125,
+        "Y": 105
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          550,
+          633,
+          727,
+          836,
+          962,
+          1106,
+          1272,
+          1463,
+          1682,
+          1935
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          45,
+          52,
+          60,
+          68,
+          79,
+          91,
+          104,
+          120,
+          138,
+          158
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1750,
+          1750,
+          1750,
+          1750,
+          1750,
+          1750,
+          1750,
+          1750,
+          1750,
+          1750
+        ]
+      }
+    },
+    {
+      "key": "SunBonus",
+      "value": {
+        "Values": [
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          4
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "solarpea",
+  "Tags": [
+    555677190,
+    130728698,
+    1495800523,
+    1312202658
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 780619023,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1478699373,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 777718778,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1373485601,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 15,
+  "ThreatVectorIds": [
+    39,
+    6,
+    38
+  ],
+  "LookupKey": "solarpea"
+}

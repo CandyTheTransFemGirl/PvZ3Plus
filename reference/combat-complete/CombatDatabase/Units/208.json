@@ -1,0 +1,262 @@
+{
+  "Id": 203974628,
+  "Name": "ChuckNut_Main_Obstacle",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          550,
+          633,
+          727,
+          836,
+          962,
+          1106,
+          1272,
+          1463,
+          1682,
+          1935
+        ]
+      }
+    },
+    {
+      "key": "SpawnedUnitHealth",
+      "value": {
+        "Values": [
+          675,
+          675,
+          675,
+          878,
+          878,
+          878,
+          878,
+          1081,
+          1081,
+          1284,
+          1284,
+          1487,
+          1487,
+          1487,
+          1487,
+          1690,
+          1690,
+          1690,
+          1893,
+          2096
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          80,
+          92,
+          106,
+          122,
+          140,
+          161,
+          185,
+          213,
+          245,
+          281
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "MaxUnitsSpawned",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "chucknutdamageobstacle",
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 655742723,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 810068663,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 894219090,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 816611699,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "DamageTypeId": 15,
+  "LookupKey": "chucknutdamageobstacle"
+}

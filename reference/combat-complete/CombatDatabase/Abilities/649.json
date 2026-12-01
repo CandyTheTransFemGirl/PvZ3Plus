@@ -1,0 +1,170 @@
+{
+  "Id": 900952067,
+  "Name": "Plant_GoldenYukon_OnDeath",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 10,
+      "name": "FactionlessUnits"
+    },
+    "MaxTargets": 4,
+    "TargetCriteria": [
+      {
+        "SpecificUnit": {
+          "UnitId": 861836754
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 2087340525
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 830642015,
+  "TriggerData": {
+    "Trigger": {
+      "number": 5,
+      "name": "OnDeath"
+    },
+    "TriggerConstraints": [
+      {
+        "SelfDied": {}
+      }
+    ],
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Destroy": {
+                      "ShouldGenerateScore": true
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 1428661271,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        }
+                      },
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 8,
+              "name": "BoardLocation"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "BoardLocation": {
+                "TargetPatternId": 1
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "Id": 943037488,
+  "Name": "Zombie_EsGargot_OnDeath",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "Priority": {
+      "number": 5,
+      "name": "TargetPrioritizeAny"
+    },
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      1312202658
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1349721248,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 2000,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 3000,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "Health"
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {},
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ChangeMovementDirection": {
+                      "Direction": {
+                        "number": 2,
+                        "name": "Right"
+                      },
+                      "QueueFlipUntilNextAnimation": true
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ShiftPosition": {
+                      "MovementType": {
+                        "number": 3,
+                        "name": "Right"
+                      },
+                      "DisplacementInCentigrids": {
+                        "Base": 1500,
+                        "ScaledValue": {}
+                      },
+                      "TimeInMs": {
+                        "Base": 9500,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 1000,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "DestroySelf": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 50,
+        "name": "SpecialAbility"
+      }
+    }
+  ]
+}

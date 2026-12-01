@@ -1,0 +1,219 @@
+{
+  "Id": 876484443,
+  "Name": "Zombie_VolleyballZombie_SpikeManualActivate",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 1200
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      33
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "Base": 300,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 300,
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1031485316,
+  "TriggerData": {
+    "Trigger": {
+      "number": 9,
+      "name": "OnManualActivate"
+    },
+    "TriggerConstraints": [
+      {
+        "ManualActivateAbilityGroup": {
+          "AbilityGroupId": 1509080577
+        }
+      },
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LobberProjectile": {
+              "FlightTimeInMs": 750,
+              "MaxHeightInCentiGrids": 400,
+              "OnlyHitsTarget": true,
+              "HomingStrengthInCentigridsPerSec": 1000
+            }
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 1000,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 300,
+              "ScaledValue": {}
+            },
+            "IsUnaffectedByAttackSpeed": true,
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SpikeDamage"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 40098968,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        }
+                      },
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      },
+                      "SpawnedUnitsGenerateNoScore": true
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 6,
+                        "name": "Bite"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {}
+          ],
+          "InheritTriggerTargeting": true
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 1525,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "IsUnaffectedByAttackSpeed": true,
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "ShouldOverrideDamageStat": true,
+                      "DamageOverride": {
+                        "ScaledValue": {
+                          "RuntimeStat": {}
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {}
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 50,
+        "name": "SpecialAbility"
+      }
+    }
+  ]
+}

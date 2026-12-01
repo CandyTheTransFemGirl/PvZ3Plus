@@ -1,0 +1,146 @@
+{
+  "Id": 29877397,
+  "Name": "Plant_JumbrellaLeaf_LeafCoverPull ",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 5,
+      "name": "Plants"
+    },
+    "MaxTargets": 1,
+    "IsLockedToTargets": true,
+    "TargetCriteria": [
+      {
+        "SpecificUnit": {
+          "UnitId": 524556817
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 1
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      1073628375
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2112827294,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustNotHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 524556817,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        }
+                      },
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 8,
+              "name": "BoardLocation"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "BoardLocation": {
+                "TargetPatternId": 1
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "Id": 638375691,
+  "LawnMowerCharges": 1,
+  "Name": "LawnPatrol_SlippingImp_Level020",
+  "BoardVisualAlias": "sewers",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    13,
+    9,
+    19
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 2110305068,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Hard",
+    "DarkTile",
+    "DarkTile_3",
+    "Gravestones",
+    "Gravestones_Easy",
+    "LightTile"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    184,
+    185,
+    186,
+    198,
+    202,
+    206,
+    207
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "beachbrowncoat",
+    "beachconehead",
+    "beachbuckethead",
+    "imp",
+    "slippingimp",
+    "goalie",
+    "parasolzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "parasolzombie"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

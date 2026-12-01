@@ -1,0 +1,209 @@
+{
+  "Id": 1986437353,
+  "Name": "Digger Zombie ",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_zombie_digger",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "DiggingSpeed"
+          }
+        }
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 190,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "Score": 100,
+      "SortPriority": 8,
+      "HasScoreDecayRatePerSecondOverride": true,
+      "ScoreDecayRatePerSecondOverride": 4,
+      "HasInverseColumnScoring": true
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1257970868,
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          854
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "DiggingSpeed",
+      "value": {
+        "Values": [
+          75
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          20
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1500
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "StunTime",
+      "value": {
+        "Values": [
+          7000
+        ]
+      }
+    },
+    {
+      "key": "DesignCustomStat1",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    }
+  ],
+  "Alias": "digger",
+  "Tags": [
+    9,
+    778164036
+  ],
+  "Behaviors": [
+    {
+      "Name": "Digging",
+      "Abilities": [
+        {
+          "Id": 2123260423,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Name": "Emerged",
+      "Abilities": [
+        {
+          "Id": 1316710941,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 2123260689,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Emerged Early",
+      "Abilities": [
+        {
+          "Id": 2123260681,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 2123260689,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 1690919164,
+  "ThreatVectorIds": [
+    4,
+    5,
+    15,
+    18
+  ],
+  "LookupKey": "digger",
+  "WeakAgainstUnitIds": [
+    5
+  ],
+  "WeaknessCutoffForRecommendations": 1
+}

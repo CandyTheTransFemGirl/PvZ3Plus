@@ -1,0 +1,175 @@
+{
+  "Id": 1715516272,
+  "Name": "Electric Peashooter Chain Obstacle",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisibleelectricpea",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          550,
+          633,
+          727,
+          836,
+          962,
+          1106,
+          1272,
+          1463,
+          1682,
+          1935
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          30,
+          35,
+          40,
+          46,
+          52,
+          60,
+          69,
+          80,
+          92,
+          106
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1500,
+          1500,
+          1500,
+          1500,
+          1500,
+          1500,
+          1500,
+          1500,
+          1500,
+          1500
+        ]
+      }
+    },
+    {
+      "key": "TargetsChained",
+      "value": {
+        "Values": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          15,
+          18,
+          20,
+          23,
+          26,
+          30,
+          35,
+          40,
+          46,
+          53
+        ]
+      }
+    }
+  ],
+  "Alias": "electricpeashooterchainobstacle",
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1407322954,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "DamageTypeId": 9,
+  "LookupKey": "electricpeashooterchainobstacle"
+}

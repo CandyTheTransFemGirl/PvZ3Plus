@@ -1,0 +1,134 @@
+{
+  "Id": 1665471142,
+  "Name": "Slimed Goo",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_obstacle_icexslimed",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 40,
+    "HeightInCentigrids": 285,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 14,
+            "name": "StunResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 15,
+            "name": "FreezeResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 16,
+            "name": "ChillResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          1073927805,
+          29
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    }
+  ],
+  "Alias": "slimedgooobstacle",
+  "Tags": [
+    2044666843,
+    27
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 797422109,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 244281796,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "DamageTypeId": 1690919164,
+  "LookupKey": "slimedgooobstacle"
+}

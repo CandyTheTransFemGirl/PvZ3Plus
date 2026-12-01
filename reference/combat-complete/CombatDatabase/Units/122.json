@@ -1,0 +1,133 @@
+{
+  "Id": 1721919506,
+  "Name": "Zombomination #2: Buzz Box Spawner",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "Base": 300,
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 100,
+    "HeightInCentigrids": 100,
+    "BreadthInCentigrids": 100
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "Score": 800,
+      "SortPriority": 13
+    }
+  },
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          40404
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          8550
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          3000
+        ]
+      }
+    },
+    {
+      "key": "MoveAbilityCooldown",
+      "value": {
+        "Values": [
+          20000
+        ]
+      }
+    },
+    {
+      "key": "DefaultAttackCooldown",
+      "value": {
+        "Values": [
+          2000
+        ]
+      }
+    },
+    {
+      "key": "ChargeCommandCooldown",
+      "value": {
+        "Values": [
+          20000
+        ]
+      }
+    },
+    {
+      "key": "RotateZomBeesCooldown",
+      "value": {
+        "Values": [
+          20000
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "buzzboxspawner",
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1623679539,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "buzzboxspawner",
+  "WeakAgainstUnitIds": [
+    853372765
+  ],
+  "WeaknessCutoffForRecommendations": 1
+}

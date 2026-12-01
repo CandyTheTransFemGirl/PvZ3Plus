@@ -1,0 +1,235 @@
+{
+  "Id": 1636065239,
+  "Name": "Zapture Hybrid Tier 3",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_zapture",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 350
+    }
+  },
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          1100,
+          1265,
+          1455,
+          1673,
+          1924,
+          2212,
+          2544,
+          2926,
+          3365,
+          3870
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          70,
+          81,
+          93,
+          106,
+          122,
+          141,
+          162,
+          186,
+          214,
+          246
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          35,
+          41,
+          47,
+          53,
+          61,
+          71,
+          81,
+          93,
+          107,
+          123
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          4000,
+          4000,
+          4000,
+          4000,
+          4000,
+          4000,
+          4000,
+          4000,
+          4000,
+          4000
+        ]
+      }
+    },
+    {
+      "key": "TargetsPierced",
+      "value": {
+        "Values": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "zapture",
+  "Tags": [
+    48754256,
+    1152450007,
+    2143554391
+  ],
+  "Behaviors": [
+    {
+      "Name": "OnLand",
+      "Abilities": [
+        {
+          "Id": 1940883292,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 316087552,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "OnWater",
+      "Abilities": [
+        {
+          "Id": 1366733503,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 1193533633,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "StrongAgainstUnitIds": [
+    673589420
+  ],
+  "DamageTypeId": 9,
+  "ThreatVectorIds": [
+    2,
+    36
+  ],
+  "LookupKey": "zapture",
+  "StrongAgainstModifierOverride": 325
+}

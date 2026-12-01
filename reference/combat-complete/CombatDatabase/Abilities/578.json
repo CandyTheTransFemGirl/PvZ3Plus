@@ -1,0 +1,197 @@
+{
+  "Id": 738222646,
+  "Name": "Plant_TinglingPult_Projectile_Flying",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "Priority": {
+      "number": 10,
+      "name": "TargetPrioritizeUnitAndPushedObstacles"
+    },
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            7
+          ],
+          "MustHaveTags": true
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 1200
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      0,
+      2100706593
+    ],
+    "SecondaryPriorities": [
+      {
+        "number": 0,
+        "name": "TargetPrioritizeClosest"
+      }
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "Base": 500,
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "Damage"
+        }
+      }
+    }
+  },
+  "SourceUnitId": 181725579,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LobberProjectile": {
+              "FlightTimeInMs": 1500,
+              "MaxHeightInCentiGrids": 600,
+              "OnlyHitsTarget": true,
+              "HomingStrengthInCentigridsPerSec": 6000
+            }
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 600,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "AttackSpeed",
+                  "ScaledBy": {
+                    "number": 1,
+                    "name": "UnitLevel"
+                  }
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      1953139110
+                    ],
+                    "EvaluationType": {
+                      "number": 2,
+                      "name": "MustNotHaveAnyOf"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "ShouldOverrideDamageStat": true,
+                      "DamageOverride": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SecondaryDamage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      1953139110
+                    ]
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "ShouldOverrideDamageStat": true,
+                      "DamageOverride": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SecondaryDamage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ],
+  "RapidFireEligible": true
+}

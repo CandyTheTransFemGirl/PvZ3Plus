@@ -1,0 +1,109 @@
+{
+  "Id": 1354418796,
+  "Name": "rogue_invisible_browncoat",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "MovementSpeed"
+          }
+        }
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 285,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "Score": 100,
+      "SortPriority": -1,
+      "ScoreDecayRatePerSecondOverride": 1
+    }
+  },
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          266
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "DamageBlockedByArmor",
+      "value": {
+        "Values": [
+          10
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          25
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1000
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "rogue_invisible_browncoat",
+  "Tags": [
+    1038490783
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 1690919164,
+  "ThreatVectorIds": [
+    75
+  ],
+  "LookupKey": "rogue_invisible_browncoat"
+}

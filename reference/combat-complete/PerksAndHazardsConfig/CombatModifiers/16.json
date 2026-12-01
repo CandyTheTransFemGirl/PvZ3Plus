@@ -1,0 +1,137 @@
+{
+  "Id": 1533763265,
+  "Name": "rogue_hazard_multiball",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        2009201569
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "BallCount",
+                "Value": 2
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "1"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "BallCount",
+                "Value": 3
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "2"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "BallCount",
+                "Value": 4
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "3"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "BallCount",
+                "Value": 5
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "4"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "BallCount",
+                "Value": 6
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "5"
+      ]
+    }
+  ]
+}

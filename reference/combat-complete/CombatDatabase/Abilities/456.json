@@ -1,0 +1,450 @@
+{
+  "Id": 36250859,
+  "Name": "Obstacle_LightningStrike_Primary",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "Priority": {
+      "number": 5,
+      "name": "TargetPrioritizeAny"
+    },
+    "TargetingStrategy": {},
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1562304330,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 9000,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      2143554391
+                    ],
+                    "EvaluationType": {
+                      "number": 2,
+                      "name": "MustNotHaveAnyOf"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "MarkHitByAbilityInstance": {}
+                  }
+                }
+              ]
+            },
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      2143554391,
+                      27
+                    ],
+                    "EvaluationType": {
+                      "number": 2,
+                      "name": "MustNotHaveAnyOf"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 9,
+                            "name": "StunStat"
+                          },
+                          "Value": {
+                            "Base": 1,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "AttackSpeedBonusDuration"
+                              }
+                            }
+                          }
+                        }
+                      ],
+                      "Duration": {
+                        "Timed": {
+                          "TimeInMs": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "StunDuration"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 7,
+              "name": "PlantsAndZombies"
+            },
+            "MaxTargets": 999,
+            "Priority": {
+              "number": 5,
+              "name": "TargetPrioritizeAny"
+            },
+            "TargetCriteria": [
+              {
+                "Tags": {
+                  "Tags": [
+                    2051430947,
+                    826077481
+                  ]
+                }
+              }
+            ],
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 1
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      2143554391
+                    ]
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 3,
+                            "name": "AttackSpeedRawStat"
+                          },
+                          "ValueType": {
+                            "number": 1,
+                            "name": "PercentValueType"
+                          },
+                          "Value": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "SpeedBoostPercent"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "Stat": {
+                            "number": 35,
+                            "name": "CooldownSpeedPercentStat"
+                          },
+                          "ValueType": {
+                            "number": 1,
+                            "name": "PercentValueType"
+                          },
+                          "Value": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "SpeedBoostPercent"
+                              }
+                            }
+                          }
+                        }
+                      ],
+                      "Duration": {
+                        "Timed": {
+                          "TimeInMs": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "AttackSpeedBonusDuration"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ChangeState": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 5,
+              "name": "Plants"
+            },
+            "MaxTargets": 1,
+            "Priority": {
+              "number": 5,
+              "name": "TargetPrioritizeAny"
+            },
+            "TargetCriteria": [
+              {
+                "Tags": {
+                  "Tags": [
+                    2143554391
+                  ],
+                  "MustHaveTags": true
+                }
+              },
+              {
+                "Tags": {
+                  "Tags": [
+                    2051430947,
+                    826077481
+                  ]
+                }
+              }
+            ],
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 1
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 3,
+              "name": "Allies"
+            },
+            "MaxTargets": 999,
+            "Priority": {
+              "number": 5,
+              "name": "TargetPrioritizeAny"
+            },
+            "TargetCriteria": [
+              {
+                "Tags": {
+                  "Tags": [
+                    27
+                  ],
+                  "MustHaveTags": true
+                }
+              },
+              {
+                "NotHitByAbilityInstance": {}
+              },
+              {
+                "Tags": {
+                  "Tags": [
+                    2051430947,
+                    826077481
+                  ]
+                }
+              }
+            ],
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 1
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 100,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "DestroySelf": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

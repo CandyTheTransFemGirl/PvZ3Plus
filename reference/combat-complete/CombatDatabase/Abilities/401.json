@@ -1,0 +1,252 @@
+{
+  "Id": 218447732,
+  "Name": "Plant_SnowPea_Promotion",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 900
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 296582663,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LinearProjectile": {
+              "SpeedInCentigridsPerSec": 667,
+              "SpawnOffsetInCentigrids": {},
+              "PassThroughTargets": {
+                "ScaledValue": {}
+              },
+              "AdditionalPassThroughTargets": {
+                "ScaledValue": {}
+              },
+              "HorizontalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              },
+              "VerticalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              }
+            }
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 500,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "AttackSpeed",
+                  "ScaledBy": {
+                    "number": 1,
+                    "name": "UnitLevel"
+                  }
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DeathPresentationTag": "Default",
+                      "DamageOverride": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 5,
+                            "name": "ChillPercentStat"
+                          },
+                          "Value": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "ChillSpeedReduction",
+                                "ScaledBy": {
+                                  "number": 1,
+                                  "name": "UnitLevel"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      ],
+                      "Duration": {
+                        "Timed": {
+                          "TimeInMs": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "ChillDuration",
+                                "ScaledBy": {
+                                  "number": 1,
+                                  "name": "UnitLevel"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 10,
+                        "name": "Ice"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "Constraints": [
+                {
+                  "ProcChance": {
+                    "PercentChance": {
+                      "IsScaled": true,
+                      "ScaledValue": {
+                        "BaseStat": {
+                          "ValueKey": "TC_FreezeProcChance",
+                          "ScaledBy": {
+                            "number": 2,
+                            "name": "PromotionLevel"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 8,
+                            "name": "FreezeStat"
+                          },
+                          "Value": {
+                            "Base": 1,
+                            "ScaledValue": {}
+                          }
+                        }
+                      ],
+                      "Duration": {
+                        "Timed": {
+                          "TimeInMs": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "TC_FreezeDuration",
+                                "ScaledBy": {
+                                  "number": 2,
+                                  "name": "PromotionLevel"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 10,
+                        "name": "Ice"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ],
+  "HasRandomDelayBeforeStarting": true
+}

@@ -1,0 +1,206 @@
+{
+  "Id": 2009201536,
+  "Name": "Lily Pad",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_log",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "CooldownInMs": 100,
+      "DoesNotOccupyEntireCell": true,
+      "TargetPriority": -1,
+      "LoadoutSortOrder": 5,
+      "InteractionPriority": -1
+    }
+  },
+  "Attributes": [
+    {
+      "OccupancyTags": {
+        "AllowListedTags": [
+          143621115
+        ]
+      }
+    },
+    {
+      "ChangeCellOccupancyTags": {
+        "AddDenyListedTags": [
+          1152450007,
+          1344309622
+        ],
+        "RemoveAllowListedTags": [
+          1152450007
+        ]
+      }
+    },
+    {
+      "ChangeCellTags": {
+        "AddTags": [
+          1967187366,
+          1592494045
+        ],
+        "RemoveTags": [
+          143621115
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          300
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          500
+        ]
+      }
+    },
+    {
+      "key": "TC_DamageBoost",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "TC_ArmorStacks",
+      "value": {
+        "Values": [
+          3
+        ]
+      }
+    },
+    {
+      "key": "TC_ArmorPerStack",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "PF_DamageBoost",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "PF_ExtraShots",
+      "value": {
+        "Values": [
+          8
+        ]
+      }
+    },
+    {
+      "key": "PF_SpikeAttacks",
+      "value": {
+        "Values": [
+          9
+        ]
+      }
+    },
+    {
+      "key": "PF_PullDistance",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "PF_Duration",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000,
+          8000
+        ]
+      }
+    }
+  ],
+  "Alias": "lilypad",
+  "Tags": [
+    1152450007,
+    1487905435,
+    1938688859
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 503601954,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "ThreatVectorIds": [
+    70,
+    73
+  ],
+  "LookupKey": "lilypad"
+}

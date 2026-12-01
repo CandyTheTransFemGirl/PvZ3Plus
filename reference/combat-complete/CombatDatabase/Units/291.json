@@ -1,0 +1,66 @@
+{
+  "Id": 606089620,
+  "Name": "Weather_Destroying_Obstacle",
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 40,
+    "HeightInCentigrids": 325,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          2800
+        ]
+      }
+    }
+  ],
+  "Alias": "weatherdestroyingobstacle",
+  "Tags": [
+    1748911849
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 2037074888,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "weatherdestroyingobstacle"
+}

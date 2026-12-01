@@ -1,0 +1,215 @@
+{
+  "Id": 821850306,
+  "Name": "Zombie_PoleVaulter_Vault",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            2,
+            681505875
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 75
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1082185787,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "DistanceFromHouse": {
+          "DistanceFromHouseInCentigrids": 200,
+          "Comparison": {
+            "number": 1,
+            "name": "ComparisonGreaterOrEqual"
+          }
+        }
+      },
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 500,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Bounce": {
+                      "DisplacementInCentigrids": {
+                        "Base": 200,
+                        "ScaledValue": {}
+                      },
+                      "TimeInMs": {
+                        "Base": 850,
+                        "ScaledValue": {}
+                      },
+                      "MaxHeightInCentigrids": 65,
+                      "KeepPlayingUnitAnimation": true,
+                      "DisplacementIsRelativeToOrientation": true,
+                      "CanPushNonCellOccupierOffBoard": true
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ChangeMovementSpeed": {
+                      "SpeedXInCentigridsPerSec": {
+                        "Base": 20,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Transform": {
+                      "TransformationId": 1,
+                      "OnlyChangeAnimationState": true
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ChangeBehaviorState": {
+                      "BehaviorId": 1
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 50,
+        "name": "SpecialAbility"
+      }
+    }
+  ],
+  "PlayAnimationWhileStunned": true
+}

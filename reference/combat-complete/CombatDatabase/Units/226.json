@@ -1,0 +1,183 @@
+{
+  "Id": 219633407,
+  "Name": "Zombie Pigeon",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_zombie_pigeon",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "FlyingSpeed"
+          }
+        }
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 80,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "MinimumPoolUnlockLevel": 2,
+      "ScoreDecayRatePerSecondOverride": 1
+    }
+  },
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 4000,
+          "ScaledValue": {}
+        }
+      }
+    },
+    {
+      "AfterSpawnTargetableDelay": {
+        "TimeInMs": {
+          "Base": 4000,
+          "ScaledValue": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 22,
+            "name": "FlyingStat"
+          },
+          "Value": {
+            "Base": 1,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          8
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          70
+        ]
+      }
+    },
+    {
+      "key": "FlyingSpeed",
+      "value": {
+        "Values": [
+          60
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          60
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          700
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "pigeon",
+  "Tags": [
+    7,
+    14,
+    5
+  ],
+  "Behaviors": [
+    {
+      "Name": "Flying",
+      "Abilities": [
+        {
+          "Id": 2123260440,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Grounded",
+      "Abilities": [
+        {
+          "Id": 2123260480,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 2123260441,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 1690919164,
+  "ThreatVectorIds": [
+    19
+  ],
+  "LookupKey": "pigeon"
+}

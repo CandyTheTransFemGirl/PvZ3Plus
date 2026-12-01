@@ -1,0 +1,253 @@
+{
+  "Id": 2123260313,
+  "Name": "Plant_Sawgrass_PlantFood",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 9999,
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 900,
+            "BackwardDistanceInCentrids": 900
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      21,
+      1,
+      396119170
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2009201315,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LinearProjectile": {
+              "SpeedInCentigridsPerSec": 333,
+              "SpawnOffsetInCentigrids": {},
+              "PassThroughTargets": {
+                "Base": 9999,
+                "ScaledValue": {}
+              },
+              "AdditionalPassThroughTargets": {
+                "ScaledValue": {}
+              },
+              "HorizontalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              },
+              "VerticalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              }
+            }
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 500,
+            "DelayBetweenActionsInMs": 500,
+            "AdditionalActionsPerCycle": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "AttackSpeed",
+                  "ScaledBy": {
+                    "number": 3,
+                    "name": "PlantFoodLevel"
+                  }
+                }
+              }
+            },
+            "ScalableIntervalInMs": {
+              "Base": 1500,
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "Base": 500,
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ModifyValuePercent": {
+                      "Type": {
+                        "number": 1,
+                        "name": "Damage"
+                      },
+                      "Modifier": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "AttackSpeed",
+                            "ScaledBy": {
+                              "number": 3,
+                              "name": "PlantFoodLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 8,
+                        "name": "Slice"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "AdditionalActionTypes": [
+            {
+              "LinearProjectile": {
+                "SpeedInCentigridsPerSec": -333,
+                "SpawnOffsetInCentigrids": {},
+                "PassThroughTargets": {
+                  "Base": 9999,
+                  "ScaledValue": {}
+                },
+                "AdditionalPassThroughTargets": {
+                  "ScaledValue": {}
+                },
+                "HorizontalOffset": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                },
+                "VerticalOffset": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ],
+          "InheritTriggerTargeting": true
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Transform": {
+                      "OnlyChangeAnimationState": true
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ChangeBehaviorState": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

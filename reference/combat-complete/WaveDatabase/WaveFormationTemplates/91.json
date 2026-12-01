@@ -1,0 +1,32 @@
+{
+  "Id": 1734872464,
+  "Name": "Small_Mini_C_Center_Bottom_HikerArmor_ChickenWrangler",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "chickenwrangler"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "chickenwrangler"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "lumberjack",
+  "Id": 65,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 1800,
+      "SpawnWeight": 20,
+      "FeaturedSpawnWeight": 35,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 3,
+            "MaxSpawnCountPerLevel": 20
+          }
+        }
+      ],
+      "UnitTier": 2
+    }
+  }
+}

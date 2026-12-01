@@ -1,0 +1,36 @@
+{
+  "UnitLookupKey": "handlergarg",
+  "Id": 49,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 7026,
+      "SpawnWeight": 19,
+      "SpawnRules": [
+        {
+          "LaneTargeting": {
+            "PercentChance": 75,
+            "LaneTarget": {
+              "UnitCount": {
+                "UnitType": {
+                  "number": 1,
+                  "name": "Plants"
+                },
+                "SortType": {
+                  "number": 2,
+                  "name": "Most"
+                }
+              }
+            }
+          }
+        },
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 3
+          }
+        }
+      ],
+      "UnitTier": 1
+    }
+  }
+}

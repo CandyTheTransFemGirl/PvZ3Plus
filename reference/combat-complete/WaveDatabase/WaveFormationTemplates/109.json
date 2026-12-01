@@ -1,0 +1,34 @@
+{
+  "Id": 1868617953,
+  "Name": "Small_Mini_C_Center_Top_Hiker_HikerArmor",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "hikerbuckethead"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "Id": 658588578,
+  "Name": "Plant_GrapesOfWrath_Primary",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "Priority": {
+      "number": 4,
+      "name": "TargetPrioritizeClosestToHouse"
+    },
+    "TargetingStrategy": {
+      "BoardLocation": {
+        "TargetPatternId": 743340386,
+        "RowLocality": {
+          "number": 1,
+          "name": "TargetRelativeToBoardOrigin"
+        },
+        "ColumnLocality": {
+          "number": 1,
+          "name": "TargetRelativeToBoardOrigin"
+        },
+        "TargetType": {
+          "number": 4,
+          "name": "SpawnTargetCellsWithZombies"
+        },
+        "LookAheadMs": 1200
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      0,
+      1
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "Base": 1000,
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2009201546,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "Base": 7,
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LobberProjectile": {
+              "FlightTimeInMs": 700,
+              "MaxHeightInCentiGrids": 150,
+              "OnlyHitsTarget": true,
+              "CanFireAcrossLanes": true
+            }
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 600,
+              "ScaledValue": {}
+            },
+            "IsUnaffectedByAttackSpeed": true,
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 2009201547,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        }
+                      },
+                      "HasRandomSpawnOffset": true,
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ]
+}

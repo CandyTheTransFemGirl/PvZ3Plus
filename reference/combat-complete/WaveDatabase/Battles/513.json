@@ -1,0 +1,44 @@
+{
+  "Id": 422066275,
+  "LawnMowerCharges": 1,
+  "Name": "LawnPatrol_Balloonatic_Level015",
+  "BoardVisualAlias": "volcano_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    11,
+    1,
+    18
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1278687222,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "SaganakiBlasts",
+    "SaganakiBlasts_3",
+    "Water",
+    "Water_3"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    52,
+    53,
+    413
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "volcanobrowncoat",
+    "volcanoconehead",
+    "volcanobuckethead",
+    "balloonatic",
+    "digger",
+    "stealthimp"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "stealthimp"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

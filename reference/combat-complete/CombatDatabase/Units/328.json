@@ -1,0 +1,251 @@
+{
+  "Id": 839847981,
+  "Name": "Sunflower Seed Tier 2 Hybrid",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_sunflowerseed",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 75,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 75
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 100,
+      "IsSelectableInLoadout": true,
+      "LoadoutSortOrder": 2
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {}
+    }
+  ],
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          3250,
+          3738,
+          4298,
+          4943,
+          5684,
+          6537,
+          7517,
+          8645,
+          9942,
+          11433
+        ]
+      }
+    },
+    {
+      "key": "SunBonus",
+      "value": {
+        "Values": [
+          50,
+          52,
+          54,
+          56,
+          58,
+          60,
+          62,
+          64,
+          66,
+          68
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "sunflowerseed",
+  "Tags": [
+    22,
+    1938688859,
+    130728698,
+    1495800523
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 255201484,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 342964824,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 876184649,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 1373485601,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 4614100,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 878490436,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 777718778,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "ThreatVectorIds": [
+    64
+  ],
+  "LookupKey": "sunflowerseed"
+}

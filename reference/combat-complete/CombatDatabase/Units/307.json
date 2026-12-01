@@ -1,0 +1,74 @@
+{
+  "Id": 673835732,
+  "Name": "SlimyRain",
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    }
+  ],
+  "Alias": "slimyrain",
+  "Tags": [
+    1748911849,
+    1854179387
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 676966844,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "FullBoard"
+    }
+  ],
+  "ThreatVectorIds": [
+    1217181638
+  ],
+  "LookupKey": "slimyrain"
+}

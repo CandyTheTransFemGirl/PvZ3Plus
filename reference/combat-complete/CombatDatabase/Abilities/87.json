@@ -1,0 +1,204 @@
+{
+  "Id": 1278021079,
+  "Name": "Plant_PotatoMineOnDeathExplosion_Primary",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 999,
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 1490370696
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "MainTargets"
+          }
+        }
+      },
+      "Max": {
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "MainTargets"
+          }
+        }
+      }
+    },
+    "Tags": [
+      1257970868,
+      100900256,
+      0,
+      1
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 7,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 1200,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      2074622736
+                    ],
+                    "EvaluationType": {
+                      "number": 2,
+                      "name": "MustNotHaveAnyOf"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "ShouldOverrideDamageStat": true,
+                      "DamageOverride": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "Damage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Knockback": {
+                      "DistanceInCentigrids": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "KnockbackDistance",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      },
+                      "SpeedInCentigridsPerSec": {
+                        "Base": 800,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "DestroySelf": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "SecondaryTargets"
+                  }
+                }
+              },
+              "Max": {
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "SecondaryTargets"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

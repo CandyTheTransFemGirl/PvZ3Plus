@@ -1,0 +1,106 @@
+{
+  "Id": 1499553753,
+  "Name": "Zombomination #4: Trouthouse Toilet",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_obstacle_trouthousetoilet",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 150,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "OccupiesCell": true,
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 19,
+            "name": "StatusEffectResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 41,
+            "name": "KinematicMovementImmunityStat"
+          },
+          "Value": {
+            "Base": 1,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          1073927805
+        ]
+      }
+    },
+    {
+      "ChangeCellTags": {
+        "AddTags": [
+          1967187366
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          839
+        ]
+      }
+    }
+  ],
+  "Alias": "trouthousetoilet",
+  "Tags": [
+    27,
+    1134214690
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "Material": {
+    "number": 10,
+    "name": "MaterialGravestone"
+  },
+  "DamageTypeId": 18,
+  "LookupKey": "trouthousetoilet"
+}

@@ -1,0 +1,33 @@
+{
+  "Id": 793844209,
+  "Name": "Med_>_Center_Bowling_Imps",
+  "Spawns": [
+    {
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 9000,
+      "UnitLookupKey": "bowlingzombie"
+    }
+  ]
+}

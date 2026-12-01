@@ -1,0 +1,38 @@
+{
+  "Id": 437470890,
+  "Name": "Med_<_Armor_Digger",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "digger"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "digger"
+    }
+  ]
+}

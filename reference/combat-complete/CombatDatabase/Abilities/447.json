@@ -1,0 +1,240 @@
+{
+  "Id": 346188557,
+  "Name": "Obstacle_WaterPuddle_ApplySoaked",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 5,
+      "name": "Plants"
+    },
+    "MaxTargets": 9999,
+    "TargetCriteria": [
+      {
+        "StatComparison": {
+          "StatType": {
+            "number": 76,
+            "name": "WetStat"
+          },
+          "Comparison": {
+            "number": 2,
+            "name": "ComparisonLessThanOrEqual"
+          },
+          "StatValue": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      {
+        "Tags": {
+          "Tags": [
+            27
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 1
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      5
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "Base": 1000,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 1000,
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2009201542,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 76,
+                            "name": "WetStat"
+                          },
+                          "Value": {
+                            "Base": 1,
+                            "ScaledValue": {}
+                          },
+                          "ReplaceSelf": true
+                        }
+                      ],
+                      "Duration": {
+                        "Permanent": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 76,
+                            "name": "WetStat"
+                          },
+                          "Value": {
+                            "Base": 1,
+                            "ScaledValue": {}
+                          },
+                          "ReplaceSelf": true
+                        }
+                      ],
+                      "Duration": {
+                        "Permanent": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ModifyDamageType": {
+                      "DamageTypeId": 524664841
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 6,
+              "name": "Zombies"
+            },
+            "MaxTargets": 9999,
+            "TargetCriteria": [
+              {
+                "StatComparison": {
+                  "StatType": {
+                    "number": 76,
+                    "name": "WetStat"
+                  },
+                  "Comparison": {
+                    "number": 2,
+                    "name": "ComparisonLessThanOrEqual"
+                  },
+                  "StatValue": {
+                    "ScaledValue": {}
+                  }
+                }
+              },
+              {
+                "Tags": {
+                  "Tags": [
+                    27
+                  ]
+                }
+              }
+            ],
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 1
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            },
+            "Tags": [
+              2100635465,
+              5,
+              1,
+              1073628375
+            ]
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

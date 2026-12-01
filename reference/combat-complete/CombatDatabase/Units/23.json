@@ -1,0 +1,243 @@
+{
+  "Id": 1151307795,
+  "Name": "Caustic Citrus Tier #3: Expl-OJ",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_exploj",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 200,
+      "IsSelectableInLoadout": true
+    }
+  },
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    },
+    {
+      "AfterSpawnTargetableDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          1350,
+          1553,
+          1785,
+          2053,
+          2361,
+          2715,
+          3123,
+          3591,
+          4130,
+          4749
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          1980,
+          2277,
+          2619,
+          3011,
+          3463,
+          3982,
+          4580,
+          5267,
+          6057,
+          6965
+        ]
+      }
+    },
+    {
+      "key": "AcidicDuration",
+      "value": {
+        "Values": [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "key": "MaxUnitsSpawned",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          85,
+          98,
+          112,
+          129,
+          149,
+          171,
+          197,
+          226,
+          260,
+          299
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "NumberOfCharges",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "exploj",
+  "Tags": [
+    1,
+    1938688859,
+    1577809005
+  ],
+  "Behaviors": [
+    {
+      "Id": 1,
+      "Name": "Default OnDeath",
+      "Abilities": [
+        {
+          "Id": 244415520,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1071500177,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 12,
+  "ThreatVectorIds": [
+    61,
+    2,
+    69
+  ],
+  "LookupKey": "exploj"
+}

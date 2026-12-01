@@ -1,0 +1,274 @@
+{
+  "Id": 544378803,
+  "Name": "Bamboo Shoots Payload",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          550,
+          633,
+          727,
+          836,
+          962,
+          1106,
+          1272,
+          1463,
+          1682,
+          1935
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          170,
+          196,
+          225,
+          259,
+          297,
+          342,
+          393,
+          452,
+          520,
+          598
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          7000,
+          7000,
+          7000,
+          7000,
+          7000,
+          7000,
+          7000,
+          7000,
+          7000,
+          7000
+        ]
+      }
+    },
+    {
+      "key": "GameDamage",
+      "value": {
+        "Values": [
+          282,
+          282,
+          367,
+          367,
+          367,
+          478,
+          478,
+          478,
+          478,
+          622,
+          809,
+          809,
+          1052,
+          1052,
+          1052,
+          1052,
+          1052,
+          1368,
+          1368,
+          1779
+        ]
+      }
+    },
+    {
+      "key": "KnockbackDistance",
+      "value": {
+        "Values": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
+    },
+    {
+      "key": "AttackCooldown",
+      "value": {
+        "Values": [
+          5000,
+          4876,
+          4876,
+          4876,
+          4876,
+          4876,
+          4751,
+          4751,
+          4627,
+          4252,
+          4252,
+          4252,
+          4252,
+          4127,
+          4127,
+          4127,
+          4003,
+          4003,
+          4003,
+          3628
+        ]
+      }
+    },
+    {
+      "key": "LoadingTime",
+      "value": {
+        "Values": [
+          2500,
+          2438,
+          2438,
+          2438,
+          2438,
+          2438,
+          2376,
+          2376,
+          2313,
+          2126,
+          2126,
+          2126,
+          2126,
+          2064,
+          2064,
+          2064,
+          2001,
+          2001,
+          2001,
+          1814
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          30,
+          35,
+          40,
+          46,
+          52,
+          60,
+          69,
+          80,
+          92,
+          106
+        ]
+      }
+    },
+    {
+      "key": "SecondaryTargets",
+      "value": {
+        "Values": [
+          3
+        ]
+      }
+    }
+  ],
+  "Alias": "bambooshootspayload",
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 267152603,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "DamageTypeId": 17,
+  "LookupKey": "bambooshootspayload"
+}

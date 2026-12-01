@@ -1,0 +1,158 @@
+{
+  "Id": 720185969,
+  "Name": "rogue_Hazard_SpawnChickens_At50Health",
+  "SourceType": {
+    "number": 1,
+    "name": "CombatModifier"
+  },
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "TargetPattern": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    },
+    "IgnoreCooldownReduction": true
+  },
+  "SourceUnitId": 1086016194,
+  "TriggerData": {
+    "Trigger": {
+      "number": 6,
+      "name": "OnTakeAnyDamage"
+    },
+    "TriggerConstraints": [
+      {
+        "HealthThreshold": {
+          "HealthPercent": {
+            "Base": 50,
+            "ScaledValue": {}
+          }
+        }
+      }
+    ],
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 200,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 850,
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 2009201331,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        }
+                      },
+                      "DelayBetweenSpawns": 75,
+                      "HasRandomSpawnOffset": true,
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "Base": 300,
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "Base": 75,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 8,
+              "name": "BoardLocation"
+            },
+            "MaxTargets": 1,
+            "Priority": {
+              "number": 5,
+              "name": "TargetPrioritizeAny"
+            },
+            "TargetingStrategy": {
+              "BoardLocation": {
+                "TargetPatternId": 840457828,
+                "ShiftOutOfRowBoundsLocatonsIn": true,
+                "ShiftOutOfColumnBoundsLocationsIn": true
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 50,
+        "name": "SpecialAbility"
+      }
+    }
+  ],
+  "EmptySourceUnit": true
+}

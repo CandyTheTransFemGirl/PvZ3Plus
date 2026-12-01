@@ -1,0 +1,187 @@
+{
+  "Id": 316087552,
+  "Name": "Plant_Zapture_Primary",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "Priority": {
+      "number": 10,
+      "name": "TargetPrioritizeUnitAndPushedObstacles"
+    },
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 1200
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      48754256
+    ],
+    "SecondaryPriorities": [
+      {
+        "number": 0,
+        "name": "TargetPrioritizeClosest"
+      }
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "AttackSpeed"
+        }
+      }
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1636065239,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LinearProjectile": {
+              "SpeedInCentigridsPerSec": 667,
+              "SpawnOffsetInCentigrids": {
+                "X": -20,
+                "Y": 20
+              },
+              "PassThroughTargets": {
+                "IsScaled": true,
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "TargetsPierced",
+                    "ScaledBy": {
+                      "number": 1,
+                      "name": "UnitLevel"
+                    }
+                  }
+                }
+              },
+              "AdditionalPassThroughTargets": {
+                "ScaledValue": {}
+              },
+              "HorizontalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              },
+              "VerticalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              }
+            }
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 500,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "AttackSpeed",
+                  "ScaledBy": {
+                    "number": 1,
+                    "name": "UnitLevel"
+                  }
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "ShouldOverrideDamageStat": true,
+                      "DamageOverride": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SecondaryDamage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 7,
+                        "name": "Pierce"
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ArmorPiercing": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ],
+  "RapidFireEligible": true
+}

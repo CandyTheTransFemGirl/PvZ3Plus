@@ -1,0 +1,171 @@
+{
+  "Id": 358699642,
+  "Name": "rogue_perk_cheap_shot",
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        286889748,
+        5,
+        1378765074
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                286889748,
+                5,
+                1378765074
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1350042800,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Damage Increase",
+                "Value": 50
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "50"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                286889748,
+                5,
+                1378765074
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1350042800,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Damage Increase",
+                "Value": 100
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "100"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                286889748,
+                5,
+                1378765074
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1350042800,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Damage Increase",
+                "Value": 150
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "150"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                286889748,
+                5,
+                1378765074
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1350042800,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Damage Increase",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "200"
+      ]
+    }
+  ]
+}

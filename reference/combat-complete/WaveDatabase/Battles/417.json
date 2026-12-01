@@ -1,0 +1,43 @@
+{
+  "Id": 2110503367,
+  "LawnMowerCharges": 1,
+  "Name": "LawnPatrol_Cabbagevolt_Catapulp_Level010",
+  "BoardVisualAlias": "campground_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    1,
+    23,
+    16
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 176734527,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Medium",
+    "Water",
+    "Water_3"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    414
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "duckytubezombie",
+    "duckytubeconehead",
+    "duckytubebuckethead",
+    "imp",
+    "canoezombie",
+    "lumberjack",
+    "balloonzombiesoaked"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "canoezombie",
+    "lumberjack",
+    "balloonzombiesoaked"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

@@ -1,0 +1,202 @@
+{
+  "Id": 749089231,
+  "Name": "Puff-Shroom Tier 2 Hybrid",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_puffshroom",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 150,
+      "CooldownInMs": 8000,
+      "IsSelectableInLoadout": true,
+      "LoadoutSortOrder": 3
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "X": 35,
+        "Y": 20
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          550,
+          633,
+          727,
+          836,
+          962,
+          1106,
+          1272,
+          1463,
+          1682,
+          1935
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          72,
+          83,
+          95,
+          110,
+          126,
+          145,
+          167,
+          192,
+          220,
+          253
+        ]
+      }
+    },
+    {
+      "key": "AbilityCooldown",
+      "value": {
+        "Values": [
+          1250
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          11,
+          13,
+          15,
+          17,
+          19,
+          22,
+          25,
+          29,
+          34,
+          39
+        ]
+      }
+    },
+    {
+      "key": "Range",
+      "value": {
+        "Values": [
+          375
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "puffshroom",
+  "Tags": [
+    555677190,
+    261012144
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1250564585,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 522779701,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 15,
+  "ThreatVectorIds": [
+    39,
+    44,
+    6,
+    74
+  ],
+  "LookupKey": "puffshroom"
+}

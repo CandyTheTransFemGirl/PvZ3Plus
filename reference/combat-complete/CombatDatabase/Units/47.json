@@ -1,0 +1,296 @@
+{
+  "Id": 1295382979,
+  "Name": "Three-Nut Tier 3 Hybrid",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_threepeanut",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 75,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 75
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 250,
+      "IsSelectableInLoadout": true,
+      "LoadoutSortOrder": 3
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "X": 70,
+        "Y": 310
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 1000,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          18000,
+          20700,
+          23805,
+          27376,
+          31482,
+          36204,
+          41635,
+          47880,
+          55062,
+          63322
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          67,
+          77,
+          89,
+          102,
+          117,
+          135,
+          155,
+          178,
+          205,
+          236
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000
+        ]
+      }
+    },
+    {
+      "key": "TC_ExtraShots",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "TC_PeasFired",
+      "value": {
+        "Values": [
+          2
+        ]
+      }
+    },
+    {
+      "key": "TC_ShotInterval",
+      "value": {
+        "Values": [
+          250
+        ]
+      }
+    },
+    {
+      "key": "PF_ExtraShots",
+      "value": {
+        "Values": [
+          49
+        ]
+      }
+    },
+    {
+      "key": "PF_PeasFired",
+      "value": {
+        "Values": [
+          50
+        ]
+      }
+    },
+    {
+      "key": "PF_ShotInterval",
+      "value": {
+        "Values": [
+          61
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "threepeanut",
+  "Tags": [
+    555677190,
+    22,
+    2,
+    681505875,
+    1120990114
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 959967845,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1025385182,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 4614100,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 878490436,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Damaged",
+      "Abilities": [
+        {
+          "Id": 1213151896,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 15,
+  "ThreatVectorIds": [
+    39,
+    6,
+    38,
+    64,
+    105
+  ],
+  "LookupKey": "threepeanut"
+}

@@ -1,0 +1,189 @@
+{
+  "Id": 762805918,
+  "Name": "Screen Door",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_obstacle_screendoor",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 285,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 14,
+            "name": "StunResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 15,
+            "name": "FreezeResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 16,
+            "name": "ChillResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          1073927805,
+          29,
+          2100706593,
+          481234946,
+          2082141164
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          5387
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          500
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1000
+        ]
+      }
+    }
+  ],
+  "Alias": "screendoor",
+  "Tags": [
+    27,
+    1953139110,
+    2134440448,
+    1516695833
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1566659451,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 1947240046,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 1916117280,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 3,
+    "name": "MaterialMetal"
+  },
+  "DamageTypeId": 18,
+  "LookupKey": "screendoor",
+  "WeakAgainstModifierOverride": 100
+}

@@ -1,0 +1,246 @@
+{
+  "Id": 39202653,
+  "Name": "Stats_Obstacle_Fire_X_Frosted_Bonfire",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          1100,
+          1265,
+          1455,
+          1673,
+          1924,
+          2212,
+          2544,
+          2926,
+          3365,
+          3870
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          100,
+          316,
+          364,
+          418,
+          481,
+          553,
+          636,
+          732,
+          841,
+          967
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          5,
+          5
+        ]
+      }
+    },
+    {
+      "key": "AcidicDamage",
+      "value": {
+        "Values": [
+          50,
+          55,
+          55,
+          55,
+          60,
+          60,
+          60,
+          65,
+          65,
+          65,
+          65,
+          65,
+          70,
+          70,
+          70,
+          75,
+          75,
+          50,
+          50,
+          50
+        ]
+      }
+    },
+    {
+      "key": "AcidicDuration",
+      "value": {
+        "Values": [
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000
+        ]
+      }
+    },
+    {
+      "key": "AcidCloudDuration",
+      "value": {
+        "Values": [
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          20000,
+          2000,
+          2000,
+          2000,
+          2000
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          200,
+          230,
+          265,
+          304,
+          350,
+          402,
+          463,
+          532,
+          612,
+          704
+        ]
+      }
+    },
+    {
+      "key": "ObstacleLifespan",
+      "value": {
+        "Values": [
+          2500
+        ]
+      }
+    }
+  ],
+  "Alias": "firexfrosted",
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1993478703,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "firexfrosted"
+}

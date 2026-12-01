@@ -1,0 +1,64 @@
+{
+  "Id": 2009201545,
+  "Name": "Trick - Lightning Storm A (Old)",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_obstacle_tricklightningstrike",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "IgnoresCollisions": true
+  },
+  "UnitProperties": {
+    "Zombie": {}
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1969569547
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    }
+  ],
+  "Alias": "tricklightningstorma",
+  "Tags": [
+    24,
+    1615882959
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1726025338,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "tricklightningstorma"
+}

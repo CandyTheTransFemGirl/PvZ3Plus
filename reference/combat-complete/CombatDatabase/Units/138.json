@@ -1,0 +1,67 @@
+{
+  "Id": 1845854940,
+  "Name": "Trick - Tutorial Tag Zombies",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "IgnoresCollisions": true
+  },
+  "UnitProperties": {
+    "Zombie": {}
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1969569547
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "tricktutorialtagzombies",
+  "Tags": [
+    24
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1325052304,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "tricktutorialtagzombies"
+}

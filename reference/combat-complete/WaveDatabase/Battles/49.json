@@ -1,0 +1,51 @@
+{
+  "Id": 1145950563,
+  "LawnMowerCharges": 1,
+  "Name": "Expedition_Volcano01_Level030",
+  "BoardVisualAlias": "volcano_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    14,
+    11,
+    1368075324,
+    18
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 176734527,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Cheese",
+    "Cheese_Easy",
+    "SaganakiBlasts",
+    "SaganakiBlasts_3",
+    "CheeseTile",
+    "CheeseTile_2"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    127,
+    161,
+    162,
+    163,
+    164
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "volcanobrowncoat",
+    "volcanoconehead",
+    "volcanobuckethead",
+    "imp",
+    "nachonautimp",
+    "volcanologist",
+    "gargantuar"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "nachonautimp",
+    "volcanobuckethead"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

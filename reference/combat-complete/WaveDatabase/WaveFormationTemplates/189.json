@@ -1,0 +1,47 @@
+{
+  "Id": 509991265,
+  "Name": "Med_X_Center_Armor_Landscaper",
+  "Spawns": [
+    {
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "landscaper"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "landscaper"
+    },
+    {
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "conehead"
+    }
+  ]
+}

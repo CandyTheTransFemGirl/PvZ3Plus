@@ -1,0 +1,69 @@
+{
+  "Id": 357633602,
+  "LawnMowerCharges": 1,
+  "Name": "Expedition_Camp01_Level021New",
+  "BoardVisualAlias": "campground_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    1,
+    9,
+    5,
+    17,
+    16,
+    23
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 176734527,
+  "BattleGenerationTags": [
+    "Water",
+    "Water_Hard",
+    "Gravestones",
+    "Gravestones_Easy",
+    "BarrenSoil",
+    "BarrenSoil_Easy"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    106,
+    112,
+    293,
+    294,
+    295,
+    296,
+    297,
+    313,
+    314,
+    315,
+    316,
+    317
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "hiker",
+    "hikerconehead",
+    "hikerbuckethead",
+    "imp",
+    "duckytubezombie",
+    "duckytubeconehead",
+    "duckytubebuckethead",
+    "canoezombie",
+    "screendoorzombie",
+    "zscoutleader"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "canoezombie",
+    "screendoorzombie",
+    "zscoutleader"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

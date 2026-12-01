@@ -1,0 +1,47 @@
+{
+  "Id": 576273523,
+  "LawnMowerCharges": 1,
+  "Name": "Arc01_Issue_01_Level0355",
+  "BoardVisualAlias": "sewers",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    13,
+    19,
+    1
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 176734527,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "DarkTile",
+    "DarkTile_2",
+    "LightTile",
+    "Water",
+    "Water_0"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    278,
+    279
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "beachbrowncoat",
+    "beachconehead",
+    "beachbuckethead",
+    "imp",
+    "volleyballzombie",
+    "deadlift",
+    "pigeonfeeder"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "pigeonfeeder",
+    "volleyballzombie",
+    "deadlift"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

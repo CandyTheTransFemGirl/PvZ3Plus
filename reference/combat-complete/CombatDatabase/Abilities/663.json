@@ -1,0 +1,174 @@
+{
+  "Id": 936803648,
+  "Name": "Zombie_Landscaper_ProtectionTagLoop",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 3,
+      "name": "Allies"
+    },
+    "MaxTargets": 999,
+    "Priority": {
+      "number": 10,
+      "name": "TargetPrioritizeUnitAndPushedObstacles"
+    },
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            619654523
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 100,
+            "BackwardDistanceInCentrids": 50
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "Base": 100,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 100,
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2052927028,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "AddTag": {
+                      "Tag": 619654523
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "RemoveTag": {
+                      "Tag": 619654523
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 3,
+              "name": "Allies"
+            },
+            "MaxTargets": 999,
+            "Priority": {
+              "number": 10,
+              "name": "TargetPrioritizeUnitAndPushedObstacles"
+            },
+            "TargetCriteria": [
+              {
+                "Tags": {
+                  "Tags": [
+                    619654523
+                  ],
+                  "MustHaveTags": true
+                }
+              }
+            ],
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 377613901,
+                "IncludeOutOfBoundsTargets": true
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

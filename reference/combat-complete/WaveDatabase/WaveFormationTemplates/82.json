@@ -1,0 +1,30 @@
+{
+  "Id": 1676209551,
+  "Name": "Small_Mini_Diamond_Center_Armor_ChickenWrangler",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "chickenwrangler"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "browncoat"
+    }
+  ]
+}

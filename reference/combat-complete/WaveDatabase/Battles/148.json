@@ -1,0 +1,161 @@
+{
+  "Id": 1393518376,
+  "LawnMowerCharges": 1,
+  "Name": "Test_PreSpawn_05",
+  "PreSpawnedUnits": [
+    {
+      "UnitLookupKey": "waterpuddle"
+    },
+    {
+      "Row": 2,
+      "UnitLookupKey": "waterpuddle"
+    },
+    {
+      "Row": 4,
+      "UnitLookupKey": "waterpuddle"
+    },
+    {
+      "Row": 1,
+      "Column": 1,
+      "UnitLookupKey": "waterpuddle"
+    },
+    {
+      "Row": 3,
+      "Column": 1,
+      "UnitLookupKey": "waterpuddle"
+    },
+    {
+      "Column": 2,
+      "UnitLookupKey": "waterpuddle"
+    },
+    {
+      "Row": 2,
+      "Column": 2,
+      "UnitLookupKey": "waterpuddle"
+    },
+    {
+      "Row": 4,
+      "Column": 2,
+      "UnitLookupKey": "waterpuddle"
+    },
+    {
+      "Row": 1,
+      "Column": 9,
+      "UnitLookupKey": "cheesetile"
+    },
+    {
+      "Row": 3,
+      "Column": 9,
+      "UnitLookupKey": "cheesetile"
+    },
+    {
+      "Row": 1,
+      "Column": 8,
+      "UnitLookupKey": "wranglekelp"
+    },
+    {
+      "Row": 3,
+      "Column": 8,
+      "UnitLookupKey": "wranglekelp"
+    },
+    {
+      "Row": 1,
+      "Column": 1,
+      "UnitLookupKey": "prickerelweed"
+    },
+    {
+      "Row": 3,
+      "Column": 1,
+      "UnitLookupKey": "prickerelweed"
+    },
+    {
+      "Column": 2,
+      "UnitLookupKey": "buzzchoy"
+    },
+    {
+      "Row": 2,
+      "Column": 2,
+      "UnitLookupKey": "dangerine"
+    },
+    {
+      "Row": 4,
+      "Column": 2,
+      "UnitLookupKey": "sunflowerseed"
+    }
+  ],
+  "BoardVisualAlias": "frontyard_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    9,
+    8,
+    16
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1948416643,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Gravestones",
+    "Gravestones_Easy",
+    "LightningStrikes"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoat",
+    "conehead",
+    "buckethead",
+    "imp",
+    "acrobatimp",
+    "chickenwrangler"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "acrobatimp",
+    "chickenwrangler"
+  ],
+  "LawnMowerUnitLookupKey": "mo",
+  "Events": [
+    {
+      "TargetWaveIndex": 13,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 1232106847
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 16,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 2062563302
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 19,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 111420801
+        }
+      }
+    }
+  ]
+}

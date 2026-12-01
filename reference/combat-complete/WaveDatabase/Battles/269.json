@@ -1,0 +1,47 @@
+{
+  "Id": 1735058124,
+  "LawnMowerCharges": 1,
+  "Name": "LawnPatrol_CanoeZombie_Level008",
+  "BoardVisualAlias": "campground_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    1,
+    17,
+    23
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1278687222,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Water",
+    "Water_2"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    69,
+    71,
+    72,
+    311,
+    312
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "hiker",
+    "hikerconehead",
+    "hikerbuckethead",
+    "canoezombie",
+    "zscoutimpflag2",
+    "duckytubezombie",
+    "duckytubeconehead",
+    "duckytubebuckethead"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "duckytubeconehead",
+    "duckytubebuckethead"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

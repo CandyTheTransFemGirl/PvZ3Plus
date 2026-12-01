@@ -1,0 +1,248 @@
+{
+  "Id": 1476941278,
+  "Name": "Volcano Garg (Fon-Doom)",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_zombie_volcanogarg",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "MovementSpeed"
+          }
+        }
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 100,
+    "HeightInCentigrids": 575,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "Score": 500,
+      "MinimumPoolUnlockLevel": 25,
+      "SpawnOffsetX": 75,
+      "SortPriority": 12,
+      "HasScoreDecayRatePerSecondOverride": true,
+      "ScoreDecayRatePerSecondOverride": 10
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "Y": 300
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 75,
+            "name": "ParchedStat"
+          },
+          "Value": {
+            "Base": 1,
+            "ScaledValue": {}
+          },
+          "ReplaceSelf": true
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          7026
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          2850
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          3000
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          23
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "SnowpeaterDamage",
+      "value": {
+        "Values": [
+          150,
+          180,
+          216,
+          259,
+          259,
+          311,
+          373,
+          448,
+          537,
+          774,
+          1115,
+          1337,
+          1605,
+          1926,
+          1926,
+          2311,
+          2773,
+          3328,
+          3993,
+          5751
+        ]
+      }
+    },
+    {
+      "key": "SnowpeaterFreeze",
+      "value": {
+        "Values": [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ]
+      }
+    }
+  ],
+  "Alias": "volcanogarg",
+  "Tags": [
+    1382142219,
+    1009031253
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1012196746,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 176780594,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 141291530,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "AnimationLinkingId": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Counter-Interaction",
+      "Abilities": [
+        {
+          "Id": 1344363800,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 1485690251,
+  "ThreatVectorIds": [
+    21,
+    4,
+    52
+  ],
+  "LookupKey": "volcanogarg",
+  "WeakAgainstUnitIds": [
+    508622682
+  ],
+  "WeaknessCutoffForRecommendations": 1
+}

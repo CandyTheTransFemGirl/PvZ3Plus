@@ -1,0 +1,49 @@
+{
+  "Id": 1605002794,
+  "Name": "Med_Diamond_Center_HikerArmor_Balloon_Parasol",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "balloonzombie"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "hikerconehead"
+    }
+  ]
+}

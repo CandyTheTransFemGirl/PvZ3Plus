@@ -1,0 +1,46 @@
+{
+  "Id": 634914678,
+  "LawnMowerCharges": 1,
+  "Name": "LawnPatrol_FonDoom_Level010",
+  "BoardVisualAlias": "volcano_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    14,
+    11,
+    18
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 176734527,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Cheese",
+    "Cheese_Hard",
+    "SaganakiBlasts",
+    "SaganakiBlasts_2"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    133,
+    134,
+    135,
+    136,
+    137
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "volcanobrowncoat",
+    "volcanoconehead",
+    "volcanobuckethead",
+    "volcanogarg",
+    "batterzombie",
+    "deadlift"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "deadlift"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

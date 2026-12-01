@@ -1,0 +1,19 @@
+{
+  "UnitLookupKey": "chickenwrangler",
+  "Id": 27,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 2189,
+      "SpawnWeight": 15,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 3,
+            "MaxSpawnCountPerLevel": 20
+          }
+        }
+      ],
+      "UnitTier": 2
+    }
+  }
+}

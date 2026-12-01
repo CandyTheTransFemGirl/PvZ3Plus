@@ -1,0 +1,290 @@
+{
+  "Id": 662185437,
+  "Name": "Pea-nut Tier 2 Hybrid",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_peanut",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 150,
+      "IsSelectableInLoadout": true,
+      "LoadoutSortOrder": 3
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "X": 80,
+        "Y": 40
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          6500,
+          7475,
+          8596,
+          9886,
+          11369,
+          13074,
+          15035,
+          17290,
+          19884,
+          22866
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          31,
+          36,
+          41,
+          47,
+          54,
+          62,
+          72,
+          82,
+          95,
+          109
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "key": "TC_ExtraShots",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "TC_PeasFired",
+      "value": {
+        "Values": [
+          2
+        ]
+      }
+    },
+    {
+      "key": "TC_ShotInterval",
+      "value": {
+        "Values": [
+          250
+        ]
+      }
+    },
+    {
+      "key": "PF_ExtraShots",
+      "value": {
+        "Values": [
+          49
+        ]
+      }
+    },
+    {
+      "key": "PF_PeasFired",
+      "value": {
+        "Values": [
+          50
+        ]
+      }
+    },
+    {
+      "key": "PF_ShotInterval",
+      "value": {
+        "Values": [
+          61
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          81,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "peanut",
+  "Tags": [
+    555677190
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1153043554,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 2068683119,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 4614100,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 878490436,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Damaged",
+      "Abilities": [
+        {
+          "Id": 1854806823,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 15,
+  "ThreatVectorIds": [
+    39,
+    6,
+    38
+  ],
+  "LookupKey": "peanut"
+}

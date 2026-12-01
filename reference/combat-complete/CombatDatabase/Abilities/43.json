@@ -1,0 +1,169 @@
+{
+  "Id": 1163987870,
+  "Name": "Trick_VolcanicBlast_Left",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 8,
+      "name": "BoardLocation"
+    },
+    "Priority": {
+      "number": 2,
+      "name": "TargetPrioritizeRandom"
+    },
+    "IsLockedToTargets": true,
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            143621115
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "BoardLocation": {
+        "TargetPatternId": 1141546555,
+        "RowLocality": {
+          "number": 1,
+          "name": "TargetRelativeToBoardOrigin"
+        },
+        "ColumnLocality": {
+          "number": 1,
+          "name": "TargetRelativeToBoardOrigin"
+        },
+        "TargetType": {
+          "number": 2,
+          "name": "SpawnTargetVacantCell"
+        },
+        "FallbackBehaviour": {
+          "number": 1,
+          "name": "FallbackPickFromTargetArea"
+        }
+      }
+    },
+    "UseMinMaxTargets": true,
+    "MinMaxTargets": {
+      "Min": {
+        "Base": 3,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 5,
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2009201571,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 4000,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 5000,
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 2009201572,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        }
+                      },
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "DestroySelf": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ]
+}

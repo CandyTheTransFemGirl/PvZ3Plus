@@ -1,0 +1,49 @@
+{
+  "Id": 1455924890,
+  "Name": "Med_Double_Wall_VolcanoArmor_Volcanologist",
+  "Spawns": [
+    {
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanologist"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanologist"
+    }
+  ]
+}

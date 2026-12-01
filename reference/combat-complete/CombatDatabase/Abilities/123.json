@@ -1,0 +1,201 @@
+{
+  "Id": 1369764386,
+  "Name": "Plant_ChainSawGrass_Attack",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 55,
+            "BackwardDistanceInCentrids": 55
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "AttackSpeed",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      },
+      "Max": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "AttackSpeed",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 414950130,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      },
+      {
+        "OnCellWithTags": {
+          "Tags": [
+            143621115
+          ],
+          "EvaluationType": {
+            "number": 2,
+            "name": "MustNotHaveAnyOf"
+          }
+        }
+      }
+    ],
+    "NumCharges": {
+      "IsScaled": true,
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "NumberOfCharges"
+        }
+      }
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Melee": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 600,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "AttackSpeed"
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 8,
+                        "name": "Slice"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      619654523
+                    ],
+                    "EvaluationType": {
+                      "number": 2,
+                      "name": "MustNotHaveAnyOf"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ArmorPiercing": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 2,
+              "name": "Enemies"
+            },
+            "MaxTargets": 999,
+            "Priority": {
+              "number": 5,
+              "name": "TargetPrioritizeAny"
+            },
+            "TargetingStrategy": {
+              "Lane": {
+                "Lanes": [
+                  {
+                    "ForwardDistanceInCentrids": 55,
+                    "BackwardDistanceInCentrids": 55
+                  }
+                ]
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            },
+            "Tags": [
+              1
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "RapidFireEligible": true
+}

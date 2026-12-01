@@ -1,0 +1,160 @@
+{
+  "Id": 785338823,
+  "Name": "rogue_spwnr_garg",
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    },
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "SpawnInitialDelay"
+            }
+          }
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 1001,
+            "name": "DesignCustomStat1"
+          },
+          "Value": {
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "Lifespan": {
+        "TimeInMs": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "Lifespan"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          888888
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    },
+    {
+      "key": "SpawnRate",
+      "value": {
+        "Values": [
+          90000
+        ]
+      }
+    },
+    {
+      "key": "SpawnInitialDelay",
+      "value": {
+        "Values": [
+          500
+        ]
+      }
+    },
+    {
+      "key": "SpawnCount",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "SpawnMax",
+      "value": {
+        "Values": [
+          4
+        ]
+      }
+    },
+    {
+      "key": "SpawnAdd",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "Lifespan",
+      "value": {
+        "Values": [
+          480000
+        ]
+      }
+    }
+  ],
+  "Alias": "rogue_spawner_garg",
+  "Tags": [
+    2074622736
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 307984352,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1177251825,
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "rogue_spawner_garg"
+}

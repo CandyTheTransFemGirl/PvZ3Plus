@@ -1,0 +1,44 @@
+{
+  "Id": 593813999,
+  "Name": "Med_X_Center_Parasol_StealthImp_Garg (Duplicate)",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 2000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 2000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 6000,
+      "UnitLookupKey": "gargantuar"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 10000,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 10000,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnDelayInMs": 14000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 14000,
+      "UnitLookupKey": "hikerconehead"
+    }
+  ]
+}

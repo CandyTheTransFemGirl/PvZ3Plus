@@ -1,0 +1,29 @@
+{
+  "Id": 182810106,
+  "Name": "Med_<_Center_Armor",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "conehead"
+    }
+  ]
+}

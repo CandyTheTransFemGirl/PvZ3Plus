@@ -1,0 +1,282 @@
+{
+  "Id": 360645357,
+  "Alias": "suntower",
+  "DescriptiveElements": [
+    {
+      "Health": {
+        "UnitStat": {}
+      }
+    },
+    {
+      "AbilityCooldown": {
+        "UnitStat": {}
+      }
+    },
+    {
+      "SunGenerated": {
+        "UnitStat": {}
+      }
+    },
+    {
+      "AreaOfAffect": {
+        "LocalizedByLocKey": {
+          "LocKey": "almanac_aoe_3x3"
+        }
+      }
+    }
+  ],
+  "AcquireWith": [
+    {
+      "UnlockPlantWithCurrency": {
+        "UnlockCosts": [
+          {
+            "Items": {
+              "ItemId": 695952305,
+              "Quantity": 100
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "Levels": [
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 800
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1088744917,
+            "Quantity": 100
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 2000
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1088744917,
+            "Quantity": 250
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 5000
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1088744917,
+            "Quantity": 700
+          }
+        }
+      ]
+    },
+    {
+      "CombatModifierStacks": [
+        {
+          "CombatModifierId": 1526703241,
+          "NumStacks": 1
+        }
+      ],
+      "AdditionalCosts": [
+        {
+          "Items": {
+            "ItemId": 695952305,
+            "Quantity": 400
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 8000
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1155710248,
+            "Quantity": 115
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 12500
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1155710248,
+            "Quantity": 145
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 18000
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1155710248,
+            "Quantity": 225
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 24000
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1155710248,
+            "Quantity": 340
+          }
+        }
+      ]
+    },
+    {
+      "CombatModifierStacks": [
+        {
+          "CombatModifierId": 799857695,
+          "NumStacks": 1
+        }
+      ],
+      "AdditionalCosts": [
+        {
+          "Items": {
+            "ItemId": 695952305,
+            "Quantity": 1000
+          }
+        }
+      ]
+    }
+  ],
+  "Tags": [
+    1934281492
+  ],
+  "ZenGardenConfig": {
+    "GrowSchedule": {
+      "Phases": [
+        {
+          "InteractionType": {
+            "number": 1,
+            "name": "Plant"
+          },
+          "RepresentationType": {
+            "Plant": {
+              "Scale": 0.009999999776482582
+            }
+          }
+        },
+        {
+          "InteractionType": {
+            "number": 4,
+            "name": "BugSpray"
+          },
+          "RepresentationType": {
+            "Plant": {
+              "Scale": 0.009999999776482582
+            }
+          },
+          "PostInteractionTimer": {
+            "Quantity": 360,
+            "Unit": {
+              "number": 2,
+              "name": "Minutes"
+            }
+          }
+        },
+        {
+          "InteractionType": {
+            "number": 6,
+            "name": "Harvest"
+          },
+          "RepresentationType": {
+            "Plant": {
+              "Scale": 1.0
+            }
+          }
+        }
+      ]
+    },
+    "HarvestRewards": [
+      {
+        "ItemQuantity": {
+          "ItemDefId": 695952305,
+          "Quantity": 16
+        }
+      }
+    ]
+  },
+  "BaseNeighborvilleWatchMeterHarvestContribution": 6,
+  "MergeTier": 3,
+  "PlantLevelMilestonesConfig": {
+    "PlantLevelMilestoneElements": [
+      {
+        "MilestoneLevel": 3,
+        "Rewards": [
+          {
+            "ProfileCustomization": {
+              "CustomizationId": 14,
+              "ShowSilhoutteIfLocked": true
+            },
+            "FallbackRewards": [
+              {
+                "ItemQuantity": {
+                  "ItemDefId": 1709274423,
+                  "Quantity": 25
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "MilestoneLevel": 8,
+        "Rewards": [
+          {
+            "ProfileCustomization": {
+              "CustomizationId": 379,
+              "ShowSilhoutteIfLocked": true
+            },
+            "FallbackRewards": [
+              {
+                "ItemQuantity": {
+                  "ItemDefId": 1709274423,
+                  "Quantity": 150
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

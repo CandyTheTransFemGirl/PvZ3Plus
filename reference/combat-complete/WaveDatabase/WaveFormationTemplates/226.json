@@ -1,0 +1,57 @@
+{
+  "Id": 765014219,
+  "Name": "Med_X_Center_VolcanoArmor_Volcanologist_Digger",
+  "Spawns": [
+    {
+      "UnitLookupKey": "volcanologist"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "volcanologist"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "digger"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "digger"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "volcanobuckethead"
+    }
+  ]
+}

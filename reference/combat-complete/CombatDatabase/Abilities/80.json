@@ -1,0 +1,111 @@
+{
+  "Id": 1266036824,
+  "Name": "Obstacle_WaterDrain_Surge",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 7,
+      "name": "PlantsAndZombies"
+    },
+    "MaxTargets": 999999,
+    "Priority": {
+      "number": 5,
+      "name": "TargetPrioritizeAny"
+    },
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            1118776343,
+            1114859139
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 25,
+            "BackwardDistanceInCentrids": 25
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      1257970868,
+      2100635465,
+      5,
+      1,
+      1467741446
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2009201537,
+  "TriggerData": {
+    "Trigger": {
+      "number": 9,
+      "name": "OnManualActivate"
+    },
+    "TriggerConstraints": [
+      {
+        "ManualActivateAbilityGroup": {
+          "AbilityGroupId": 2016733264
+        }
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 500,
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 50,
+        "name": "SpecialAbility"
+      }
+    }
+  ]
+}

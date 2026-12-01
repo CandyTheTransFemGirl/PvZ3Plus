@@ -1,0 +1,220 @@
+{
+  "Id": 833303748,
+  "Name": "Iceberg Lettuce Tier 1: Iceberg Lettuce",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_iceberglettuce",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 25,
+      "CooldownInMs": 12000,
+      "InitialCooldownInMs": 3000,
+      "IsSelectableInLoadout": true
+    }
+  },
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          300,
+          345,
+          397,
+          456,
+          525,
+          603,
+          694,
+          798,
+          918,
+          1055
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          280,
+          322,
+          370,
+          426,
+          490,
+          563,
+          648,
+          745,
+          857,
+          985
+        ]
+      }
+    },
+    {
+      "key": "FreezeDuration",
+      "value": {
+        "Values": [
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000
+        ]
+      }
+    },
+    {
+      "key": "ChillDuration",
+      "value": {
+        "Values": [
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000,
+          6000
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          15000,
+          15000,
+          15000,
+          15000,
+          15000,
+          15000,
+          15000,
+          15000,
+          15000,
+          15000
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "NumberOfCharges",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "iceberglettuce",
+  "Tags": [
+    1,
+    1938688859,
+    1136255458
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 244415520,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1993383696,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 7,
+  "ThreatVectorIds": [
+    61,
+    2,
+    69,
+    96,
+    97
+  ],
+  "LookupKey": "iceberglettuce"
+}

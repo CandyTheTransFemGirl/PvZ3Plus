@@ -1,0 +1,331 @@
+{
+  "ZombieSpawnOffsetInCentigrids": 150,
+  "ZombieDetectionOffsetInCentigrids": 50,
+  "ActionDelayTimeInMs": {
+    "Max": 500
+  },
+  "ZombieSpawnDelayTimeInMs": {
+    "Max": 500
+  },
+  "SpawnUnitAbilitySpawnOffsetInCentigrids": {
+    "Max": 25
+  },
+  "PromoteIndividualUnits": true,
+  "DamageOverTimeTickRateInMs": 1000,
+  "MoveToAdjacentLaneVelocityZInCentigrids": 400,
+  "MoveToAdjacentLaneCooldownInMs": 2000,
+  "FullHealUnitsOnPromotion": true,
+  "RightSideOutOfBoundsOffsetInCentigrids": 1175,
+  "UnitLeftEdgePushLimitOffsetInCentigrids": 50,
+  "UnitRightEdgePushLimitOffsetInCentigrids": 50,
+  "LeftSideOutOfBoundsOffsetInCentigrids": -200,
+  "BouncedOutOfBoundsExtraDistanceCentigrids": 500,
+  "BouncedFromStorageMaxHeightInCg": 150,
+  "BouncedFromStorageTimeInMs": 1000,
+  "GameEndGoalInCentigrids": -50,
+  "MaxStandardWaveStallTimeInMs": 18000,
+  "StandardWaveStallHealthThresholdPercent": 100,
+  "FirstStrikePlantFoodDelayInMs": 500,
+  "StatusEffectResistancePercentages": [
+    {},
+    {},
+    {},
+    {}
+  ],
+  "SunGeneratedFromPlantFood": 1,
+  "SunGeneratedFromPromotionUse": 1,
+  "ZombieScoreByLevelPercentModifier": 30,
+  "MinLoadoutUnitsForEveryLoadoutUnitUsedBonus": 5,
+  "SunGenerationParameters": {
+    "LastWaveHealthThresholdPercent": 100,
+    "GenerationTimeAfterLastWaveInMs": 999999999,
+    "GenerationEndingWarningTimeInMs": 15000,
+    "BossGenerationTimeInMs": 999999999,
+    "BossGenerationEndingWarningTimeInMs": 15000,
+    "SunObjectLifespanInMs": 20000,
+    "SunObjectExpirationWarningTimeInMs": 6000,
+    "DefaultStartingSun": 500,
+    "SunValuePerCollect": 50,
+    "SunCostForActionCooldownRemoval": 25
+  },
+  "HiddenUnitTags": [
+    24,
+    1057004950,
+    27
+  ],
+  "EndOfGameTimeoutInMs": 3000,
+  "AntiStallingZombieId": 2009201518,
+  "TimeAfterLastWaveToStartAntiStallingCountdownInMs": 1000000,
+  "AntiStallingZombieCountdownTimeInMs": 1000000,
+  "AntiStallingZombieWarningTimeInMs": 1000000,
+  "OnBoardBoostLifespanInMs": 15000,
+  "OnBoardBoostExpirationWarningTimeInMs": 3000,
+  "DefaultLossAversionUnitId": 1577483635,
+  "HasDefaultLossAversionUnit": true,
+  "PreBattleBoosts": [
+    {
+      "UnitId": 2009201557
+    },
+    {
+      "UnitId": 2009201559
+    },
+    {
+      "UnitId": 1977093762
+    }
+  ],
+  "DefaultInCombatBoosts": [
+    1432010477,
+    630433227,
+    1400660051,
+    2135943436
+  ],
+  "Cascade": {
+    "PointsPerZombie": 1,
+    "ColumnMultipliers": [
+      {
+        "Multiplier": 1.0
+      },
+      {
+        "Column": 1,
+        "Multiplier": 1.0
+      },
+      {
+        "Column": 2,
+        "Multiplier": 1.0
+      },
+      {
+        "Column": 3,
+        "Multiplier": 1.0
+      },
+      {
+        "Column": 4,
+        "Multiplier": 1.0
+      },
+      {
+        "Column": 5,
+        "Multiplier": 1.0
+      },
+      {
+        "Column": 6,
+        "Multiplier": 1.0
+      },
+      {
+        "Column": 7,
+        "Multiplier": 1.0
+      },
+      {
+        "Column": 8,
+        "Multiplier": 1.0
+      },
+      {
+        "Column": 9,
+        "Multiplier": 1.0
+      }
+    ]
+  },
+  "Board": {
+    "ElevationInclineUnitId": 2009201575,
+    "ElevationFlatUnitId": 874226120,
+    "HeightPerElevationInCentigrids": 50
+  },
+  "DynamicDropsConfig": {
+    "DropConfigs": [
+      {
+        "ExpiryDurationInMs": 14000,
+        "WarningDurationInMs": 7000,
+        "MoneyToken": {
+          "IsEnabled": true,
+          "DropCountRanges": [
+            {
+              "PerceivedDifficulty": 1,
+              "NumDropsMin": 3,
+              "NumDropsMax": 3
+            },
+            {
+              "PerceivedDifficulty": 2,
+              "NumDropsMin": 3,
+              "NumDropsMax": 3
+            },
+            {
+              "PerceivedDifficulty": 3,
+              "NumDropsMin": 3,
+              "NumDropsMax": 3
+            },
+            {
+              "PerceivedDifficulty": 4,
+              "NumDropsMin": 3,
+              "NumDropsMax": 5
+            },
+            {
+              "PerceivedDifficulty": 5,
+              "NumDropsMin": 3,
+              "NumDropsMax": 5
+            },
+            {
+              "PerceivedDifficulty": 6,
+              "NumDropsMin": 3,
+              "NumDropsMax": 5
+            },
+            {
+              "PerceivedDifficulty": 7,
+              "NumDropsMin": 3,
+              "NumDropsMax": 6
+            },
+            {
+              "PerceivedDifficulty": 8,
+              "NumDropsMin": 3,
+              "NumDropsMax": 6
+            },
+            {
+              "PerceivedDifficulty": 9,
+              "NumDropsMin": 3,
+              "NumDropsMax": 6
+            }
+          ],
+          "TokenValue": 10,
+          "Alias": "moneytoken"
+        }
+      },
+      {
+        "ExpiryDurationInMs": 10000,
+        "WarningDurationInMs": 5000,
+        "CascadeToken": {
+          "IsEnabled": true,
+          "TokenDistribution": {
+            "TargetDropPoints": [
+              {
+                "TargetProgress": 0.20000000298023224,
+                "TargetDrops": [
+                  {
+                    "CascadeToken": {}
+                  }
+                ]
+              },
+              {
+                "TargetProgress": 0.4000000059604645,
+                "TargetDrops": [
+                  {
+                    "CascadeToken": {}
+                  }
+                ]
+              },
+              {
+                "TargetProgress": 0.6000000238418579,
+                "TargetDrops": [
+                  {
+                    "CascadeToken": {}
+                  }
+                ]
+              },
+              {
+                "TargetProgress": 1.0,
+                "TargetDrops": [
+                  {
+                    "CascadeToken": {}
+                  }
+                ]
+              }
+            ]
+          },
+          "Alias": "cascadetoken",
+          "TokenValue": 10
+        }
+      }
+    ]
+  },
+  "StatsConfig": {
+    "StatConfigs": [
+      {
+        "Stat": {
+          "number": 42,
+          "name": "CorrosionDotStat"
+        },
+        "DamageOverTimeTickRateInMs": 1000,
+        "DeathPresentationTag": " "
+      },
+      {
+        "Stat": {
+          "number": 72,
+          "name": "CorrosionArmorPiercingDotStat"
+        },
+        "DamageOverTimeTickRateInMs": 1000,
+        "DeathPresentationTag": " ",
+        "IsArmorPiercing": true
+      }
+    ]
+  },
+  "OccupancyBypassConfig": {},
+  "ReclaimPlantCooldownMs": 1000,
+  "NumberOfPlantTiers": 3,
+  "NumberOfPlantLevels": 20,
+  "PlantScore": {
+    "UnlockScoreByTier": [
+      10,
+      20,
+      30
+    ],
+    "UpgradeScore": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      19,
+      21,
+      23,
+      25,
+      27,
+      29,
+      31,
+      33,
+      35,
+      37,
+      39,
+      41,
+      5,
+      10,
+      15,
+      20,
+      25,
+      30,
+      35,
+      40,
+      45,
+      50,
+      55,
+      60,
+      65,
+      70,
+      75,
+      80,
+      85,
+      90,
+      95,
+      100
+    ]
+  },
+  "AquaticTag": 1152450007
+}

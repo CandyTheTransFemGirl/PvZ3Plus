@@ -1,0 +1,29 @@
+{
+  "Id": 705546768,
+  "Name": "Small_Sweep_Top_Armor_Balloon_Bowling",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "balloonzombie"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "balloonzombie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "bowlingzombie"
+    }
+  ]
+}

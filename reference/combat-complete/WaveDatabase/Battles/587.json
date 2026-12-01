@@ -1,0 +1,49 @@
+{
+  "Id": 611432170,
+  "LawnMowerCharges": 1,
+  "Name": "Arc01_Issue_01NEW_Level0324",
+  "BoardVisualAlias": "campground_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    1,
+    24,
+    8,
+    5
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 2110305068,
+  "BattleGenerationTags": [
+    "Water",
+    "Water_1",
+    "LightningStrike",
+    "BarrenSoil",
+    "BarrenSoil_Easy"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    70,
+    73,
+    74,
+    75,
+    78,
+    310
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "lineswinger",
+    "lineswingerconehead",
+    "lineswingerbuckethead",
+    "imp",
+    "zscoutimpflag",
+    "lumberjack",
+    "bowlingzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "zscoutimpflag",
+    "lumberjack",
+    "bowlingzombie"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

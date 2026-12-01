@@ -1,0 +1,136 @@
+{
+  "Id": 949121398,
+  "Name": "Plant_UmbrellaLeafEnemy_OnManualActivate",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 6,
+      "name": "Zombies"
+    },
+    "MaxTargets": 1,
+    "TargetCriteria": [
+      {
+        "SpecificUnit": {
+          "UnitId": 1867160660
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 1
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      2100706593
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2009201543,
+  "TriggerData": {
+    "Trigger": {
+      "number": 9,
+      "name": "OnManualActivate"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      },
+      {
+        "ManualActivateAbilityGroup": {
+          "AbilityGroupId": 1702578871
+        }
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ManualActivateAbility": {
+                      "AbilityGroupId": 1390192948
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 5,
+              "name": "Plants"
+            },
+            "MaxTargets": 1,
+            "TargetCriteria": [
+              {
+                "SpecificUnit": {
+                  "UnitId": 1996874717
+                }
+              }
+            ],
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 3
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

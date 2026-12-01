@@ -1,0 +1,48 @@
+{
+  "Id": 1424732074,
+  "Name": "rogue_hazard_impplosion",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 2,
+        "name": "Zombies"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1,
+                1642571084,
+                1004383570
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1186311617,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "Id": 1331893514,
+  "Name": "rogue_shrapnel_vfx",
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    },
+    {
+      "Lifespan": {
+        "TimeInMs": {
+          "Base": 3000,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    },
+    {
+      "key": "SpawnRateMin",
+      "value": {
+        "Values": [
+          8000
+        ]
+      }
+    },
+    {
+      "key": "SpawnRateMax",
+      "value": {
+        "Values": [
+          14000
+        ]
+      }
+    },
+    {
+      "key": "SpawnInitialDelay",
+      "value": {
+        "Values": [
+          1000
+        ]
+      }
+    }
+  ],
+  "Alias": "rogue_shrapnel_vfx",
+  "Tags": [
+    2074622736
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 902109428,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "rogue_shrapnel_vfx"
+}

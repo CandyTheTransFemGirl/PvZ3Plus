@@ -1,0 +1,35 @@
+{
+  "Id": 377168695,
+  "Name": "Small_Tight_Zig_Zag_Imps_CampGarg",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 1,
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 17000,
+      "UnitLookupKey": "zscoutleader"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "Id": 1544507315,
+  "Name": "Zombie_Es-Garg-ot_RevRoll",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 3,
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 300
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "Base": 3,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 6,
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "Base": 19000,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 25000,
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "Base": 5000,
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1169201263,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "DistanceFromHouse": {
+          "DistanceFromHouseInCentigrids": 450,
+          "Comparison": {
+            "number": 1,
+            "name": "ComparisonGreaterOrEqual"
+          }
+        }
+      },
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 4000,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "Health"
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ShiftPosition": {
+                      "MovementType": {
+                        "number": 2,
+                        "name": "Left"
+                      },
+                      "DisplacementInCentigrids": {
+                        "Base": 300,
+                        "ScaledValue": {}
+                      },
+                      "TimeInMs": {
+                        "Base": 500,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "Health"
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Destroy": {
+                      "DeathPresentationTag": "Default"
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 2,
+              "name": "Enemies"
+            },
+            "MaxTargets": 999,
+            "Priority": {
+              "number": 5,
+              "name": "TargetPrioritizeAny"
+            },
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 2087340539
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            },
+            "Tags": [
+              5,
+              1467741446
+            ],
+            "IgnoreAfterSpawnTargetableDelay": true
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 2000,
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Bounce": {
+                      "DisplacementInCentigrids": {
+                        "Base": 300,
+                        "ScaledValue": {}
+                      },
+                      "TimeInMs": {
+                        "Base": 800,
+                        "ScaledValue": {}
+                      },
+                      "MaxHeightInCentigrids": 250,
+                      "KeepPlayingUnitAnimation": true
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 52,
+        "name": "SpecialAbility3"
+      }
+    }
+  ]
+}

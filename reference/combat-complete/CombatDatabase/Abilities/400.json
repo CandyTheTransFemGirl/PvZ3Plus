@@ -1,0 +1,145 @@
+{
+  "Id": 218002187,
+  "Name": "rogue_perk_regeneration",
+  "SourceType": {
+    "number": 1,
+    "name": "CombatModifier"
+  },
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetCriteria": [
+      {
+        "MustBeAlive": {}
+      },
+      {
+        "TargetDamaged": {
+          "Value": {
+            "Base": 1,
+            "ScaledValue": {}
+          }
+        }
+      }
+    ],
+    "TargetingStrategy": {},
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "rogue_regeneration_cooldown"
+          }
+        }
+      },
+      "Max": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "rogue_regeneration_cooldown"
+          }
+        }
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "Base": 3000,
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "perk_regeneration_cooldown"
+        }
+      }
+    },
+    "IgnoreCooldownReduction": true
+  },
+  "SourceUnitId": 467617046,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "HealthThreshold": {
+          "HealthPercent": {
+            "Base": 99,
+            "ScaledValue": {}
+          }
+        }
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {},
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Heal": {
+                      "HealAmount": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "rogue_heal_rate"
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ChangeState": {
+                      "StateId": -29
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ],
+  "EmptySourceUnit": true
+}

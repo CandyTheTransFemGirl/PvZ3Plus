@@ -1,0 +1,41 @@
+{
+  "Id": 2143042524,
+  "Name": "rogue_meteor_lightningstorm",
+  "ModType": {
+    "number": 2,
+    "name": "Meteor"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        1808404962
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1808404962
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierSpawnUnit": {
+                "LookupKey": "rogue_spwnr_lightning2"
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "6",
+        "22"
+      ]
+    }
+  ]
+}

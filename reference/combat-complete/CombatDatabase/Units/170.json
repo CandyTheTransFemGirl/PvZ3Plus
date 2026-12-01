@@ -1,0 +1,86 @@
+{
+  "Id": 2009201464,
+  "Name": "TargetDummy",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "unit.Obstacle_TargetDummy",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 10,
+    "BreadthInCentigrids": 10
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 2,
+        "name": "Right"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          30
+        ]
+      }
+    },
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          29,
+          1073927805
+        ]
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 19,
+            "name": "StatusEffectResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          100000
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    }
+  ],
+  "Alias": "targetdummy",
+  "Tags": [
+    27
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "LookupKey": "targetdummy"
+}

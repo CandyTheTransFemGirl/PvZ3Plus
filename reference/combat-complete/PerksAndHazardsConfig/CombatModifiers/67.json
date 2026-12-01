@@ -1,0 +1,186 @@
+{
+  "Id": 934735448,
+  "Name": "rogue_perk_scorched_earth",
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        933843240,
+        662537302,
+        1385221478,
+        1428661271,
+        1227304609
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                933843240,
+                662537302,
+                1385221478,
+                1428661271
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 930346938,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Damage",
+                "Value": 200,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "100",
+        "\"30\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                933843240,
+                662537302,
+                1385221478,
+                1428661271
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 930346938,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Damage",
+                "Value": 300,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1227304609
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Lifespan",
+                "Value": 40000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "200",
+        "\"40\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                933843240,
+                662537302,
+                1385221478,
+                1428661271
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 930346938,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Damage",
+                "Value": 400,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1227304609
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Lifespan",
+                "Value": 50000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "300",
+        "\"50\""
+      ]
+    }
+  ]
+}

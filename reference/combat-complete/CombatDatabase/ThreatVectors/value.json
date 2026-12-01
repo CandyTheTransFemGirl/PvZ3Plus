@@ -1,0 +1,540 @@
+{
+  "ThreatVectors": [
+    {
+      "Id": 1,
+      "Alias": "AirGuard"
+    },
+    {
+      "Id": 2,
+      "Alias": "AreaEffectPlant"
+    },
+    {
+      "Id": 3,
+      "Alias": "AreaEffectZombie"
+    },
+    {
+      "Id": 4,
+      "Alias": "Tough"
+    },
+    {
+      "Id": 5,
+      "Alias": "Backbiter"
+    },
+    {
+      "Id": 6,
+      "Alias": "Shooter"
+    },
+    {
+      "Id": 7,
+      "Alias": "Bouncer"
+    },
+    {
+      "Id": 8,
+      "Alias": "Brainiac"
+    },
+    {
+      "Id": 9,
+      "Alias": "Breaker"
+    },
+    {
+      "Id": 10,
+      "Alias": "Brute"
+    },
+    {
+      "Id": 11,
+      "Alias": "ChainShotPlant"
+    },
+    {
+      "Id": 12,
+      "Alias": "ChainShotZombie"
+    },
+    {
+      "Id": 13,
+      "Alias": "Crushing"
+    },
+    {
+      "Id": 14,
+      "Alias": "Deflection"
+    },
+    {
+      "Id": 15,
+      "Alias": "DiggerZombie"
+    },
+    {
+      "Id": 16,
+      "Alias": "DirtGuard"
+    },
+    {
+      "Id": 17,
+      "Alias": "EnrageZombie"
+    },
+    {
+      "Id": 18,
+      "Alias": "FastZombie"
+    },
+    {
+      "Id": 19,
+      "Alias": "FlyingZombie",
+      "MitigationThreatVectorIds": [
+        1
+      ]
+    },
+    {
+      "Id": 20,
+      "Alias": "Ground"
+    },
+    {
+      "Id": 21,
+      "Alias": "Removal"
+    },
+    {
+      "Id": 22,
+      "Alias": "Homing"
+    },
+    {
+      "Id": 23,
+      "Alias": "ImpThrower"
+    },
+    {
+      "Id": 24,
+      "Alias": "Knockback"
+    },
+    {
+      "Id": 25,
+      "Alias": "Landscaper"
+    },
+    {
+      "Id": 26,
+      "Alias": "LaneChangePlant"
+    },
+    {
+      "Id": 27,
+      "Alias": "LaneChangeZombie"
+    },
+    {
+      "Id": 28,
+      "Alias": "Layered"
+    },
+    {
+      "Id": 29,
+      "Alias": "Legendary"
+    },
+    {
+      "Id": 30,
+      "Alias": "MegaMinion"
+    },
+    {
+      "Id": 31,
+      "Alias": "Melee"
+    },
+    {
+      "Id": 32,
+      "Alias": "Minesweeper"
+    },
+    {
+      "Id": 33,
+      "Alias": "Mobile"
+    },
+    {
+      "Id": 34,
+      "Alias": "MultiLaneAttack"
+    },
+    {
+      "Id": 35,
+      "Alias": "ObstacleSpawn"
+    },
+    {
+      "Id": 36,
+      "Alias": "PiercingPlant"
+    },
+    {
+      "Id": 37,
+      "Alias": "PiercingZombie"
+    },
+    {
+      "Id": 38,
+      "Alias": "Ranged"
+    },
+    {
+      "Id": 39,
+      "Alias": "RapidFire"
+    },
+    {
+      "Id": 40,
+      "Alias": "RearGuard"
+    },
+    {
+      "Id": 41,
+      "Alias": "Recharge"
+    },
+    {
+      "Id": 42,
+      "Alias": "Retaliation"
+    },
+    {
+      "Id": 43,
+      "Alias": "ShieldedZombie"
+    },
+    {
+      "Id": 44,
+      "Alias": "ShortRange"
+    },
+    {
+      "Id": 45,
+      "Alias": "Shrapnel"
+    },
+    {
+      "Id": 46,
+      "Alias": "SlowdownPlant"
+    },
+    {
+      "Id": 47,
+      "Alias": "SlowdownZombie"
+    },
+    {
+      "Id": 48,
+      "Alias": "SlowZombie"
+    },
+    {
+      "Id": 49,
+      "Alias": "SneakGuard"
+    },
+    {
+      "Id": 50,
+      "Alias": "SneakyZombie",
+      "MitigationThreatVectorIds": [
+        49,
+        61,
+        20
+      ]
+    },
+    {
+      "Id": 51,
+      "Alias": "SpawnerPlant"
+    },
+    {
+      "Id": 52,
+      "Alias": "Summoner"
+    },
+    {
+      "Id": 53,
+      "Alias": "StealthPlant"
+    },
+    {
+      "Id": 54,
+      "Alias": "StunPlant"
+    },
+    {
+      "Id": 55,
+      "Alias": "StunZombie"
+    },
+    {
+      "Id": 56,
+      "Alias": "SupportPlant"
+    },
+    {
+      "Id": 57,
+      "Alias": "SupportZombie"
+    },
+    {
+      "Id": 58,
+      "Alias": "Swarmer"
+    },
+    {
+      "Id": 59,
+      "Alias": "Thief"
+    },
+    {
+      "Id": 60,
+      "Alias": "Tiny"
+    },
+    {
+      "Id": 61,
+      "Alias": "Trap"
+    },
+    {
+      "Id": 62,
+      "Alias": "Tree"
+    },
+    {
+      "Id": 63,
+      "Alias": "Veteran"
+    },
+    {
+      "Id": 64,
+      "Alias": "Wall"
+    },
+    {
+      "Id": 65,
+      "Alias": "Zomboss"
+    },
+    {
+      "Id": 66,
+      "Alias": "Devourer"
+    },
+    {
+      "Id": 67,
+      "Alias": "Rooted"
+    },
+    {
+      "Id": 68,
+      "Alias": "SunProducer"
+    },
+    {
+      "Id": 69,
+      "Alias": "OneTimeUse"
+    },
+    {
+      "Id": 70,
+      "Alias": "Utility"
+    },
+    {
+      "Id": 71,
+      "Alias": "CrowdControl"
+    },
+    {
+      "Id": 72,
+      "Alias": "Lobber"
+    },
+    {
+      "Id": 73,
+      "Alias": "Aquatic"
+    },
+    {
+      "Id": 74,
+      "Alias": "NightUnit"
+    },
+    {
+      "Id": 75,
+      "Alias": "BasicZombie"
+    },
+    {
+      "Id": 76,
+      "Alias": "SpecialistZombie"
+    },
+    {
+      "Id": 77,
+      "Alias": "Rain"
+    },
+    {
+      "Id": 78,
+      "Alias": "HeavyRain"
+    },
+    {
+      "Id": 79,
+      "Alias": "WaterSurge"
+    },
+    {
+      "Id": 80,
+      "Alias": "Night"
+    },
+    {
+      "Id": 85,
+      "Alias": "Ambiance"
+    },
+    {
+      "Id": 86,
+      "Alias": "Water"
+    },
+    {
+      "Id": 87,
+      "Alias": "BarrenSoil"
+    },
+    {
+      "Id": 88,
+      "Alias": "Puddle"
+    },
+    {
+      "Id": 89,
+      "Alias": "Trigger"
+    },
+    {
+      "Id": 90,
+      "Alias": "Elevation"
+    },
+    {
+      "Id": 91,
+      "Alias": "Fog"
+    },
+    {
+      "Id": 92,
+      "Alias": "Invalid"
+    },
+    {
+      "Id": 93,
+      "Alias": "Gravestones"
+    },
+    {
+      "Id": 100,
+      "Alias": "AcidRain"
+    },
+    {
+      "Id": 94,
+      "Alias": "SolarStorm"
+    },
+    {
+      "Id": 95,
+      "Alias": "Fiery"
+    },
+    {
+      "Id": 96,
+      "Alias": "Support"
+    },
+    {
+      "Id": 97,
+      "Alias": "Freezing"
+    },
+    {
+      "Id": 98,
+      "Alias": "SaganakiBlasts_1"
+    },
+    {
+      "Id": 99,
+      "Alias": "Lightning"
+    },
+    {
+      "Id": 101,
+      "Alias": "SaganakiBlastsFTUE"
+    },
+    {
+      "Id": 102,
+      "Alias": "Icy"
+    },
+    {
+      "Id": 103,
+      "Alias": "Projectile Blocker"
+    },
+    {
+      "Id": 104,
+      "Alias": "ElectricPlant"
+    },
+    {
+      "Id": 105,
+      "Alias": "High Wall"
+    },
+    {
+      "Id": 106,
+      "Alias": "IceMeteor"
+    },
+    {
+      "Id": 107,
+      "Alias": "IcePillar"
+    },
+    {
+      "Id": 108,
+      "Alias": "Cheese"
+    },
+    {
+      "Id": 109,
+      "Alias": "LightningStrikes"
+    },
+    {
+      "Id": 110,
+      "Alias": "waterdrain"
+    },
+    {
+      "Id": 111,
+      "Alias": "CheeseMeteor"
+    },
+    {
+      "Id": 112,
+      "Alias": "FlammingMeteor"
+    },
+    {
+      "Id": 113,
+      "Alias": "SaganakiBlasts_2"
+    },
+    {
+      "Id": 114,
+      "Alias": "SaganakiBlasts_3"
+    },
+    {
+      "Id": 115,
+      "Alias": "Louder"
+    },
+    {
+      "Id": 815319726,
+      "Alias": "LightTile"
+    },
+    {
+      "Id": 806555317,
+      "Alias": "DarkTile"
+    },
+    {
+      "Id": 2098670567,
+      "Alias": "RainTrigger(130000)"
+    },
+    {
+      "Id": 1380179099,
+      "Alias": "RainTrigger(193500)"
+    },
+    {
+      "Id": 375170101,
+      "Alias": "RainTrigger(81500)"
+    },
+    {
+      "Id": 1304188424,
+      "Alias": "RainTrigger(129500)"
+    },
+    {
+      "Id": 303813067,
+      "Alias": "HeatWave"
+    },
+    {
+      "Id": 1751254725,
+      "Alias": "HeatWaveTrigger(83000)"
+    },
+    {
+      "Id": 1217181638,
+      "Alias": "SlimyRain"
+    },
+    {
+      "Id": 1716622116,
+      "Alias": "SlimeRainTrigger(83000)"
+    },
+    {
+      "Id": 825366935,
+      "Alias": "SnowStorm"
+    },
+    {
+      "Id": 43289805,
+      "Alias": "SnowStormTrigger(83000)"
+    },
+    {
+      "Id": 911670357,
+      "Alias": "CloudActivator"
+    },
+    {
+      "Id": 496080040,
+      "Alias": "Cloudy3"
+    },
+    {
+      "Id": 936574403,
+      "Alias": "Sunny_1"
+    },
+    {
+      "Id": 1503414902,
+      "Alias": "Sunny_1_TU2"
+    },
+    {
+      "Id": 1887354533,
+      "Alias": "Sunny_2"
+    },
+    {
+      "Id": 711854912,
+      "Alias": "Sunny_3"
+    },
+    {
+      "Id": 1668074201,
+      "Alias": "CheeseTile"
+    },
+    {
+      "Id": 1478532675,
+      "Alias": "SlimeBarrel"
+    },
+    {
+      "Id": 1894785695,
+      "Alias": "SlimeTile"
+    }
+  ]
+}

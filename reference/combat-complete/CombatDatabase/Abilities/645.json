@@ -1,0 +1,142 @@
+{
+  "Id": 894219090,
+  "Name": "Plant_ChuckNut_Obstacle_Primary",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 8,
+      "name": "BoardLocation"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "BoardLocation": {
+        "TargetPatternId": 1
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "Health"
+        }
+      }
+    }
+  },
+  "SourceUnitId": 203974628,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DeathPresentationTag": "Default",
+                      "ShouldOverrideDamageStat": true,
+                      "DamageOverride": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "Damage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 2,
+              "name": "Enemies"
+            },
+            "MaxTargets": 3,
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 2087340535
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "IsScaled": true,
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "Health"
+                  }
+                }
+              },
+              "Max": {
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "Health"
+                  }
+                }
+              }
+            },
+            "Tags": [
+              0,
+              2100706593
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

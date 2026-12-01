@@ -1,0 +1,161 @@
+{
+  "Id": 2009201377,
+  "Name": "Gravestone",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_obstacle_gravestone",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 180,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "OccupiesCell": true,
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 19,
+            "name": "StatusEffectResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 41,
+            "name": "KinematicMovementImmunityStat"
+          },
+          "Value": {
+            "Base": 1,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          1073927805
+        ]
+      }
+    },
+    {
+      "ChangeCellTags": {
+        "AddTags": [
+          1967187366
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          2026
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1000
+        ]
+      }
+    }
+  ],
+  "Alias": "gravestone",
+  "Tags": [
+    27,
+    1954559242,
+    2074622736,
+    1516695833,
+    1953139110,
+    1134214690
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1081849999,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 10,
+    "name": "MaterialGravestone"
+  },
+  "DamageTypeId": 18,
+  "ThreatVectorIds": [
+    93
+  ],
+  "LookupKey": "gravestone",
+  "WeakAgainstUnitIds": [
+    1164203321
+  ],
+  "WeaknessCutoffForRecommendations": 1
+}

@@ -1,0 +1,51 @@
+{
+  "UnitLookupKey": "buzzboxspawner",
+  "Id": 23,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 40404,
+      "SpawnWeight": 8,
+      "FeaturedSpawnWeight": 100,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "LaneTargeting": {
+            "PercentChance": 33,
+            "LaneTarget": {
+              "Specific": {
+                "LaneIndex": 1
+              }
+            }
+          }
+        },
+        {
+          "LaneTargeting": {
+            "PercentChance": 33,
+            "LaneTarget": {
+              "Specific": {
+                "LaneIndex": 2
+              }
+            }
+          }
+        },
+        {
+          "LaneTargeting": {
+            "PercentChance": 33,
+            "LaneTarget": {
+              "Specific": {
+                "LaneIndex": 3
+              }
+            }
+          }
+        },
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 1,
+            "MaxSpawnCountPerLevel": 1
+          }
+        }
+      ],
+      "UnitTier": 4
+    }
+  }
+}

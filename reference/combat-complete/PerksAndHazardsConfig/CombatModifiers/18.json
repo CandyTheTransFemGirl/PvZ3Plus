@@ -1,0 +1,689 @@
+{
+  "Id": 1571912757,
+  "Name": "rogue_perk_shrapnel",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1738715735,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 650556752,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "damagePct",
+                "Value": -90
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1005,
+                  "name": "DesignCustomStat5"
+                },
+                "ValueType": {
+                  "number": 3,
+                  "name": "ReplaceStatBlockValueType"
+                },
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "10"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1738715735,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 650556752,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "damagePct",
+                "Value": -80
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1005,
+                  "name": "DesignCustomStat5"
+                },
+                "ValueType": {
+                  "number": 3,
+                  "name": "ReplaceStatBlockValueType"
+                },
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "20"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1738715735,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 650556752,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "damagePct",
+                "Value": -70
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1005,
+                  "name": "DesignCustomStat5"
+                },
+                "ValueType": {
+                  "number": 3,
+                  "name": "ReplaceStatBlockValueType"
+                },
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "30"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1738715735,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 650556752,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "damagePct",
+                "Value": -60
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1005,
+                  "name": "DesignCustomStat5"
+                },
+                "ValueType": {
+                  "number": 3,
+                  "name": "ReplaceStatBlockValueType"
+                },
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "40"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1738715735,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 650556752,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "damagePct",
+                "Value": -50
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1005,
+                  "name": "DesignCustomStat5"
+                },
+                "ValueType": {
+                  "number": 3,
+                  "name": "ReplaceStatBlockValueType"
+                },
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "50"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1738715735,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 650556752,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "damagePct",
+                "Value": -40
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1005,
+                  "name": "DesignCustomStat5"
+                },
+                "ValueType": {
+                  "number": 3,
+                  "name": "ReplaceStatBlockValueType"
+                },
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "60"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1738715735,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 650556752,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "damagePct",
+                "Value": -30
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1005,
+                  "name": "DesignCustomStat5"
+                },
+                "ValueType": {
+                  "number": 3,
+                  "name": "ReplaceStatBlockValueType"
+                },
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "70"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1738715735,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 650556752,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "damagePct",
+                "Value": -20
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1005,
+                  "name": "DesignCustomStat5"
+                },
+                "ValueType": {
+                  "number": 3,
+                  "name": "ReplaceStatBlockValueType"
+                },
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "80"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1738715735,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 650556752,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "damagePct",
+                "Value": -10
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1005,
+                  "name": "DesignCustomStat5"
+                },
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "90"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1738715735,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 650556752,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "damagePct"
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1005,
+                  "name": "DesignCustomStat5"
+                },
+                "ValueType": {
+                  "number": 3,
+                  "name": "ReplaceStatBlockValueType"
+                },
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "100"
+      ]
+    }
+  ]
+}

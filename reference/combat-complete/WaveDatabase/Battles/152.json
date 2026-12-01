@@ -1,0 +1,33 @@
+{
+  "Id": 140895213,
+  "LawnMowerCharges": 1,
+  "Name": "WaveLogicTest_Level1_B",
+  "BoardVisualAlias": "frontyard_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    16,
+    5
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1486287722,
+  "BattleGenerationTags": [
+    "BarrenSoil_Easy"
+  ],
+  "LoadingScreensOverrides": {},
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoat",
+    "conehead",
+    "buckethead",
+    "imp",
+    "bowlingzombie",
+    "screendoorzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "bowlingzombie",
+    "screendoorzombie"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

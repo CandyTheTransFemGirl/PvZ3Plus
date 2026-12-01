@@ -1,0 +1,381 @@
+{
+  "Id": 580626606,
+  "Name": "Zombomination #4: Trouthouse",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_zombie_trouthouse",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "OnSpawnMovementSpeed"
+          }
+        }
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 200,
+    "HeightInCentigrids": 300,
+    "BreadthInCentigrids": 80
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "Score": 800,
+      "IsBoss": true,
+      "MinimumPoolUnlockLevel": 25,
+      "SortPriority": 13,
+      "HasScoreDecayRatePerSecondOverride": true,
+      "ScoreDecayRatePerSecondOverride": 15
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "X": -150,
+        "Y": 280
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "UniqueOnBoard": {}
+    },
+    {
+      "Armor": {
+        "ArmorValue": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "ArmorValue"
+            }
+          }
+        },
+        "NumStacks": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "ArmorStacks"
+            }
+          }
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 15,
+            "name": "FreezeResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 16,
+            "name": "ChillResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          10133
+        ]
+      }
+    },
+    {
+      "key": "OnSpawnMovementSpeed",
+      "value": {
+        "Values": [
+          16
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          8
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          8550
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          3000
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          30399
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          30399
+        ]
+      }
+    },
+    {
+      "key": "ArmorStacks",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    }
+  ],
+  "Alias": "trouthouse",
+  "Tags": [
+    1114859139,
+    1467741446,
+    1382142219
+  ],
+  "Behaviors": [
+    {
+      "Name": "Entry",
+      "Abilities": [
+        {
+          "Id": 1165462793,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "RandomSelectionWeight": 300
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 665643393,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1020242918,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1909250355,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 779566530,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 943662257,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1275355273,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1847713856,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1831640733,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 452679657,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Name": "Lane-Changing",
+      "Abilities": [
+        {
+          "Id": 1909250355,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1876579595,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1548878536,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 929686211,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1639906023,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 398706345,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 5,
+    "name": "MaterialWood"
+  },
+  "ThreatVectorIds": [
+    4,
+    21
+  ],
+  "LookupKey": "trouthouse",
+  "WeakAgainstUnitIds": [
+    414950130
+  ],
+  "WeaknessCutoffForRecommendations": 1
+}

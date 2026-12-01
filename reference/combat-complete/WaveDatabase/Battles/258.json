@@ -1,0 +1,51 @@
+{
+  "Id": 1692645082,
+  "LawnMowerCharges": 1,
+  "Name": "WinStreak_MixedDifficulty_01_Level0001",
+  "BoardVisualAlias": "frontyarddisco_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    14,
+    18
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1563066856,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Cheese",
+    "Cheese_Easy"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    113,
+    114,
+    115,
+    116,
+    117,
+    123,
+    124
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "volcanobrowncoat",
+    "volcanoconehead",
+    "volcanobuckethead",
+    "imp",
+    "batterzombie",
+    "screendoorzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "screendoorzombie",
+    "batterzombie"
+  ],
+  "SpecialZombieLookupKeys": [
+    "imp",
+    "screendoorzombie",
+    "batterzombie"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

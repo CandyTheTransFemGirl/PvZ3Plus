@@ -1,0 +1,134 @@
+{
+  "Id": 1550420751,
+  "Name": "Trick_LightningStorm_All",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 10,
+      "name": "FactionlessUnits"
+    },
+    "MaxTargets": 999999,
+    "Priority": {
+      "number": 2,
+      "name": "TargetPrioritizeRandom"
+    },
+    "IsLockedToTargets": true,
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            1317508444,
+            611307366,
+            1295212189
+          ],
+          "MustHaveTags": true
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "UseMinMaxTargets": true,
+    "MinMaxTargets": {
+      "Min": {
+        "Base": 1,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 3,
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2009201545,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 4000,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 5000,
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ManualActivateAbility": {
+                      "AbilityGroupId": 1702578871
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "DestroySelf": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "Id": 286517100,
+  "Name": "Plant_Blover_MakeZombiesImmune",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 6,
+      "name": "Zombies"
+    },
+    "MaxTargets": 999,
+    "Priority": {
+      "number": 5,
+      "name": "TargetPrioritizeAny"
+    },
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      1257970868,
+      0,
+      2100635465,
+      5,
+      1,
+      1312202658
+    ],
+    "IgnoreAfterSpawnTargetableDelay": true
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2009201541,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "AddTargetingRequirement": {
+                      "Tag": 278450738
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ApplyAbility": {
+                      "AbilityId": 1641989160,
+                      "Duration": {
+                        "Attacks": {
+                          "NumAttacks": {
+                            "Base": 1,
+                            "ScaledValue": {}
+                          }
+                        }
+                      },
+                      "BehaviorType": {
+                        "number": 1,
+                        "name": "SecondaryAbilityType"
+                      },
+                      "AnimationType": {
+                        "number": 40,
+                        "name": "PassiveAbility"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "Id": 1051472596,
+  "Name": "Med_<_VolcanoArmor_Volcanologist",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "volcanologist"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "volcanologist"
+    }
+  ]
+}

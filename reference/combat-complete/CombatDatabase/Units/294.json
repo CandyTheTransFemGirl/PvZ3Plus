@@ -1,0 +1,236 @@
+{
+  "Id": 614024417,
+  "Name": "Peashooter Tier 3: Gatling Pea",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_gatlingpea",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 400,
+      "IsSelectableInLoadout": true,
+      "LoadoutSortOrder": 3
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "X": 95,
+        "Y": 40
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          1100,
+          1265,
+          1455,
+          1673,
+          1924,
+          2212,
+          2544,
+          2926,
+          3365,
+          3870
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          50,
+          58,
+          66,
+          76,
+          87,
+          101,
+          116,
+          133,
+          153,
+          176
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1485,
+          1485,
+          1485,
+          1485,
+          1485,
+          1485,
+          1485,
+          1485,
+          1485,
+          1485
+        ]
+      }
+    },
+    {
+      "key": "TC_ExtraShots",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "TC_PeasFired",
+      "value": {
+        "Values": [
+          2
+        ]
+      }
+    },
+    {
+      "key": "TC_ShotInterval",
+      "value": {
+        "Values": [
+          250
+        ]
+      }
+    },
+    {
+      "key": "PF_ExtraShots",
+      "value": {
+        "Values": [
+          49
+        ]
+      }
+    },
+    {
+      "key": "PF_PeasFired",
+      "value": {
+        "Values": [
+          50
+        ]
+      }
+    },
+    {
+      "key": "PF_ShotInterval",
+      "value": {
+        "Values": [
+          61
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          81,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "gatlingpea",
+  "Tags": [
+    555677190
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1193876609,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 15,
+  "ThreatVectorIds": [
+    39,
+    6,
+    38
+  ],
+  "LookupKey": "gatlingpea"
+}

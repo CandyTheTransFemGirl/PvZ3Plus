@@ -1,0 +1,187 @@
+{
+  "Id": 1541602286,
+  "Name": "Plant_Peagloo_ManuallyActivateFonDoom",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "TargetCriteria": [
+      {
+        "SpecificUnit": {
+          "UnitId": 1476941278
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 1200
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "Base": 1,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 6,
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      1686077238
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "Base": 40000,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "SpecialAttackSpeed",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      },
+      "Max": {
+        "Base": 40000,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "SpecialAttackSpeed",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "Base": 2000,
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "AttackSpeed",
+          "ScaledBy": {
+            "number": 1,
+            "name": "UnitLevel"
+          }
+        }
+      }
+    }
+  },
+  "SourceUnitId": 508622682,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "Base": 3,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LobberProjectile": {
+              "FlightTimeInMs": 500,
+              "OnlyHitsTarget": true,
+              "HomingStrengthInCentigridsPerSec": 10000
+            }
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 850,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "AttackSpeed"
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ApplyTag": {
+                      "TagName": "CounterProjectile"
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DeathPresentationTag": "Default",
+                      "ShouldOverrideDamageStat": true,
+                      "DamageOverride": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SecondaryDamage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ManualActivateAbility": {
+                      "AbilityGroupId": 1643790635
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "RestoreCharges": {
+                      "AbilityId": 176780594,
+                      "HasOverrideChargeAmount": true,
+                      "OverrideChargeAmount": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 51,
+        "name": "SpecialAbility2"
+      }
+    }
+  ]
+}

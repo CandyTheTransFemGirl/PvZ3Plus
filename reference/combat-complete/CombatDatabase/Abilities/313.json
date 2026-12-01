@@ -1,0 +1,171 @@
+{
+  "Id": 1944610799,
+  "Name": "rogue_perk_spudsplosion",
+  "SourceType": {
+    "number": 1,
+    "name": "CombatModifier"
+  },
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 8,
+      "name": "BoardLocation"
+    },
+    "MaxTargets": 1,
+    "Priority": {
+      "number": 2,
+      "name": "TargetPrioritizeRandom"
+    },
+    "TargetingStrategy": {
+      "BoardLocation": {
+        "TargetPatternId": 2087340552,
+        "TargetType": {
+          "number": 2,
+          "name": "SpawnTargetVacantCell"
+        },
+        "ShiftOutOfRowBoundsLocatonsIn": true,
+        "ShiftOutOfColumnBoundsLocationsIn": true
+      }
+    },
+    "UseMinMaxTargets": true,
+    "MinMaxTargets": {
+      "Min": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "spawnCount"
+          }
+        }
+      },
+      "Max": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "spawnCount"
+          }
+        }
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    },
+    "IgnoreCooldownReduction": true
+  },
+  "SourceUnitId": 1437016341,
+  "TriggerData": {
+    "Trigger": {
+      "number": 5,
+      "name": "OnDeath"
+    },
+    "TriggerConstraints": [
+      {
+        "SelfDied": {}
+      }
+    ],
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LobberProjectile": {
+              "FlightTimeInMs": 700,
+              "MaxHeightInCentiGrids": 400,
+              "OnlyHitsTarget": true,
+              "HomingStrengthInCentigridsPerSec": 6000,
+              "CanFireAcrossLanes": true
+            }
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 1000,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "ProcChance": {
+                    "PercentChance": {
+                      "IsScaled": true,
+                      "ScaledValue": {
+                        "BaseStat": {
+                          "ValueKey": "ProcChance"
+                        }
+                      }
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 7,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {
+                            "BaseStat": {
+                              "ValueKey": "spawnCount"
+                            }
+                          }
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {
+                            "BaseStat": {
+                              "ValueKey": "spawnCount"
+                            }
+                          }
+                        }
+                      },
+                      "DelayBetweenSpawns": 500,
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ],
+  "EmptySourceUnit": true
+}

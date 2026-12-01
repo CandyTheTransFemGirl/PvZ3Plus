@@ -1,0 +1,52 @@
+{
+  "Id": 1188828192,
+  "Name": "Ambiance - Rainy Night",
+  "PrefabName": "prefab.lvl_ambience_rainynight",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    }
+  ],
+  "Alias": "skyrainynight",
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "ThreatVectorIds": [
+    80,
+    85,
+    77
+  ],
+  "LookupKey": "skyrainynight"
+}

@@ -1,0 +1,115 @@
+{
+  "Id": 1808404962,
+  "Name": "rogue_spwnr_lightning_dummy",
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    },
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "LightningSpawnInitialDelay"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    },
+    {
+      "key": "LightningSpawnRateMin",
+      "value": {
+        "Values": [
+          10000
+        ]
+      }
+    },
+    {
+      "key": "LightningSpawnRateMax",
+      "value": {
+        "Values": [
+          10000
+        ]
+      }
+    },
+    {
+      "key": "LightningSpawnInitialDelay",
+      "value": {
+        "Values": [
+          9999999
+        ]
+      }
+    }
+  ],
+  "Alias": "lightningstormnewspawner",
+  "Tags": [
+    1748911849
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 148382641,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1994193141,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "ThreatVectorIds": [
+    109
+  ],
+  "LookupKey": "rogue_spwnr_lightning"
+}

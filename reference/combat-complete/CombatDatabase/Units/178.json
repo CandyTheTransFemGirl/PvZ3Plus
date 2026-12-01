@@ -1,0 +1,82 @@
+{
+  "Id": 2009201540,
+  "Name": "Trick - Water Surge",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_obstacle_trickwatersurge",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "IgnoresCollisions": true
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "MinimumPoolUnlockLevel": 45
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1969569547
+        ]
+      }
+    },
+    {}
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "Delay",
+      "value": {
+        "Values": [
+          20000
+        ]
+      }
+    }
+  ],
+  "Alias": "trickwatersurge",
+  "Tags": [
+    24,
+    1312202658
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1801175019,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "ThreatVectorIds": [
+    79
+  ],
+  "LookupKey": "trickwatersurge"
+}

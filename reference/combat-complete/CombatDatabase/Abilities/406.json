@@ -1,0 +1,210 @@
+{
+  "Id": 236461880,
+  "Name": "Plant_FourLeafBlover_OnDeath",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "AttackSpeed",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      },
+      "Max": {
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "AttackSpeed",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "AttackSpeed"
+        }
+      }
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "AttackSpeed",
+          "ScaledBy": {
+            "number": 1,
+            "name": "UnitLevel"
+          }
+        }
+      }
+    }
+  },
+  "SourceUnitId": 1112610377,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "IsScaled": true,
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "NumberOfCharges",
+          "ScaledBy": {
+            "number": 1,
+            "name": "UnitLevel"
+          }
+        }
+      }
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 1000,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 2009201541,
+                      "NumUnits": {
+                        "Min": {
+                          "IsScaled": true,
+                          "ScaledValue": {
+                            "BaseStat": {
+                              "ValueKey": "MaxUnitsSpawned",
+                              "ScaledBy": {
+                                "number": 1,
+                                "name": "UnitLevel"
+                              }
+                            }
+                          }
+                        },
+                        "Max": {
+                          "IsScaled": true,
+                          "ScaledValue": {
+                            "BaseStat": {
+                              "ValueKey": "MaxUnitsSpawned",
+                              "ScaledBy": {
+                                "number": 1,
+                                "name": "UnitLevel"
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 8,
+              "name": "BoardLocation"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "BoardLocation": {
+                "TargetPatternId": 1
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "DestroySelf": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 51,
+        "name": "SpecialAbility2"
+      }
+    }
+  ]
+}

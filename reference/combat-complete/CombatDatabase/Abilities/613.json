@@ -1,0 +1,135 @@
+{
+  "Id": 817513205,
+  "Name": "Perk_Shielding",
+  "SourceType": {
+    "number": 1,
+    "name": "CombatModifier"
+  },
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {},
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 183315487,
+  "TriggerData": {
+    "Trigger": {
+      "number": 1,
+      "name": "OnActivate"
+    },
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 25,
+                            "name": "PercentDamageResistance"
+                          },
+                          "Value": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "Shielding_Perk_Percent_Damage_Resistance"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "Stat": {
+                            "number": 56,
+                            "name": "ShieldedStat"
+                          },
+                          "Value": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "Shielding_Perk_Percent_Damage_Resistance"
+                              }
+                            }
+                          }
+                        }
+                      ],
+                      "Duration": {
+                        "Permanent": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "RestoreCharges": {
+                      "AbilityId": 1854806053,
+                      "HasOverrideChargeAmount": true,
+                      "OverrideChargeAmount": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "Shielding_Perk_Duration_Hits"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ],
+  "EmptySourceUnit": true
+}

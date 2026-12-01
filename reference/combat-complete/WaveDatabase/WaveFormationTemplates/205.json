@@ -1,0 +1,38 @@
+{
+  "Id": 62647021,
+  "Name": "Med_>_Center_Acrobat_StealthImps_ChickenWrangler",
+  "Spawns": [
+    {
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "acrobatimp"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "acrobatimp"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 9000,
+      "UnitLookupKey": "chickenwrangler"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 9000,
+      "UnitLookupKey": "chickenwrangler"
+    }
+  ]
+}

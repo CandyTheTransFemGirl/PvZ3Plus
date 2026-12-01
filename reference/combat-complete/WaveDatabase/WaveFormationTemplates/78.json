@@ -1,0 +1,49 @@
+{
+  "Id": 1644534302,
+  "Name": "Med_Diamond_Center_Armor_Balloon_Bowling",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "balloonzombie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "balloonzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "balloonzombie"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "balloonzombie"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "bowlingzombie"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "balloonzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "conehead"
+    }
+  ]
+}

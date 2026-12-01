@@ -1,0 +1,158 @@
+{
+  "Id": 71337597,
+  "Waves": [
+    {
+      "StandardWave": {
+        "SpawnTimeInMs": 13000,
+        "UnitSpawns": [
+          {
+            "SpawnLaneIndex": 1,
+            "UnitLookupKey": "browncoatftue"
+          },
+          {
+            "SpawnDelayInMs": 5000,
+            "SpawnLaneIndex": 3,
+            "UnitLookupKey": "browncoatftue"
+          },
+          {
+            "SpawnDelayInMs": 10000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "browncoatftue"
+          }
+        ]
+      }
+    },
+    {
+      "StandardWave": {
+        "SpawnTimeInMs": 47000,
+        "UnitSpawns": [
+          {
+            "SpawnLaneIndex": 3,
+            "UnitLookupKey": "flagftue"
+          },
+          {
+            "SpawnDelayInMs": 2000,
+            "SpawnLaneIndex": 1,
+            "UnitLookupKey": "browncoatftue"
+          },
+          {
+            "SpawnDelayInMs": 4000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "impftue"
+          },
+          {
+            "SpawnDelayInMs": 11000,
+            "SpawnLaneIndex": 3,
+            "UnitLookupKey": "browncoatftue"
+          },
+          {
+            "SpawnDelayInMs": 15000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "coneheadftue"
+          },
+          {
+            "SpawnDelayInMs": 17000,
+            "SpawnLaneIndex": 1,
+            "UnitLookupKey": "impftue"
+          }
+        ],
+        "IsHugeWave": true
+      }
+    }
+  ],
+  "PreselectedTeam": [
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "wallnut"
+    },
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "peashooter"
+    }
+  ],
+  "LawnMowerCharges": 99,
+  "Name": "M3FTUEA_Level0002",
+  "PreSpawnedUnits": [
+    {
+      "Row": 1,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 16000,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "Row": 2,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 17000,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "Row": 3,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 17500,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "Row": 1,
+      "Column": 5,
+      "UnitLookupKey": "peashooter"
+    },
+    {
+      "Row": 2,
+      "Column": 12,
+      "UnitLookupKey": "impftue2"
+    }
+  ],
+  "BoardVisualAlias": "frontyard_5x12",
+  "TargetPerceivedDifficulty": 1,
+  "HasStartingSunOverride": true,
+  "StartingSunOverride": 500,
+  "HasFirstFallingSunDelayOverride": true,
+  "FirstFallingSunDelayOverrideMs": 15000,
+  "HasBaseCoinRewardOverride": true,
+  "LevelTypeId": 2,
+  "DisableBonusCoins": true,
+  "HasBaseFallingSunRateOverride": true,
+  "BaseFallingSunRateOverrideMs": 6000,
+  "HasUnitCooldownOverrideMultiplier": true,
+  "UnitCooldownOverrideMultiplierAsPercent": 50,
+  "DisableMoneyTokens": true,
+  "CascadeTokenDistributionOverride": {},
+  "HasMaxTeamSize": true,
+  "MaxTeamSize": 3,
+  "HasStarThresholdsDefinitionOverride": true,
+  "StarThresholdsDefinitionOverride": [
+    {
+      "PercentThreshold": 15,
+      "VisualAlias": "bronze"
+    },
+    {
+      "PercentThreshold": 30,
+      "VisualAlias": "silver"
+    },
+    {
+      "PercentThreshold": 55,
+      "VisualAlias": "gold"
+    }
+  ],
+  "DisablePlayerAvatar": true,
+  "LoadingScreensOverrides": {
+    "ImageAliases": [
+      "ftue2"
+    ]
+  },
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoatftue",
+    "coneheadftue",
+    "impftue"
+  ],
+  "SpecialZombieLookupKeys": [
+    "conehead",
+    "imp",
+    "browncoat"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

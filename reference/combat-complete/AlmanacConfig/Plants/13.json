@@ -1,0 +1,345 @@
+{
+  "Id": 522755395,
+  "Alias": "dangerine",
+  "DescriptiveElements": [
+    {
+      "Health": {
+        "UnitStat": {}
+      }
+    },
+    {
+      "Damage": {
+        "UnitStat": {}
+      }
+    },
+    {
+      "AbilityCooldown": {
+        "UnitStat": {}
+      }
+    },
+    {
+      "AreaOfAffect": {
+        "LocalizedByLocKey": {
+          "LocKey": "ALMANAC_AOE_3X3"
+        }
+      }
+    },
+    {
+      "Range": {
+        "LocalizedByLocKey": {
+          "LocKey": "almanac_range_straight"
+        }
+      }
+    },
+    {
+      "SecondaryDamage": {
+        "UnitStat": {}
+      }
+    }
+  ],
+  "AcquireWith": [
+    {
+      "UnlockPlantWithCurrency": {
+        "UnlockCosts": [
+          {
+            "Items": {
+              "ItemId": 943798649,
+              "Quantity": 25
+            }
+          },
+          {
+            "Items": {
+              "ItemId": 1366311817,
+              "Quantity": 25
+            }
+          },
+          {
+            "Items": {
+              "ItemId": 2022022687,
+              "Quantity": 50
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "Levels": [
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 800
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1088744917,
+            "Quantity": 100
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 2000
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1088744917,
+            "Quantity": 250
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 5000
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1088744917,
+            "Quantity": 700
+          }
+        }
+      ]
+    },
+    {
+      "CombatModifierStacks": [
+        {
+          "CombatModifierId": 1574343753,
+          "NumStacks": 1
+        }
+      ],
+      "AdditionalCosts": [
+        {
+          "Items": {
+            "ItemId": 943798649,
+            "Quantity": 100
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1366311817,
+            "Quantity": 100
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 2022022687,
+            "Quantity": 200
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 8000
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1155710248,
+            "Quantity": 115
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 12500
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1155710248,
+            "Quantity": 145
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 18000
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1155710248,
+            "Quantity": 225
+          }
+        }
+      ]
+    },
+    {
+      "AdditionalCosts": [
+        {
+          "Coins": {
+            "Quantity": 24000
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1155710248,
+            "Quantity": 340
+          }
+        }
+      ]
+    },
+    {
+      "CombatModifierStacks": [
+        {
+          "CombatModifierId": 1252265098,
+          "NumStacks": 1
+        }
+      ],
+      "AdditionalCosts": [
+        {
+          "Items": {
+            "ItemId": 943798649,
+            "Quantity": 250
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 1366311817,
+            "Quantity": 250
+          }
+        },
+        {
+          "Items": {
+            "ItemId": 2022022687,
+            "Quantity": 500
+          }
+        }
+      ]
+    }
+  ],
+  "Tags": [
+    1846289264,
+    1921656989,
+    195832095,
+    203766132
+  ],
+  "ZenGardenConfig": {
+    "GrowSchedule": {
+      "Phases": [
+        {
+          "InteractionType": {
+            "number": 1,
+            "name": "Plant"
+          },
+          "RepresentationType": {
+            "Plant": {
+              "Scale": 0.10000000149011612
+            }
+          }
+        },
+        {
+          "InteractionType": {
+            "number": 2,
+            "name": "Water"
+          },
+          "RepresentationType": {
+            "Plant": {
+              "Scale": 0.5
+            }
+          },
+          "PostInteractionTimer": {
+            "Quantity": 360,
+            "Unit": {
+              "number": 2,
+              "name": "Minutes"
+            }
+          }
+        },
+        {
+          "InteractionType": {
+            "number": 6,
+            "name": "Harvest"
+          },
+          "RepresentationType": {
+            "Plant": {
+              "Scale": 1.0
+            }
+          }
+        }
+      ]
+    },
+    "HarvestRewards": [
+      {
+        "ItemQuantity": {
+          "ItemDefId": 2022022687,
+          "Quantity": 8
+        }
+      },
+      {
+        "ItemQuantity": {
+          "ItemDefId": 943798649,
+          "Quantity": 4
+        }
+      },
+      {
+        "ItemQuantity": {
+          "ItemDefId": 1366311817,
+          "Quantity": 4
+        }
+      }
+    ]
+  },
+  "BaseNeighborvilleWatchMeterHarvestContribution": 6,
+  "MergeTier": 3,
+  "PlantLevelMilestonesConfig": {
+    "PlantLevelMilestoneElements": [
+      {
+        "MilestoneLevel": 3,
+        "Rewards": [
+          {
+            "ProfileCustomization": {
+              "CustomizationId": 77,
+              "ShowSilhoutteIfLocked": true
+            },
+            "FallbackRewards": [
+              {
+                "ItemQuantity": {
+                  "ItemDefId": 1709274423,
+                  "Quantity": 25
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "MilestoneLevel": 8,
+        "Rewards": [
+          {
+            "ProfileCustomization": {
+              "CustomizationId": 35,
+              "ShowSilhoutteIfLocked": true
+            },
+            "FallbackRewards": [
+              {
+                "ItemQuantity": {
+                  "ItemDefId": 1709274423,
+                  "Quantity": 150
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

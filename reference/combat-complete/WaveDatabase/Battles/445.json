@@ -1,0 +1,248 @@
+{
+  "Id": 25327769,
+  "Waves": [
+    {
+      "StandardWave": {
+        "UnitSpawns": [
+          {
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "browncoatftue"
+          },
+          {
+            "SpawnDelayInMs": 10000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "coneheadftue"
+          }
+        ]
+      }
+    },
+    {
+      "StandardWave": {
+        "SpawnTimeInMs": 21000,
+        "UnitSpawns": [
+          {
+            "SpawnDelayInMs": 5000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "flagftue"
+          },
+          {
+            "SpawnDelayInMs": 10000,
+            "SpawnLaneIndex": 1,
+            "UnitLookupKey": "browncoatftue"
+          }
+        ],
+        "IsHugeWave": true
+      }
+    }
+  ],
+  "PreselectedTeam": [
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "peashooter"
+    }
+  ],
+  "LawnMowerCharges": 99,
+  "Name": "M3FTUEA_Level0001",
+  "PreSpawnedUnits": [
+    {
+      "Column": -2,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": -1,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 1,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 2,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 3,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 4,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 5,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 6,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 7,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 8,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 9,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 10,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 11,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 12,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": -2,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": -1,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 1,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 2,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 3,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 4,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 5,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 6,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 7,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 8,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 9,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 10,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 11,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 12,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 1,
+      "Column": 1,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 8000,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "Row": 3,
+      "Column": 1,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 7000,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "Row": -1,
+      "Column": -1,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "quickactsunflower"
+    }
+  ],
+  "BoardVisualAlias": "frontyard_5x12",
+  "TargetPerceivedDifficulty": 1,
+  "HasStartingSunOverride": true,
+  "StartingSunOverride": 500,
+  "HasFirstFallingSunDelayOverride": true,
+  "FirstFallingSunDelayOverrideMs": 15000,
+  "HasBaseCoinRewardOverride": true,
+  "LevelTypeId": 2,
+  "DisableBonusCoins": true,
+  "HasBaseFallingSunRateOverride": true,
+  "BaseFallingSunRateOverrideMs": 6000,
+  "HasUnitCooldownOverrideMultiplier": true,
+  "UnitCooldownOverrideMultiplierAsPercent": 50,
+  "DisableMoneyTokens": true,
+  "CascadeTokenDistributionOverride": {},
+  "HasMaxTeamSize": true,
+  "MaxTeamSize": 2,
+  "HasStarThresholdsDefinitionOverride": true,
+  "StarThresholdsDefinitionOverride": [
+    {
+      "PercentThreshold": 15,
+      "VisualAlias": "bronze"
+    },
+    {
+      "PercentThreshold": 30,
+      "VisualAlias": "silver"
+    },
+    {
+      "PercentThreshold": 50,
+      "VisualAlias": "gold"
+    }
+  ],
+  "DisablePlayerAvatar": true,
+  "LoadingScreensOverrides": {},
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoatftue",
+    "coneheadftue"
+  ],
+  "SpecialZombieLookupKeys": [
+    "conehead",
+    "browncoat"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

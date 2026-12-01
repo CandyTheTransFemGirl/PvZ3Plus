@@ -1,0 +1,70 @@
+{
+  "Id": 344920712,
+  "Name": "Gravestone_Spawner",
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      },
+      "InteractionPriority": 1
+    }
+  },
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          300
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    }
+  ],
+  "Alias": "gravestonespawner",
+  "Tags": [
+    1938688859,
+    27
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 2130250798,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "ThreatVectorIds": [
+    93
+  ],
+  "LookupKey": "gravestonespawner",
+  "WeakAgainstUnitIds": [
+    1164203321
+  ],
+  "WeaknessCutoffForRecommendations": 1
+}

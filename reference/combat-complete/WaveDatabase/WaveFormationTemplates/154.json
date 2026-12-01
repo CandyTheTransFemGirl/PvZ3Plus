@@ -1,0 +1,33 @@
+{
+  "Id": 285257082,
+  "Name": "Med_>_Center_Hiker_HikerArmor_ChickenWrangler",
+  "Spawns": [
+    {
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "chickenwrangler"
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+{
+  "Id": 1586373173,
+  "Waves": [
+    {
+      "StandardWave": {
+        "SpawnTimeInMs": 10000,
+        "UnitSpawns": [
+          {
+            "SpawnLaneIndex": 3,
+            "UnitLookupKey": "browncoatftue"
+          }
+        ]
+      }
+    },
+    {
+      "StandardWave": {
+        "SpawnTimeInMs": 20000,
+        "UnitSpawns": [
+          {
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "flagftue"
+          },
+          {
+            "SpawnDelayInMs": 5000,
+            "SpawnLaneIndex": 1,
+            "UnitLookupKey": "balloonzombieftuec"
+          },
+          {
+            "SpawnDelayInMs": 12000,
+            "UnitLookupKey": "browncoatftue"
+          }
+        ],
+        "IsHugeWave": true
+      }
+    },
+    {
+      "StandardWave": {
+        "SpawnTimeInMs": 44000,
+        "UnitSpawns": [
+          {
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "flagftue"
+          },
+          {
+            "SpawnLaneIndex": 3,
+            "UnitLookupKey": "balloonzombieftuec"
+          },
+          {
+            "SpawnDelayInMs": 5000,
+            "SpawnLaneIndex": 1,
+            "UnitLookupKey": "browncoatftue"
+          },
+          {
+            "SpawnDelayInMs": 20000,
+            "SpawnLaneIndex": 1,
+            "UnitLookupKey": "browncoatftue"
+          },
+          {
+            "SpawnDelayInMs": 22000,
+            "SpawnLaneIndex": 3,
+            "UnitLookupKey": "browncoatftue"
+          }
+        ],
+        "IsHugeWave": true
+      }
+    }
+  ],
+  "PreselectedTeam": [
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "wallnut"
+    },
+    {
+      "UnitLookupKey": "cabbagepult"
+    },
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "peashooter"
+    }
+  ],
+  "LawnMowerCharges": 99,
+  "Name": "M3FTUEC_Level0003",
+  "PreSpawnedUnits": [
+    {
+      "Row": 3,
+      "Column": 4,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 10000,
+      "UnitLookupKey": "peashooter"
+    },
+    {
+      "Row": 1,
+      "Column": 6,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 10000,
+      "UnitLookupKey": "peashooter"
+    },
+    {
+      "Row": 2,
+      "Column": 3,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 10000,
+      "UnitLookupKey": "peashooter"
+    },
+    {
+      "Row": 1,
+      "Column": 1,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 18000,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "Row": 2,
+      "Column": 1,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 21000,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "Row": 3,
+      "Column": 1,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 22500,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "Row": 1,
+      "Column": 10,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "wallnut"
+    },
+    {
+      "Row": 1,
+      "Column": 8,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "wallnut"
+    },
+    {
+      "Row": 3,
+      "Column": 5,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "wallnut"
+    },
+    {
+      "Row": 2,
+      "Column": 6,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "wallnut"
+    },
+    {
+      "Row": 1,
+      "Column": 12,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "balloonzombieftuec_tutorial"
+    }
+  ],
+  "BoardVisualAlias": "frontyard_5x12",
+  "TargetPerceivedDifficulty": 1,
+  "HasStartingSunOverride": true,
+  "StartingSunOverride": 750,
+  "LevelTypeId": 2,
+  "DisableBonusCoins": true,
+  "DisableMoneyTokens": true,
+  "CascadeTokenDistributionOverride": {},
+  "DisablePlayerAvatar": true,
+  "LoadingScreensOverrides": {
+    "ImageAliases": [
+      "FTUE_L2to3",
+      "ftue2_out"
+    ]
+  },
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoatftue",
+    "coneheadftue",
+    "bucketheadftue",
+    "balloonzombieftuec"
+  ],
+  "SpecialZombieLookupKeys": [
+    "balloonzombie",
+    "browncoat"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

@@ -1,0 +1,41 @@
+{
+  "Id": 1052560071,
+  "Name": "rogue_meteor_barrensoil",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        2104926917
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2104926917
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1009,
+                  "name": "DesignCustomStat9"
+                },
+                "Value": 10
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

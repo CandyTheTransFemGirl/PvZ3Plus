@@ -1,0 +1,77 @@
+{
+  "Id": 361424174,
+  "LawnMowerCharges": 1,
+  "Name": "Arc01_Issue_01_Level0053",
+  "BoardVisualAlias": "frontyard_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    16
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1000667275,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Hard",
+    "Puddle",
+    "Puddle_Easy"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoat",
+    "conehead",
+    "buckethead",
+    "imp",
+    "landscaper",
+    "stealthimp"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "landscaper",
+    "stealthimp"
+  ],
+  "LawnMowerUnitLookupKey": "mo",
+  "Events": [
+    {
+      "TargetWaveIndex": 10,
+      "Add": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 211731148
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 15,
+      "Add": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 138320347
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 18,
+      "Add": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 509991265
+        }
+      }
+    }
+  ]
+}

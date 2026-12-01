@@ -1,0 +1,38 @@
+{
+  "Id": 981323384,
+  "Name": "rogue_hazard_nomo",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        785338823
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                785338823
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierSpawnUnit": {
+                "LookupKey": "rogue_invisible_browncoat"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "HideFromChoiceMoment": true
+}

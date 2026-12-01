@@ -1,0 +1,273 @@
+{
+  "Id": 1988015333,
+  "Name": "Dangerine_Obstacle",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Plant": {
+      "LoadoutSortOrder": 4
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          2074622736
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          1100,
+          1265,
+          1455,
+          1673,
+          1924,
+          2212,
+          2544,
+          2926,
+          3365,
+          3870
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          45,
+          52,
+          60,
+          68,
+          79,
+          91,
+          104,
+          120,
+          138,
+          158
+        ]
+      }
+    },
+    {
+      "key": "CritDotDamage",
+      "value": {
+        "Values": [
+          135,
+          156,
+          180,
+          204,
+          237,
+          273,
+          312,
+          360,
+          414,
+          474
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          18,
+          21,
+          24,
+          27,
+          31,
+          36,
+          42,
+          48,
+          55,
+          63
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "key": "SpecialDamage",
+      "value": {
+        "Values": [
+          82,
+          94,
+          108,
+          125,
+          143,
+          165,
+          190,
+          218,
+          251,
+          288
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          9,
+          10,
+          12,
+          14,
+          16,
+          18,
+          21,
+          24,
+          28,
+          32,
+          120,
+          144,
+          173,
+          207,
+          249,
+          299,
+          358,
+          430,
+          516,
+          619,
+          743,
+          892,
+          1070,
+          1284,
+          1541,
+          1849,
+          2219,
+          2662,
+          3195,
+          3834
+        ]
+      }
+    },
+    {
+      "key": "AcidicDuration",
+      "value": {
+        "Values": [
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000
+        ]
+      }
+    },
+    {
+      "key": "MaxNumOfTargets",
+      "value": {
+        "Values": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "dangerineobstacle",
+  "Tags": [
+    1,
+    100900256,
+    1938688859,
+    -2007542801
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 773241510,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 12,
+  "ThreatVectorIds": [
+    61,
+    2,
+    21,
+    69
+  ],
+  "LookupKey": "dangerineobstacle"
+}

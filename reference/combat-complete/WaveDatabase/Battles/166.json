@@ -1,0 +1,102 @@
+{
+  "Id": 1449151404,
+  "LawnMowerCharges": 1,
+  "Name": "Test_PreSpawn_02",
+  "PreSpawnedUnits": [
+    {
+      "Column": 8,
+      "UnitLookupKey": "tanglekelp"
+    },
+    {
+      "Row": 2,
+      "Column": 8,
+      "UnitLookupKey": "tanglekelp"
+    },
+    {
+      "Row": 4,
+      "Column": 8,
+      "UnitLookupKey": "tanglekelp"
+    },
+    {
+      "Row": 1,
+      "Column": 10,
+      "UnitLookupKey": "sawgrass",
+      "ClearCell": true
+    },
+    {
+      "Row": 3,
+      "Column": 10,
+      "UnitLookupKey": "sawgrass",
+      "ClearCell": true
+    }
+  ],
+  "BoardVisualAlias": "campground_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    1,
+    17
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1059495828,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Water",
+    "Water_1"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    70,
+    73,
+    74,
+    75,
+    78,
+    310
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "hiker",
+    "hikerconehead",
+    "hikerbuckethead",
+    "imp",
+    "zscoutleader",
+    "screendoorzombie",
+    "parasolzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "zscoutleader"
+  ],
+  "LawnMowerUnitLookupKey": "mo",
+  "Events": [
+    {
+      "TargetWaveIndex": 7,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 1318473430
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 12,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 2068420223
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 17,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 475007513
+        }
+      }
+    }
+  ]
+}

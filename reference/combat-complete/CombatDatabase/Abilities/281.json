@@ -1,0 +1,240 @@
+{
+  "Id": 1851859839,
+  "Name": "Zombie_Gargantuar_Check_Self_Condition",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 151095863,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "HealthThreshold": {
+          "HealthPercent": {
+            "Base": 50,
+            "ScaledValue": {}
+          }
+        }
+      },
+      {
+        "DistanceFromHouse": {
+          "DistanceFromHouseInCentigrids": 300,
+          "Comparison": {
+            "number": 1,
+            "name": "ComparisonGreaterOrEqual"
+          }
+        }
+      }
+    ],
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "PerTargetStatComparison": {
+                    "StatType": {
+                      "number": 74,
+                      "name": "SlimedStat"
+                    },
+                    "StatValue": {
+                      "ScaledValue": {}
+                    }
+                  }
+                },
+                {
+                  "PerTargetStatComparison": {
+                    "StatType": {
+                      "number": 75,
+                      "name": "ParchedStat"
+                    },
+                    "StatValue": {
+                      "ScaledValue": {}
+                    }
+                  }
+                },
+                {
+                  "PerTargetStatComparison": {
+                    "StatType": {
+                      "number": 76,
+                      "name": "WetStat"
+                    },
+                    "StatValue": {
+                      "ScaledValue": {}
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "RestoreCharges": {
+                      "AbilityId": 1186311617,
+                      "HasOverrideChargeAmount": true,
+                      "OverrideChargeAmount": {
+                        "Base": 1,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "Constraints": [
+                {
+                  "PerTargetStatComparison": {
+                    "StatType": {
+                      "number": 74,
+                      "name": "SlimedStat"
+                    },
+                    "StatValue": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "RestoreCharges": {
+                      "AbilityId": 319024640,
+                      "HasOverrideChargeAmount": true,
+                      "OverrideChargeAmount": {
+                        "Base": 1,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "Constraints": [
+                {
+                  "PerTargetStatComparison": {
+                    "StatType": {
+                      "number": 75,
+                      "name": "ParchedStat"
+                    },
+                    "StatValue": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "RestoreCharges": {
+                      "AbilityId": 875645149,
+                      "HasOverrideChargeAmount": true,
+                      "OverrideChargeAmount": {
+                        "Base": 1,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "Constraints": [
+                {
+                  "PerTargetStatComparison": {
+                    "StatType": {
+                      "number": 76,
+                      "name": "WetStat"
+                    },
+                    "StatValue": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "RestoreCharges": {
+                      "AbilityId": 717206094,
+                      "HasOverrideChargeAmount": true,
+                      "OverrideChargeAmount": {
+                        "Base": 1,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 50,
+        "name": "SpecialAbility"
+      }
+    }
+  ],
+  "PlayAnimationWhileStunned": true
+}

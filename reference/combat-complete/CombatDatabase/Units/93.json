@@ -1,0 +1,118 @@
+{
+  "Id": 153762018,
+  "Name": "Flaming_Meteors",
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    },
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "FireballSpawnInitialDelay"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    },
+    {
+      "key": "FireballSpawnRateMin",
+      "value": {
+        "Values": [
+          4000
+        ]
+      }
+    },
+    {
+      "key": "FireballSpawnRateMax",
+      "value": {
+        "Values": [
+          8000
+        ]
+      }
+    },
+    {
+      "key": "FireballSpawnInitialDelay",
+      "value": {
+        "Values": [
+          20000
+        ]
+      }
+    }
+  ],
+  "Alias": "flamingmeteors",
+  "Tags": [
+    1748911849
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1234011407,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 946079918,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "ThreatVectorIds": [
+    112
+  ],
+  "LookupKey": "flamingmeteors",
+  "WeakAgainstUnitIds": [
+    1996874717
+  ]
+}

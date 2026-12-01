@@ -1,0 +1,134 @@
+{
+  "Id": 465623827,
+  "Name": "rogue_lightningstrike_unit",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_obstacle_lightningstrike",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1969569547,
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          250
+        ]
+      }
+    },
+    {
+      "key": "StunDuration",
+      "value": {
+        "Values": [
+          4000
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeedBonusDuration",
+      "value": {
+        "Values": [
+          6000
+        ]
+      }
+    },
+    {
+      "key": "SpellingDuration",
+      "value": {
+        "Values": [
+          7000
+        ]
+      }
+    },
+    {
+      "key": "SpeedBoostPercent",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "lightningstrikeunit",
+  "Tags": [
+    5,
+    0,
+    1,
+    1748911849,
+    1467741446
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Electric",
+      "Abilities": [
+        {
+          "Id": 1582072876,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "ThreatVectorIds": [
+    99
+  ],
+  "LookupKey": "rogue_lightningstrikeunit"
+}

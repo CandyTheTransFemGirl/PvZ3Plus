@@ -1,0 +1,34 @@
+{
+  "Id": 66601909,
+  "Name": "Small_Mini_C_Center_Top_Hiker_HikerArmor_Bowling",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 2000,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 2000,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 6000,
+      "UnitLookupKey": "bowlingzombie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 6000,
+      "UnitLookupKey": "bowlingzombie"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "Id": 1810256744,
+  "Name": "Small_Mini_C_Center_Top_Armor_Parasol",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "parasolzombie"
+    }
+  ]
+}

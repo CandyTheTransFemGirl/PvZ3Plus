@@ -1,0 +1,73 @@
+{
+  "Id": 1432010477,
+  "Name": "Golden Shovel",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_goldenshovel",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Plant": {
+      "DoesNotOccupyEntireCell": true
+    }
+  },
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          1000,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "goldenshovel",
+  "Tags": [
+    192958736
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "LookupKey": "goldenshovel"
+}

@@ -1,0 +1,214 @@
+{
+  "Id": 430511907,
+  "Name": "rogue_perk_concussion",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                933843240,
+                662537302,
+                1385221478,
+                1428661271
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 819346535,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_duration",
+                "Value": 1000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"1\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                933843240,
+                662537302,
+                1385221478,
+                1428661271
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 819346535,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_duration",
+                "Value": 2000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"2\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                933843240,
+                662537302,
+                1385221478,
+                1428661271
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 819346535,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_duration",
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"3\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                933843240,
+                662537302,
+                1385221478,
+                1428661271
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 819346535,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_duration",
+                "Value": 4000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"4\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                933843240,
+                662537302,
+                1385221478,
+                1428661271
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 819346535,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_duration",
+                "Value": 5000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"5\""
+      ]
+    }
+  ]
+}

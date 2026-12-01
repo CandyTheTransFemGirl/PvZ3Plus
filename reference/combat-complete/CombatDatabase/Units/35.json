@@ -1,0 +1,87 @@
+{
+  "Id": 1227304609,
+  "Name": "Rogue_Barren_Soil",
+  "PrefabName": "prefab.lvl_obstacle_barrensoiltile",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "OccupiesCell": true,
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "Lifespan": {
+        "TimeInMs": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "Lifespan"
+            }
+          }
+        }
+      }
+    },
+    {
+      "ChangeCellTags": {
+        "AddTags": [
+          2135224659
+        ]
+      }
+    },
+    {
+      "ChangeCellOccupancyTags": {
+        "AddAllowListedTags": [
+          832690167
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Lifespan",
+      "value": {
+        "Values": [
+          30000
+        ]
+      }
+    }
+  ],
+  "Alias": "roguebarrensoil",
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 930346938,
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "roguebarrensoil"
+}

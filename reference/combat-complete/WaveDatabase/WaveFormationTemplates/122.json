@@ -1,0 +1,32 @@
+{
+  "Id": 1938352654,
+  "Name": "Small_Mini_C_Center_Bottom_Armor_Parasol_Balloon",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "balloonzombie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "UnitLookupKey": "balloonzombie"
+    },
+    {
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "parasolzombie"
+    }
+  ]
+}

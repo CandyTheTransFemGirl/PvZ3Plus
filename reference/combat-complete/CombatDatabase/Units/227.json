@@ -1,0 +1,54 @@
+{
+  "Id": 220326429,
+  "Name": "Ambiance -  Heatwave",
+  "PrefabName": "prefab.lvl_ambience_heatwave",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    }
+  ],
+  "Alias": "skyheatwave",
+  "Tags": [
+    1123266927
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "ThreatVectorIds": [
+    85,
+    303813067
+  ],
+  "LookupKey": "skyheatwave"
+}

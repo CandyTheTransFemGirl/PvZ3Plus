@@ -1,0 +1,243 @@
+{
+  "Id": 1707737209,
+  "Name": "Lime-Bomb Tier #1: Lime-Bomb",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_limebomb",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 50,
+      "CooldownInMs": 5000,
+      "InitialCooldownInMs": 3000,
+      "IsSelectableInLoadout": true
+    }
+  },
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          300,
+          345,
+          397,
+          456,
+          525,
+          603,
+          694,
+          798,
+          918,
+          1055
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          160,
+          184,
+          212,
+          243,
+          280,
+          322,
+          370,
+          426,
+          489,
+          563
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          12,
+          14,
+          16,
+          18,
+          21,
+          24,
+          28,
+          32,
+          37,
+          42
+        ]
+      }
+    },
+    {
+      "key": "AcidicDuration",
+      "value": {
+        "Values": [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          9000,
+          9000,
+          9000,
+          9000,
+          9000,
+          9000,
+          9000,
+          9000,
+          9000,
+          9000
+        ]
+      }
+    },
+    {
+      "key": "NumberOfCharges",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "limebomb",
+  "Tags": [
+    1,
+    1577809005
+  ],
+  "Behaviors": [
+    {
+      "Name": "Arming",
+      "Abilities": [
+        {
+          "Id": 870626448,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Armed",
+      "Abilities": [
+        {
+          "Id": 244415520,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 553595697,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 12,
+  "ThreatVectorIds": [
+    61,
+    2,
+    69
+  ],
+  "LookupKey": "limebomb"
+}

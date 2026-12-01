@@ -1,0 +1,51 @@
+{
+  "Id": 103150415,
+  "LawnMowerCharges": 1,
+  "Name": "LawnPatrol_Cabbagevolt_Catapulp_Level020",
+  "BoardVisualAlias": "sewers",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    13,
+    19,
+    16,
+    2076096206
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 2110305068,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "DarkTile",
+    "DarkTile_3",
+    "LightTile",
+    "SlimeBarrel",
+    "SlimeBarrel_3"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    149,
+    259,
+    260,
+    263,
+    269,
+    270
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "beachbrowncoat",
+    "beachconehead",
+    "beachbuckethead",
+    "imp",
+    "slippingimp",
+    "balloonzombie",
+    "shocktopus"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "balloonzombie",
+    "shocktopus"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "balloonzombiesoaked",
+  "Id": 1641018828,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 363,
+      "SpawnWeight": 15,
+      "FeaturedSpawnWeight": 24,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 1,
+            "MaxSpawnCountPerLevel": 15
+          }
+        }
+      ],
+      "UnitTier": 1
+    }
+  }
+}

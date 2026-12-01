@@ -1,0 +1,1473 @@
+{
+  "Id": 1997916776,
+  "Name": "hunger",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 2,
+        "name": "Zombies"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 20
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 20
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 20
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 20
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 20
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 20
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 1\"",
+        "\"20%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 44
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 44
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 44
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 44
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 44
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 44
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 2\"",
+        "\"44%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 73
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 73
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 73
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 73
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 73
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 73
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 3\"",
+        "\"73%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 107
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 107
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 107
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 107
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 107
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 107
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 4\"",
+        "\"107%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 149
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 149
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 149
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 149
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 149
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 149
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 5\"",
+        "\"149%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 199
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 199
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 199
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 199
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 199
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 199
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 6\"",
+        "\"199%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 258
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 258
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 258
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 258
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 258
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 258
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 7\"",
+        "\"258%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 330
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 330
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 330
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 330
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 330
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 330
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 8\"",
+        "\"330%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 416
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 416
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 416
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 416
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 416
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 416
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 9\"",
+        "\"416%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 519
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 519
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201569
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 519
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 519
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "Value": 519
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "Value": 519
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 10\"",
+        "\"519%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 643
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 643
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 643
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 643
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 11\"",
+        "\"643%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 792
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 792
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 792
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 792
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 12\"",
+        "\"792%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 970
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 970
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 970
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 970
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 13\"",
+        "\"970%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 1184
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 1184
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 1184
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 1184
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 14\"",
+        "\"1184%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 1441
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 1441
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                106207409
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 1441
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 1441
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Hunger 15\"",
+        "\"1441%\""
+      ]
+    }
+  ]
+}

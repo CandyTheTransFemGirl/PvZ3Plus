@@ -1,0 +1,45 @@
+{
+  "Id": 2009201563,
+  "Name": "Water (Transition Top)",
+  "PrefabName": "unit.Obstacle_WaterTileTransitionTop",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 10,
+    "BreadthInCentigrids": 10
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    }
+  ],
+  "Alias": "watertransitiontop",
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "LookupKey": "watertransitiontop"
+}

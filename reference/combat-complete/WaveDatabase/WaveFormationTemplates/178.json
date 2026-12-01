@@ -1,0 +1,32 @@
+{
+  "Id": 422493177,
+  "Name": "Small_Mini_C_Center_Bottom_Armor_Goalie",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "goalie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "goalie"
+    }
+  ]
+}

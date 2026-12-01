@@ -1,0 +1,61 @@
+{
+  "Id": 256406753,
+  "Name": "Stat_Obstacle_Electric_x_Slimed",
+  "PrefabName": "prefab.lvl_obstacle_electricxslimed",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "CustomData": [
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          10
+        ]
+      }
+    },
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          9999
+        ]
+      }
+    }
+  ],
+  "Alias": "electricxslimed",
+  "Tags": [
+    298390607
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 2072490846,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "electricxslimed"
+}

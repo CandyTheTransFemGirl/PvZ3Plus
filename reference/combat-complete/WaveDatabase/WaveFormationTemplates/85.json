@@ -1,0 +1,33 @@
+{
+  "Id": 1686138616,
+  "Name": "Med_Stairs_Bottom_Basic_Armor",
+  "Spawns": [
+    {
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "browncoat"
+    }
+  ]
+}

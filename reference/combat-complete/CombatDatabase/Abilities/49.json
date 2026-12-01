@@ -1,0 +1,130 @@
+{
+  "Id": 1177251825,
+  "Name": "rogue_primary_spawner",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 10,
+      "name": "FactionlessUnits"
+    },
+    "MaxTargets": 999,
+    "Priority": {
+      "number": 5,
+      "name": "TargetPrioritizeAny"
+    },
+    "TargetCriteria": [
+      {
+        "AnyOf": {
+          "Criteria": [
+            {
+              "SpecificUnit": {
+                "UnitId": 1381972702
+              }
+            },
+            {
+              "SpecificUnit": {
+                "UnitId": 203066385
+              }
+            },
+            {
+              "SpecificUnit": {
+                "UnitId": 1148642493
+              }
+            },
+            {
+              "SpecificUnit": {
+                "UnitId": 1402559797
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "SpawnCooldown"
+          }
+        }
+      },
+      "Max": {
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "SpawnCooldown"
+          }
+        }
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    },
+    "IgnoreCooldownReduction": true
+  },
+  "SourceUnitId": 785338823,
+  "TriggerData": {
+    "Trigger": {
+      "number": 5,
+      "name": "OnDeath"
+    },
+    "TriggerConstraints": [
+      {
+        "SelfDied": {}
+      }
+    ],
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Destroy": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ]
+}

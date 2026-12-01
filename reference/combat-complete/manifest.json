@@ -1,0 +1,77 @@
+{
+  "CombatDatabase": {
+    "SchemaBase": "dict",
+    "Units": 354,
+    "Resources": "dict",
+    "TargetPatterns": 318,
+    "Abilities": 690,
+    "GlobalParameters": "dict",
+    "ScoringDefinition": "dict",
+    "StatTagging": 7,
+    "BossConfig": "dict",
+    "DamageTypes": "dict",
+    "ThreatVectors": "dict",
+    "CascadeDatabase": "dict",
+    "LaneSelectionTags": 3,
+    "UnitMergeDatabase": "dict",
+    "EntityTags": "dict",
+    "StateInteractionConfig": "dict"
+  },
+  "AlmanacConfig": {
+    "AlmanacEntries": 18,
+    "Plants": 73,
+    "Zombies": 57,
+    "Tags": 46
+  },
+  "PerksAndHazardsConfig": {
+    "SchemaBase": "dict",
+    "HybridCombatModifiers": 1,
+    "CombatModifiers": 72,
+    "PerksAndHazardsParameters": "dict"
+  },
+  "BoardMechanicsDatabase": {
+    "SchemaBase": "dict",
+    "Mechanics": 31
+  },
+  "WaveDatabase": {
+    "SchemaBase": "dict",
+    "Battles": 718,
+    "DropTables": 1,
+    "DynamicWaveConfig": "dict",
+    "DynamicWaveUnits": 119,
+    "WaveDifficultyTemplates": 105,
+    "WaveFormationTemplates": 249
+  },
+  "LevelLayoutDatabase": {
+    "LevelLayouts": 430,
+    "Tags": 100,
+    "UnitLayouts": 14,
+    "UnitLayoutTags": 12,
+    "SchemaBase": "dict",
+    "LayoutGenerationConfig": "dict"
+  },
+  "LevelGenerationConfig": {
+    "FirstWaveStartMs": "int",
+    "FlagWaveLeadInTimeMs": "int",
+    "FlagWaveLeadOutTimeMs": "int",
+    "WaveDurationMs": "int",
+    "FlagWaveDurationMs": "int",
+    "TrickSpawnConfigs": 3,
+    "CascadeFireWaveOffsetMs": "int",
+    "SchemaBase": "dict",
+    "NumLevelsToAvoidReuse": "int"
+  },
+  "LevelTypeDatabase": {
+    "SchemaBase": "dict",
+    "LevelTypes": 9
+  },
+  "LevelTeamSelectionFilterConfig": {
+    "SchemaBase": "dict",
+    "BoardMechanicsTagFilters": 2,
+    "LevelTypeFilters": 3
+  },
+  "BiomeConfig": {
+    "SchemaBase": "dict",
+    "Biomes": 5
+  }
+}

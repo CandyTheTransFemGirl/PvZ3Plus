@@ -1,0 +1,33 @@
+{
+  "Id": 375830154,
+  "Name": "Med_>_Center_VolcanoArmor_Batter_PigeonFeeder",
+  "Spawns": [
+    {
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "batterzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "batterzombie"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "batterzombie"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "pigeonfeeder"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "Id": 1990915901,
+  "Name": "Ambiance -  SnowStorm ",
+  "PrefabName": "prefab.lvl_ambience_snowstorm",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    }
+  ],
+  "Alias": "skysnowstorm",
+  "Tags": [
+    1123266927
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "ThreatVectorIds": [
+    85,
+    303813067
+  ],
+  "LookupKey": "skysnowstorm"
+}

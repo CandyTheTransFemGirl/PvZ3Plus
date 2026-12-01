@@ -1,0 +1,254 @@
+{
+  "Id": 467617046,
+  "Name": "rogue_perk_regeneration",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 218002187,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_regeneration_cooldown",
+                "Value": 3000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_heal_rate",
+                "Value": 300
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "300"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 218002187,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_regeneration_cooldown",
+                "Value": 3000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_heal_rate",
+                "Value": 640
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "640"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 218002187,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_regeneration_cooldown",
+                "Value": 3000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_heal_rate",
+                "Value": 1100
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "1100"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 218002187,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_regeneration_cooldown",
+                "Value": 3000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_heal_rate",
+                "Value": 1640
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "1640"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                1562062411,
+                839847981,
+                1319967940
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 218002187,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_regeneration_cooldown",
+                "Value": 3000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_heal_rate",
+                "Value": 2000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "2000"
+      ]
+    }
+  ]
+}

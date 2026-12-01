@@ -1,0 +1,43 @@
+{
+  "Id": 1753664681,
+  "Name": "rogue_perk_weedemin",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                6,
+                2009201315,
+                414950130,
+                1076434710,
+                1319967940,
+                1562062411
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 2088768567,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

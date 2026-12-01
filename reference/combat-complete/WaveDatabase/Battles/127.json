@@ -1,0 +1,102 @@
+{
+  "Id": 1327044324,
+  "Waves": [
+    {
+      "StandardWave": {
+        "SpawnTimeInMs": 1,
+        "UnitSpawns": [
+          {
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "browncoat"
+          },
+          {
+            "SpawnDelayInMs": 4000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "browncoat"
+          },
+          {
+            "SpawnDelayInMs": 6000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "browncoat"
+          }
+        ]
+      }
+    },
+    {
+      "StandardWave": {
+        "SpawnTimeInMs": 20500,
+        "UnitSpawns": [
+          {
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "flag"
+          },
+          {
+            "SpawnDelayInMs": 2000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "browncoat"
+          },
+          {
+            "SpawnDelayInMs": 4000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "browncoat"
+          },
+          {
+            "SpawnDelayInMs": 8000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "browncoat"
+          },
+          {
+            "SpawnDelayInMs": 10000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "browncoat"
+          }
+        ],
+        "IsHugeWave": true
+      }
+    }
+  ],
+  "PreselectedTeam": [
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "peashooter"
+    }
+  ],
+  "LawnMowerCharges": 999,
+  "Name": "LiveTrack_Level0001_Frontyard_18LevelFTUE",
+  "PreSpawnedUnits": [
+    {
+      "Column": 4,
+      "UnitLookupKey": "barrensoilfull"
+    },
+    {
+      "Row": 2,
+      "Column": 4,
+      "UnitLookupKey": "lawnroll"
+    }
+  ],
+  "BoardVisualAlias": "frontyard_barren",
+  "TargetPerceivedDifficulty": 1,
+  "HasStartingSunOverride": true,
+  "StartingSunOverride": 6,
+  "HasFirstFallingSunDelayOverride": true,
+  "HasBaseCoinRewardOverride": true,
+  "LevelTypeId": 2,
+  "BoardMechanicIds": [
+    5
+  ],
+  "DisableBonusCoins": true,
+  "HasTaskPointRewardOverride": true,
+  "HasBaseFallingSunRateOverride": true,
+  "BaseFallingSunRateOverrideMs": 4000,
+  "HasUnitCooldownOverrideMultiplier": true,
+  "UnitCooldownOverrideMultiplierAsPercent": 50,
+  "DisablePauseButton": true,
+  "DisableMoneyTokens": true,
+  "CascadeTokenDistributionOverride": {},
+  "DisablePlayerAvatar": true,
+  "LoadingScreensOverrides": {},
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoat"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

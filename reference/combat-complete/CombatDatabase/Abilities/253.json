@@ -1,0 +1,295 @@
+{
+  "Id": 1766697973,
+  "Name": "rogue_hazard_spawn_digger",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "Priority": {
+      "number": 2,
+      "name": "TargetPrioritizeRandom"
+    },
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "Base": 4,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 8,
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "SpawnRate"
+          }
+        }
+      },
+      "Max": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "SpawnRate"
+          }
+        }
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "Health"
+        }
+      }
+    },
+    "IgnoreCooldownReduction": true
+  },
+  "SourceUnitId": 203066385,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "Stat": {
+          "StatType": {
+            "number": 1009,
+            "name": "DesignCustomStat9"
+          },
+          "Comparison": {
+            "number": 1,
+            "name": "ComparisonGreaterOrEqual"
+          },
+          "StatValue": {
+            "Base": 10,
+            "ScaledValue": {}
+          }
+        }
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "DelayBetweenActionsInMs": 750,
+            "AdditionalActionsPerCycle": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "RuntimeStat": {
+                  "Stat": {
+                    "number": 1001,
+                    "name": "DesignCustomStat1"
+                  }
+                }
+              }
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "Damage"
+                }
+              }
+            },
+            "IsUnaffectedByAttackSpeed": true,
+            "ScalableDelayBetweenActionsInMs": {
+              "Base": 750,
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 1986437353,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {
+                            "BaseStat": {
+                              "ValueKey": "Health"
+                            }
+                          }
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {
+                            "BaseStat": {
+                              "ValueKey": "Health"
+                            }
+                          }
+                        }
+                      },
+                      "HasRandomSpawnOffset": true,
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 8,
+              "name": "BoardLocation"
+            },
+            "MaxTargets": 1,
+            "Priority": {
+              "number": 2,
+              "name": "TargetPrioritizeRandom"
+            },
+            "TargetingStrategy": {
+              "BoardLocation": {
+                "TargetPatternId": 1823322300,
+                "RowLocality": {
+                  "number": 1,
+                  "name": "TargetRelativeToBoardOrigin"
+                },
+                "ColumnLocality": {
+                  "number": 1,
+                  "name": "TargetRelativeToBoardOrigin"
+                },
+                "ShiftOutOfRowBoundsLocatonsIn": true,
+                "ShiftOutOfColumnBoundsLocationsIn": true
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "Health"
+                  }
+                }
+              },
+              "Max": {
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "Health"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "NumberOfUnits": {
+                    "UnitId": 1986437353,
+                    "NumUnits": {
+                      "IsScaled": true,
+                      "ScaledValue": {
+                        "BaseStat": {
+                          "ValueKey": "SpawnMax"
+                        }
+                      }
+                    },
+                    "Comparison": {
+                      "number": 2,
+                      "name": "ComparisonLessThanOrEqual"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 1001,
+                            "name": "DesignCustomStat1"
+                          },
+                          "Value": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "SpawnAdd"
+                              }
+                            }
+                          },
+                          "StackId": 1
+                        }
+                      ],
+                      "Duration": {
+                        "Permanent": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

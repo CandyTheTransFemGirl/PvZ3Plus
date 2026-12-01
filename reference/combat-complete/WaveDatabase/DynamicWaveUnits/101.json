@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "tirezombie",
+  "Id": 99,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 16212,
+      "SpawnWeight": 15,
+      "FeaturedSpawnWeight": 30,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 10
+          }
+        }
+      ],
+      "UnitTier": 4
+    }
+  }
+}

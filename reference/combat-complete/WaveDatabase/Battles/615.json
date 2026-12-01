@@ -1,0 +1,50 @@
+{
+  "Id": 689911057,
+  "LawnMowerCharges": 1,
+  "Name": "LawnPatrol05_Level019",
+  "BoardVisualAlias": "campground_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    9,
+    1,
+    17,
+    23
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 176734527,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Gravestones",
+    "Gravestones_Hard",
+    "Water",
+    "Water_3"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    54,
+    55,
+    318,
+    319,
+    320
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "hiker",
+    "hikerconehead",
+    "hikerbuckethead",
+    "lumberjack",
+    "batterzombie",
+    "duckytubezombie",
+    "duckytubeconehead",
+    "duckytubebuckethead"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "duckytubeconehead",
+    "duckytubebuckethead"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

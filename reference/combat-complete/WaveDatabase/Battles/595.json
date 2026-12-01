@@ -1,0 +1,76 @@
+{
+  "Id": 624384165,
+  "LawnMowerCharges": 1,
+  "Name": "Arc01_Issue_01_Level0062",
+  "BoardVisualAlias": "volcano_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    14,
+    11,
+    18
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1505387661,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Cheese",
+    "Cheese_Easy",
+    "SaganakiBlasts",
+    "SaganakiBlasts_1"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    113,
+    114,
+    115,
+    116,
+    117,
+    123,
+    124
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "volcanobrowncoat",
+    "volcanoconehead",
+    "volcanobuckethead",
+    "imp",
+    "screendoorzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "screendoorzombie"
+  ],
+  "LawnMowerUnitLookupKey": "mo",
+  "Events": [
+    {
+      "TargetWaveIndex": 10,
+      "Add": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 1602795981
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 15,
+      "Add": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 647635669
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 18,
+      "Add": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 2132415960
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "Id": 2140125676,
+  "Name": "perk_bunched",
+  "SourceType": {
+    "number": 1,
+    "name": "CombatModifier"
+  },
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 5,
+      "name": "Plants"
+    },
+    "MaxTargets": 999999,
+    "Priority": {
+      "number": 5,
+      "name": "TargetPrioritizeAny"
+    },
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 2087340552,
+        "IncludeOutOfBoundsTargets": true
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "Base": 500,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 500,
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1526703241,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MinTargets": {
+          "MinTargets": {
+            "Base": 5,
+            "ScaledValue": {}
+          }
+        }
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 3,
+                            "name": "AttackSpeedRawStat"
+                          },
+                          "ValueType": {
+                            "number": 1,
+                            "name": "PercentValueType"
+                          },
+                          "Value": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "Bunched_Perk_Percent_Speed_Increase"
+                              }
+                            }
+                          },
+                          "StackId": 2009201542,
+                          "ReplaceSelf": true
+                        },
+                        {
+                          "Stat": {
+                            "number": 35,
+                            "name": "CooldownSpeedPercentStat"
+                          },
+                          "ValueType": {
+                            "number": 1,
+                            "name": "PercentValueType"
+                          },
+                          "Value": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "Bunched_Perk_Percent_Speed_Increase"
+                              }
+                            }
+                          },
+                          "StackId": 2009201542,
+                          "ReplaceSelf": true
+                        },
+                        {
+                          "Stat": {
+                            "number": 64,
+                            "name": "BunchedStatusStat"
+                          },
+                          "Value": {
+                            "Base": 1,
+                            "ScaledValue": {}
+                          }
+                        }
+                      ],
+                      "Duration": {
+                        "Timed": {
+                          "TimeInMs": {
+                            "Base": 550,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ],
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {}
+    }
+  ],
+  "EmptySourceUnit": true
+}

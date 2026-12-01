@@ -1,0 +1,153 @@
+{
+  "Id": 1617983472,
+  "Name": "rogue_perk_tanglespikes",
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        6,
+        2009201315,
+        414950130
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                6,
+                2009201315,
+                414950130
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1562011257,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "ZombieSlowDownPercentage",
+                "Value": -25
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "ZombieSlowDownDuration",
+                "Value": 1000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "25",
+        "\"1\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                6,
+                2009201315,
+                414950130
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1562011257,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "ZombieSlowDownPercentage",
+                "Value": -50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "ZombieSlowDownDuration",
+                "Value": 2000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "50",
+        "\"2\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                6,
+                2009201315,
+                414950130
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1562011257,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "ZombieSlowDownPercentage",
+                "Value": -75
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "ZombieSlowDownDuration",
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "75",
+        "\"3\""
+      ]
+    }
+  ]
+}

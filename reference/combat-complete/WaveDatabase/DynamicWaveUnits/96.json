@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "stealthimp",
+  "Id": 94,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 1200,
+      "SpawnWeight": 15,
+      "FeaturedSpawnWeight": 20,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 20
+          }
+        }
+      ],
+      "UnitTier": 2
+    }
+  }
+}

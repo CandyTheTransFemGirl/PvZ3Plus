@@ -1,0 +1,35 @@
+{
+  "Id": 382488845,
+  "Name": "Med_Double_Mini_<_HikerArmor_CampGarg",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 2000,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 2000,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "zscoutleader"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 6000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 6000,
+      "UnitLookupKey": "hikerconehead"
+    }
+  ]
+}

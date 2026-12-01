@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "balloonzombie",
+  "Id": 6,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 150,
+      "SpawnWeight": 12,
+      "FeaturedSpawnWeight": 24,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 3,
+            "MaxSpawnCountPerLevel": 20
+          }
+        }
+      ],
+      "UnitTier": 3
+    }
+  }
+}

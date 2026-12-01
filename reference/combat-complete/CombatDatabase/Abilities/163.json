@@ -1,0 +1,124 @@
+{
+  "Id": 1527808676,
+  "Name": "rogue_perk_weedemin_tag",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 8,
+      "name": "BoardLocation"
+    },
+    "MaxTargets": 15,
+    "Priority": {
+      "number": 2,
+      "name": "TargetPrioritizeRandom"
+    },
+    "IsLockedToTargets": true,
+    "TargetingStrategy": {
+      "BoardLocation": {
+        "TargetPatternId": 25181255,
+        "RowLocality": {
+          "number": 1,
+          "name": "TargetRelativeToBoardOrigin"
+        },
+        "ColumnLocality": {
+          "number": 1,
+          "name": "TargetRelativeToBoardOrigin"
+        }
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "Base": 1,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 1,
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "Base": 1000,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "Health"
+          }
+        }
+      },
+      "Max": {
+        "Base": 1000,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "Damage"
+          }
+        }
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "Health"
+        }
+      }
+    },
+    "IgnoreCooldownReduction": true
+  },
+  "SourceUnitId": 1030462974,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "HasCharges": true,
+    "NumCharges": {
+      "Base": 1,
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "Damage"
+                }
+              }
+            },
+            "IsUnaffectedByAttackSpeed": true,
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "AddTag": {
+                      "Tag": 457529880
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ]
+}

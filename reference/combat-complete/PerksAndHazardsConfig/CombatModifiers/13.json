@@ -1,0 +1,166 @@
+{
+  "Id": 1454595252,
+  "Name": "rogue_perk_spiked",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                6,
+                2009201315,
+                414950130,
+                1562062411,
+                1319967940,
+                1076434710
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1244860214,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_chance",
+                "Value": 25
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "25"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                6,
+                2009201315,
+                414950130,
+                1562062411,
+                1319967940,
+                1076434710
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1244860214,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_chance",
+                "Value": 50
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "50"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                6,
+                2009201315,
+                414950130,
+                1562062411,
+                1319967940,
+                1076434710
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1244860214,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_chance",
+                "Value": 75
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "75"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                6,
+                2009201315,
+                414950130,
+                1562062411,
+                1319967940,
+                1076434710
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1244860214,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_chance",
+                "Value": 100
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "100"
+      ]
+    }
+  ]
+}

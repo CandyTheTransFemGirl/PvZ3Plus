@@ -1,0 +1,102 @@
+{
+  "Id": 1349721248,
+  "Name": "Zombomination #1: Es-Garg-ot Death Unit",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_zombie_esgargotdeathunit",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "MovementSpeed"
+          }
+        }
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 300,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 200
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "ScoreDecayRatePerSecondOverride": 10
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          2
+        ]
+      }
+    }
+  ],
+  "Alias": "esgargotdeathunit",
+  "Tags": [
+    2074622736,
+    1312202658
+  ],
+  "Behaviors": [
+    {
+      "Name": "OnDeath",
+      "Abilities": [
+        {
+          "Id": 943037488,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 1589725452,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 16,
+  "LookupKey": "esgargotdeathunit",
+  "WeaknessCutoffForRecommendations": 2
+}

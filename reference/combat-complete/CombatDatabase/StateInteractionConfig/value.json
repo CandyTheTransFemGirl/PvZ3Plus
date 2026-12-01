@@ -1,0 +1,2148 @@
+{
+  "Interactions": [
+    {
+      "Id": 1069557239,
+      "Name": "Corrosive vs Slimed Armored",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 12
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 74,
+              "name": "SlimedStat"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 70,
+              "name": "ArmorValueStat"
+            },
+            "Comparison": {
+              "number": 1,
+              "name": "ComparisonGreaterOrEqual"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Effects": [
+            {
+              "Effect": {
+                "SpawnUnits": {
+                  "UnitId": 1298671422,
+                  "NumUnits": {
+                    "Min": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    }
+                  },
+                  "InitialRandomSpawnDelay": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "PlacementOffsetX": {
+                    "ScaledValue": {}
+                  },
+                  "SpawnedUnitsGenerateNoScore": true,
+                  "SpawnedUnitsIneligibleForCoins": true,
+                  "SpawnedUnitsIneligibleForCascade": true,
+                  "SpawnedUnitsIneligibleForLeaderboard": true,
+                  "SpawnEvenIfTargetHasDisappeared": true
+                }
+              }
+            },
+            {
+              "Effect": {
+                "ModifyUnitStats": {
+                  "Modifiers": [
+                    {
+                      "Stat": {
+                        "number": 72,
+                        "name": "CorrosionArmorPiercingDotStat"
+                      },
+                      "Value": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SecondaryDamage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      },
+                      "ReplaceSelf": true
+                    }
+                  ],
+                  "Duration": {
+                    "Timed": {
+                      "TimeInMs": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "AcidicDuration",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 1161508539,
+      "Name": "Corrosive vs Nothing, Cheesed and Armored",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 12
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 76,
+                  "name": "WetStat"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 80,
+                  "name": "FrostedStat"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 74,
+                  "name": "SlimedStat"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Tags": {
+            "Tags": [
+              1953139110,
+              2074622736
+            ]
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 70,
+              "name": "ArmorValueStat"
+            },
+            "Comparison": {
+              "number": 1,
+              "name": "ComparisonGreaterOrEqual"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Constraints": [
+            {
+              "PerTargetTags": {
+                "Tags": [
+                  2074622736
+                ],
+                "EvaluationType": {
+                  "number": 2,
+                  "name": "MustNotHaveAnyOf"
+                }
+              }
+            }
+          ],
+          "Effects": [
+            {
+              "Effect": {
+                "ModifyUnitStats": {
+                  "Modifiers": [
+                    {
+                      "Stat": {
+                        "number": 42,
+                        "name": "CorrosionDotStat"
+                      },
+                      "Value": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SecondaryDamage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      },
+                      "ReplaceSelf": true
+                    }
+                  ],
+                  "Duration": {
+                    "Timed": {
+                      "TimeInMs": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "AcidicDuration",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 1239618967,
+      "Name": "Electric vs Nothing",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 9
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 76,
+                  "name": "WetStat"
+                },
+                "Comparison": {
+                  "number": 1,
+                  "name": "ComparisonGreaterOrEqual"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 74,
+                  "name": "SlimedStat"
+                },
+                "Comparison": {
+                  "number": 1,
+                  "name": "ComparisonGreaterOrEqual"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 75,
+                  "name": "ParchedStat"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Tags": {
+            "Tags": [
+              1953139110,
+              7,
+              356470628
+            ]
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Chain": {
+            "TargetPatternId": 3,
+            "MaxHits": {
+              "Base": 2,
+              "ScaledValue": {}
+            },
+            "PercentChanceToChain": {
+              "Base": 100,
+              "ScaledValue": {}
+            },
+            "StatModifiedPerBounce": {
+              "number": 1,
+              "name": "Damage"
+            },
+            "PercentModifierPerBounce": [
+              {
+                "Id": 1,
+                "Name": "Lightning_Generic_ChainDamageFallOff",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -50.0
+                    }
+                  }
+                ]
+              },
+              {
+                "Id": 2,
+                "Name": "Lightning_Generic_ChainDamageFallOff2",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -50.0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Constraints": [
+            {
+              "AttackerTags": {
+                "Tags": [
+                  48754256
+                ]
+              }
+            },
+            {
+              "PerTargetTags": {
+                "Tags": [
+                  356470628
+                ],
+                "EvaluationType": {
+                  "number": 2,
+                  "name": "MustNotHaveAnyOf"
+                }
+              }
+            }
+          ],
+          "Effects": [
+            {
+              "Effect": {
+                "Attack": {
+                  "DamageOverride": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Constraints": [
+            {
+              "AttackerTags": {
+                "Tags": [
+                  48754256
+                ],
+                "DoesHaveTags": true
+              }
+            },
+            {
+              "PerTargetTags": {
+                "Tags": [
+                  356470628
+                ],
+                "EvaluationType": {
+                  "number": 2,
+                  "name": "MustNotHaveAnyOf"
+                }
+              }
+            }
+          ],
+          "Effects": [
+            {
+              "Effect": {
+                "Attack": {
+                  "DamageOverride": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "Effect": {
+                "ArmorPiercing": {}
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 1277825232,
+      "Name": "Electric vs Wet_Piercing",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 9
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 76,
+              "name": "WetStat"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "Tags": {
+            "Tags": [
+              7,
+              1953139110,
+              356470628
+            ]
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Chain": {
+            "TargetPatternId": 3,
+            "MaxHits": {
+              "Base": 3,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "TargetsPierced",
+                  "ScaledBy": {
+                    "number": 1,
+                    "name": "UnitLevel"
+                  }
+                }
+              }
+            },
+            "PercentChanceToChain": {
+              "Base": 100,
+              "ScaledValue": {}
+            },
+            "StatModifiedPerBounce": {
+              "number": 1,
+              "name": "Damage"
+            },
+            "PercentModifierPerBounce": [
+              {
+                "Id": 1,
+                "Name": "Lightning_Wet_ChainDamageFallOff1",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -100.0
+                    }
+                  }
+                ]
+              },
+              {
+                "Id": 2,
+                "Name": "Lightning_Wet_ChainDamageFallOff2",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -50.0
+                    }
+                  }
+                ]
+              },
+              {
+                "Id": 3,
+                "Name": "Lightning_Wet_ChainDamageFallOff3",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -75.0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Constraints": [
+            {
+              "AttackerTags": {
+                "Tags": [
+                  48754256
+                ],
+                "DoesHaveTags": true
+              }
+            }
+          ],
+          "Effects": [
+            {
+              "Effect": {
+                "ArmorPiercing": {}
+              }
+            },
+            {
+              "Effect": {
+                "Attack": {
+                  "DeathPresentationTag": "Default",
+                  "DamageOverride": {
+                    "IsScaled": true,
+                    "ScaledValue": {
+                      "BaseStat": {
+                        "ValueKey": "Damage",
+                        "ScaledBy": {
+                          "number": 1,
+                          "name": "UnitLevel"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "Effect": {
+                "SpawnUnits": {
+                  "UnitId": 1424497802,
+                  "NumUnits": {
+                    "Min": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    }
+                  },
+                  "InitialRandomSpawnDelay": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "PlacementOffsetX": {
+                    "ScaledValue": {}
+                  },
+                  "SpawnedUnitsGenerateNoScore": true,
+                  "SpawnedUnitsIneligibleForCoins": true,
+                  "SpawnedUnitsIneligibleForCascade": true,
+                  "SpawnedUnitsIneligibleForLeaderboard": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 1590155547,
+      "Name": "Ice vs Cheesed",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 7
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 75,
+              "name": "ParchedStat"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Constraints": [
+            {
+              "PerTargetStatComparison": {
+                "StatType": {
+                  "number": 8,
+                  "name": "FreezeStat"
+                },
+                "StatValue": {
+                  "ScaledValue": {}
+                }
+              }
+            }
+          ],
+          "Effects": [
+            {
+              "Effect": {
+                "ModifyUnitStats": {
+                  "Modifiers": [
+                    {
+                      "Stat": {
+                        "number": 8,
+                        "name": "FreezeStat"
+                      },
+                      "Value": {
+                        "Base": 1,
+                        "ScaledValue": {}
+                      }
+                    }
+                  ],
+                  "Duration": {
+                    "Timed": {
+                      "TimeInMs": {
+                        "Base": 250,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Constraints": [
+            {
+              "AttackerTags": {
+                "Tags": [
+                  48754256
+                ]
+              }
+            }
+          ],
+          "Effects": [
+            {
+              "Effect": {
+                "SpawnUnits": {
+                  "UnitId": 640994883,
+                  "NumUnits": {
+                    "Min": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    }
+                  },
+                  "InitialRandomSpawnDelay": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "PlacementOffsetX": {
+                    "ScaledValue": {}
+                  },
+                  "SpawnedUnitsIneligibleForCoins": true,
+                  "SpawnedUnitsIneligibleForCascade": true,
+                  "SpawnedUnitsIneligibleForLeaderboard": true,
+                  "SpawnEvenIfTargetHasDisappeared": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Constraints": [
+            {
+              "AttackerTags": {
+                "Tags": [
+                  48754256
+                ],
+                "DoesHaveTags": true
+              }
+            }
+          ],
+          "Effects": [
+            {
+              "Effect": {
+                "SpawnUnits": {
+                  "UnitId": 1676553272,
+                  "NumUnits": {
+                    "Min": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    }
+                  },
+                  "InitialRandomSpawnDelay": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "PlacementOffsetX": {
+                    "ScaledValue": {}
+                  },
+                  "SpawnedUnitsIneligibleForCoins": true,
+                  "SpawnedUnitsIneligibleForCascade": true,
+                  "SpawnedUnitsIneligibleForLeaderboard": true,
+                  "SpawnEvenIfTargetHasDisappeared": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 1680694565,
+      "Name": "Electric vs Slimed ",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 9
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 74,
+              "name": "SlimedStat"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "Tags": {
+            "Tags": [
+              7,
+              356470628
+            ]
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Chain": {
+            "TargetPatternId": 3,
+            "MaxHits": {
+              "Base": 2,
+              "ScaledValue": {}
+            },
+            "PercentChanceToChain": {
+              "Base": 100,
+              "ScaledValue": {}
+            },
+            "StatModifiedPerBounce": {
+              "number": 1,
+              "name": "Damage"
+            },
+            "PercentModifierPerBounce": [
+              {
+                "Id": 1,
+                "Name": "Lightning_Slimed_Falloff",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -50.0
+                    }
+                  }
+                ]
+              },
+              {
+                "Id": 2,
+                "Name": "Lightning_Slimed_Falloff2",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -50.0
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Constraints": [
+            {
+              "AttackerTags": {
+                "Tags": [
+                  48754256
+                ]
+              }
+            }
+          ],
+          "Effects": [
+            {
+              "Effect": {
+                "Attack": {
+                  "DamageOverride": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Constraints": [
+            {
+              "AttackerTags": {
+                "Tags": [
+                  48754256
+                ],
+                "DoesHaveTags": true
+              }
+            }
+          ],
+          "Effects": [
+            {
+              "Effect": {
+                "Attack": {
+                  "DamageOverride": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "Effect": {
+                "ArmorPiercing": {}
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 1846612480,
+      "Name": "Electric vs Cheesed",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 9
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 75,
+              "name": "ParchedStat"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1962389263,
+      "Name": "Fire vs Slimed",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 14
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 74,
+              "name": "SlimedStat"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Effects": [
+            {
+              "Effect": {
+                "Impact": {
+                  "ImpactType": {
+                    "number": 9,
+                    "name": "Fire"
+                  }
+                }
+              }
+            },
+            {
+              "Effect": {
+                "SpawnUnits": {
+                  "UnitId": 611321999,
+                  "NumUnits": {
+                    "Min": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    }
+                  },
+                  "InitialRandomSpawnDelay": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "PlacementOffsetX": {
+                    "ScaledValue": {}
+                  },
+                  "SpawnedUnitsGenerateNoScore": true,
+                  "SpawnedUnitsIneligibleForCoins": true,
+                  "SpawnedUnitsIneligibleForCascade": true,
+                  "SpawnedUnitsIneligibleForLeaderboard": true,
+                  "SpawnEvenIfTargetHasDisappeared": true
+                }
+              }
+            },
+            {
+              "Effect": {
+                "ModifyUnitStats": {
+                  "Modifiers": [
+                    {
+                      "Stat": {
+                        "number": 42,
+                        "name": "CorrosionDotStat"
+                      },
+                      "Value": {
+                        "Base": 12,
+                        "ScaledValue": {}
+                      },
+                      "ReplaceSelf": true
+                    }
+                  ],
+                  "Duration": {
+                    "Timed": {
+                      "TimeInMs": {
+                        "Base": 6000,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 30799999,
+      "Name": "Corrosive vs Soaked",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 12
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 76,
+              "name": "WetStat"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 70,
+              "name": "ArmorValueStat"
+            },
+            "Comparison": {
+              "number": 2,
+              "name": "ComparisonLessThanOrEqual"
+            },
+            "StatValue": {
+              "ScaledValue": {}
+            }
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Effects": [
+            {
+              "Effect": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 351520510,
+      "Name": "Corrosive vs Soaked Armored",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 12
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 76,
+              "name": "WetStat"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 70,
+              "name": "ArmorValueStat"
+            },
+            "Comparison": {
+              "number": 1,
+              "name": "ComparisonGreaterOrEqual"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Effects": [
+            {
+              "Effect": {}
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 366845542,
+      "Name": "Fire vs Wet",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 14
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 76,
+              "name": "WetStat"
+            },
+            "Comparison": {
+              "number": 1,
+              "name": "ComparisonGreaterOrEqual"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Effects": [
+            {
+              "Effect": {
+                "ModifyUnitStats": {
+                  "Modifiers": [
+                    {
+                      "Stat": {
+                        "number": 42,
+                        "name": "CorrosionDotStat"
+                      },
+                      "Value": {
+                        "Base": 12,
+                        "ScaledValue": {}
+                      },
+                      "ReplaceSelf": true
+                    }
+                  ],
+                  "Duration": {
+                    "Timed": {
+                      "TimeInMs": {
+                        "Base": 6000,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "Effect": {
+                "Impact": {
+                  "ImpactType": {
+                    "number": 9,
+                    "name": "Fire"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 469948527,
+      "Name": "Corrosive vs Nothing and Cheesed",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 12
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 76,
+                  "name": "WetStat"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 80,
+                  "name": "FrostedStat"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 74,
+                  "name": "SlimedStat"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Tags": {
+            "Tags": [
+              1953139110,
+              2074622736
+            ]
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 70,
+              "name": "ArmorValueStat"
+            },
+            "Comparison": {
+              "number": 2,
+              "name": "ComparisonLessThanOrEqual"
+            },
+            "StatValue": {
+              "ScaledValue": {}
+            }
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Effects": [
+            {
+              "Effect": {
+                "ModifyUnitStats": {
+                  "Modifiers": [
+                    {
+                      "Stat": {
+                        "number": 42,
+                        "name": "CorrosionDotStat"
+                      },
+                      "Value": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SecondaryDamage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      },
+                      "ReplaceSelf": true
+                    }
+                  ],
+                  "Duration": {
+                    "Timed": {
+                      "TimeInMs": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "AcidicDuration",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 623014612,
+      "Name": "Electric vs Wet",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 9
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 76,
+              "name": "WetStat"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "Tags": {
+            "Tags": [
+              7,
+              1953139110,
+              356470628
+            ]
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Chain": {
+            "TargetPatternId": 3,
+            "MaxHits": {
+              "Base": 3,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "TargetsPierced",
+                  "ScaledBy": {
+                    "number": 1,
+                    "name": "UnitLevel"
+                  }
+                }
+              }
+            },
+            "PercentChanceToChain": {
+              "Base": 100,
+              "ScaledValue": {}
+            },
+            "StatModifiedPerBounce": {
+              "number": 1,
+              "name": "Damage"
+            },
+            "PercentModifierPerBounce": [
+              {
+                "Id": 1,
+                "Name": "Lightning_Wet_ChainDamageFallOff1",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -100.0
+                    }
+                  }
+                ]
+              },
+              {
+                "Id": 2,
+                "Name": "Lightning_Wet_ChainDamageFallOff2",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -50.0
+                    }
+                  }
+                ]
+              },
+              {
+                "Id": 3,
+                "Name": "Lightning_Wet_ChainDamageFallOff3",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -75.0
+                    }
+                  }
+                ]
+              },
+              {
+                "Id": 4,
+                "Name": "Lightning_Wet_ChainDamageFallOff4",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -87.5
+                    }
+                  }
+                ]
+              },
+              {
+                "Id": 5,
+                "Name": "Lightning_Wet_ChainDamageFallOff4",
+                "Terms": [
+                  {
+                    "Polynomial": {
+                      "Coefficient": -93.75
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Constraints": [
+            {
+              "AttackerTags": {
+                "Tags": [
+                  48754256
+                ]
+              }
+            }
+          ],
+          "Effects": [
+            {
+              "Effect": {
+                "Attack": {
+                  "DeathPresentationTag": "Default",
+                  "DamageOverride": {
+                    "IsScaled": true,
+                    "ScaledValue": {
+                      "BaseStat": {
+                        "ValueKey": "Damage",
+                        "ScaledBy": {
+                          "number": 1,
+                          "name": "UnitLevel"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "Effect": {
+                "SpawnUnits": {
+                  "UnitId": 1424497802,
+                  "NumUnits": {
+                    "Min": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    }
+                  },
+                  "InitialRandomSpawnDelay": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "PlacementOffsetX": {
+                    "ScaledValue": {}
+                  },
+                  "SpawnedUnitsGenerateNoScore": true,
+                  "SpawnedUnitsIneligibleForCoins": true,
+                  "SpawnedUnitsIneligibleForCascade": true,
+                  "SpawnedUnitsIneligibleForLeaderboard": true
+                }
+              }
+            }
+          ]
+        },
+        {
+          "Constraints": [
+            {
+              "AttackerTags": {
+                "Tags": [
+                  48754256
+                ],
+                "DoesHaveTags": true
+              }
+            }
+          ],
+          "Effects": [
+            {
+              "Effect": {
+                "Attack": {
+                  "DeathPresentationTag": "Default",
+                  "DamageOverride": {
+                    "IsScaled": true,
+                    "ScaledValue": {
+                      "BaseStat": {
+                        "ValueKey": "Damage",
+                        "ScaledBy": {
+                          "number": 1,
+                          "name": "UnitLevel"
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "Effect": {
+                "ArmorPiercing": {}
+              }
+            },
+            {
+              "Effect": {
+                "SpawnUnits": {
+                  "UnitId": 1424497802,
+                  "NumUnits": {
+                    "Min": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    }
+                  },
+                  "InitialRandomSpawnDelay": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "PlacementOffsetX": {
+                    "ScaledValue": {}
+                  },
+                  "SpawnedUnitsGenerateNoScore": true,
+                  "SpawnedUnitsIneligibleForCoins": true,
+                  "SpawnedUnitsIneligibleForCascade": true,
+                  "SpawnedUnitsIneligibleForLeaderboard": true
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 674649655,
+      "Name": "Ice vs Nothing",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 7
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 76,
+                  "name": "WetStat"
+                },
+                "Comparison": {
+                  "number": 1,
+                  "name": "ComparisonGreaterOrEqual"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 75,
+                  "name": "ParchedStat"
+                },
+                "Comparison": {
+                  "number": 1,
+                  "name": "ComparisonGreaterOrEqual"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 74,
+                  "name": "SlimedStat"
+                },
+                "Comparison": {
+                  "number": 1,
+                  "name": "ComparisonGreaterOrEqual"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 80,
+                  "name": "FrostedStat"
+                },
+                "Comparison": {
+                  "number": 1,
+                  "name": "ComparisonGreaterOrEqual"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Tags": {
+            "Tags": [
+              1953139110
+            ]
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Effects": [
+            {
+              "Effect": {
+                "ModifyUnitStats": {
+                  "Modifiers": [
+                    {
+                      "Stat": {
+                        "number": 5,
+                        "name": "ChillPercentStat"
+                      },
+                      "Value": {
+                        "Base": -20,
+                        "ScaledValue": {}
+                      }
+                    }
+                  ],
+                  "Duration": {
+                    "Timed": {
+                      "TimeInMs": {
+                        "Base": 3000,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 780801601,
+      "Name": "Ice vs Wet",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 7
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 76,
+              "name": "WetStat"
+            },
+            "Comparison": {
+              "number": 1,
+              "name": "ComparisonGreaterOrEqual"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Effects": [
+            {
+              "Effect": {
+                "ModifyUnitStats": {
+                  "Modifiers": [
+                    {
+                      "Stat": {
+                        "number": 5,
+                        "name": "ChillPercentStat"
+                      },
+                      "Value": {
+                        "Base": -20,
+                        "ScaledValue": {}
+                      }
+                    }
+                  ],
+                  "Duration": {
+                    "Timed": {
+                      "TimeInMs": {
+                        "Base": 3000,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "Effect": {
+                "Impact": {
+                  "ImpactType": {
+                    "number": 10,
+                    "name": "Ice"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 807178714,
+      "Name": "Ice vs Slimed",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 7
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 74,
+              "name": "SlimedStat"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ]
+    },
+    {
+      "Id": 920645293,
+      "Name": "Corrosive vs Slimed",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 12
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 74,
+              "name": "SlimedStat"
+            },
+            "StatValue": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "StatComparison": {
+            "StatType": {
+              "number": 70,
+              "name": "ArmorValueStat"
+            },
+            "Comparison": {
+              "number": 2,
+              "name": "ComparisonLessThanOrEqual"
+            },
+            "StatValue": {
+              "ScaledValue": {}
+            }
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Effects": [
+            {
+              "Effect": {
+                "SpawnUnits": {
+                  "UnitId": 1298671422,
+                  "NumUnits": {
+                    "Min": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "Base": 1,
+                      "ScaledValue": {}
+                    }
+                  },
+                  "InitialRandomSpawnDelay": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "PlacementOffsetX": {
+                    "ScaledValue": {}
+                  },
+                  "SpawnedUnitsGenerateNoScore": true,
+                  "SpawnedUnitsIneligibleForCoins": true,
+                  "SpawnedUnitsIneligibleForCascade": true,
+                  "SpawnedUnitsIneligibleForLeaderboard": true,
+                  "SpawnEvenIfTargetHasDisappeared": true
+                }
+              }
+            },
+            {
+              "Effect": {
+                "ModifyUnitStats": {
+                  "Modifiers": [
+                    {
+                      "Stat": {
+                        "number": 42,
+                        "name": "CorrosionDotStat"
+                      },
+                      "Value": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SecondaryDamage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      },
+                      "ReplaceSelf": true
+                    }
+                  ],
+                  "Duration": {
+                    "Timed": {
+                      "TimeInMs": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "AcidicDuration",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 946033077,
+      "Name": "Fire vs Nothing",
+      "Constraints": [
+        {
+          "AttackerDamageType": {
+            "DamageType": 14
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 80,
+                  "name": "FrostedStat"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 74,
+                  "name": "SlimedStat"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 76,
+                  "name": "WetStat"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Not": {
+            "Criterion": {
+              "StatComparison": {
+                "StatType": {
+                  "number": 75,
+                  "name": "ParchedStat"
+                },
+                "StatValue": {
+                  "Base": 1,
+                  "ScaledValue": {}
+                }
+              }
+            }
+          }
+        },
+        {
+          "Tags": {
+            "Tags": [
+              1953139110
+            ]
+          }
+        }
+      ],
+      "ActionTypes": [
+        {
+          "Instant": {}
+        }
+      ],
+      "ActionEffects": [
+        {
+          "Effects": [
+            {
+              "Effect": {
+                "ModifyUnitStats": {
+                  "Modifiers": [
+                    {
+                      "Stat": {
+                        "number": 42,
+                        "name": "CorrosionDotStat"
+                      },
+                      "Value": {
+                        "Base": 12,
+                        "ScaledValue": {}
+                      },
+                      "ReplaceSelf": true
+                    }
+                  ],
+                  "Duration": {
+                    "Timed": {
+                      "TimeInMs": {
+                        "Base": 6000,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "Effect": {
+                "Impact": {
+                  "ImpactType": {
+                    "number": 9,
+                    "name": "Fire"
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "ReactiveConditions": [
+    {
+      "Id": 111075407,
+      "Name": "Slimed",
+      "Stat": {
+        "number": 74,
+        "name": "SlimedStat"
+      },
+      "DamageType": 1346784345,
+      "Alias": "Slimed"
+    },
+    {
+      "Id": 1702907884,
+      "Name": "Cheesed",
+      "Stat": {
+        "number": 75,
+        "name": "ParchedStat"
+      },
+      "DamageType": 1485690251,
+      "Alias": "Cheesed"
+    },
+    {
+      "Id": 53256742,
+      "Name": "Soaked",
+      "Stat": {
+        "number": 76,
+        "name": "WetStat"
+      },
+      "DamageType": 524664841,
+      "Alias": "Soaked"
+    }
+  ]
+}

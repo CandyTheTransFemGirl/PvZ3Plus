@@ -1,0 +1,29 @@
+{
+  "Id": 37743111,
+  "Name": "Med_<_HikerArmor_Bowling",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 2000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 2000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnDelayInMs": 6000,
+      "UnitLookupKey": "bowlingzombie"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 6000,
+      "UnitLookupKey": "bowlingzombie"
+    }
+  ]
+}

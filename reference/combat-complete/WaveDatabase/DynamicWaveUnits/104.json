@@ -1,0 +1,59 @@
+{
+  "UnitLookupKey": "trouthouse",
+  "Id": 863183343,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 30399,
+      "SpawnWeight": 8,
+      "FeaturedSpawnWeight": 100,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "LaneTargeting": {
+            "PercentChance": 25,
+            "LaneTarget": {
+              "Specific": {
+                "LaneIndex": 1
+              }
+            }
+          }
+        },
+        {
+          "LaneTargeting": {
+            "PercentChance": 25,
+            "LaneTarget": {
+              "Specific": {
+                "LaneIndex": 2
+              }
+            }
+          }
+        },
+        {
+          "LaneTargeting": {
+            "PercentChance": 25,
+            "LaneTarget": {
+              "Specific": {
+                "LaneIndex": 3
+              }
+            }
+          }
+        },
+        {
+          "LaneTargeting": {
+            "PercentChance": 25,
+            "LaneTarget": {
+              "Specific": {}
+            }
+          }
+        },
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 1,
+            "MaxSpawnCountPerLevel": 1
+          }
+        }
+      ],
+      "UnitTier": 8
+    }
+  }
+}

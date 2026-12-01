@@ -1,0 +1,81 @@
+{
+  "Id": 424438576,
+  "Name": "SlimyRainTrigger(83000) ",
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Cooldown",
+      "value": {
+        "Values": [
+          83000
+        ]
+      }
+    },
+    {
+      "key": "Duration",
+      "value": {
+        "Values": [
+          1120000
+        ]
+      }
+    }
+  ],
+  "Alias": "slimyraintrigger",
+  "Tags": [
+    1748911849
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 2067040991,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "ThreatVectorIds": [
+    1716622116
+  ],
+  "LookupKey": "slimyraintrigger"
+}

@@ -1,0 +1,254 @@
+{
+  "Id": 641084148,
+  "Name": "rogue_perk_repellent",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201556,
+                1243085480,
+                2041691748,
+                830642015,
+                839847981
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 701593928,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "repellent_slowdown_Value",
+                "Value": -20
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "repellent_slowdown_duration",
+                "Value": 1000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "20",
+        "\"1\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201556,
+                1243085480,
+                2041691748,
+                830642015,
+                839847981
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 701593928,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "repellent_slowdown_Value",
+                "Value": -40
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "repellent_slowdown_duration",
+                "Value": 2000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "40",
+        "\"2\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201556,
+                1243085480,
+                2041691748,
+                830642015,
+                839847981
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 701593928,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "repellent_slowdown_Value",
+                "Value": -60
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "repellent_slowdown_duration",
+                "Value": 3000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "60",
+        "\"3\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201556,
+                1243085480,
+                2041691748,
+                830642015,
+                839847981
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 701593928,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "repellent_slowdown_Value",
+                "Value": -80
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "repellent_slowdown_duration",
+                "Value": 4000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "80",
+        "\"4\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                2009201556,
+                1243085480,
+                2041691748,
+                830642015,
+                839847981
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 701593928,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "repellent_slowdown_Value",
+                "Value": -99
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "repellent_slowdown_duration",
+                "Value": 5000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "100",
+        "\"5\""
+      ]
+    }
+  ]
+}

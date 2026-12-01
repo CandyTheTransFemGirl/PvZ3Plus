@@ -1,0 +1,32 @@
+{
+  "Id": 645298015,
+  "Name": "Small_Mini_C_Center_Bottom_VolcanoArmor_Batter",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "batterzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "batterzombie"
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "Id": 543553825,
+  "Waves": [
+    {
+      "StandardWave": {
+        "SpawnTimeInMs": 1000,
+        "UnitSpawns": [
+          {
+            "SpawnLaneIndex": 1,
+            "UnitLookupKey": "browncoatftue"
+          },
+          {
+            "SpawnDelayInMs": 6000,
+            "SpawnLaneIndex": 3,
+            "UnitLookupKey": "balloonzombieftuec"
+          }
+        ]
+      }
+    },
+    {
+      "StandardWave": {
+        "SpawnTimeInMs": 24000,
+        "UnitSpawns": [
+          {
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "flagftue"
+          },
+          {
+            "SpawnDelayInMs": 4000,
+            "SpawnLaneIndex": 1,
+            "UnitLookupKey": "impftue"
+          },
+          {
+            "SpawnDelayInMs": 23000,
+            "SpawnLaneIndex": 1,
+            "UnitLookupKey": "browncoatftue"
+          },
+          {
+            "SpawnDelayInMs": 12000,
+            "SpawnLaneIndex": 3,
+            "UnitLookupKey": "balloonzombieftuec"
+          },
+          {
+            "SpawnDelayInMs": 12000,
+            "UnitLookupKey": "browncoatftue"
+          }
+        ],
+        "IsHugeWave": true
+      }
+    },
+    {
+      "StandardWave": {
+        "SpawnTimeInMs": 55000,
+        "UnitSpawns": [
+          {
+            "UnitLookupKey": "flagftue"
+          },
+          {
+            "SpawnDelayInMs": 4000,
+            "SpawnLaneIndex": 3,
+            "UnitLookupKey": "balloonzombieftuec"
+          },
+          {
+            "SpawnDelayInMs": 6000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "balloonzombieftuec"
+          },
+          {
+            "SpawnDelayInMs": 8000,
+            "SpawnLaneIndex": 1,
+            "UnitLookupKey": "impftue"
+          },
+          {
+            "SpawnDelayInMs": 9000,
+            "SpawnLaneIndex": 2,
+            "UnitLookupKey": "trickspawnesgargotobstacle"
+          }
+        ],
+        "IsHugeWave": true
+      }
+    }
+  ],
+  "PreselectedTeam": [
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "wallnut"
+    },
+    {
+      "UnitLookupKey": "cabbagepult"
+    },
+    {
+      "IsLocked": true,
+      "UnitLookupKey": "peashooter"
+    }
+  ],
+  "LawnMowerCharges": 99,
+  "Name": "M3FTUEC_Level0004",
+  "PreSpawnedUnits": [
+    {
+      "Row": 1,
+      "Column": 3,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "peashooter"
+    },
+    {
+      "Row": 2,
+      "Column": 4,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "cabbagepult"
+    },
+    {
+      "Row": 3,
+      "Column": 4,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "peashooter"
+    },
+    {
+      "Row": 4,
+      "Column": 1,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 1000,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "Row": 2,
+      "Column": 1,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 10000,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "Row": 3,
+      "Column": 1,
+      "HasAfterSpawnActionDelay": true,
+      "AfterSpawnActionDelayMs": 5000,
+      "UnitLookupKey": "sunflower"
+    },
+    {
+      "Row": 2,
+      "Column": 6,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "wallnut"
+    },
+    {
+      "Row": 3,
+      "Column": 5,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "wallnut"
+    },
+    {
+      "Column": 8,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 9,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 10,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 1,
+      "Column": 11,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 2,
+      "Column": 10,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 3,
+      "Column": 10,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 3,
+      "Column": 11,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 9,
+      "HasAfterSpawnActionDelay": true,
+      "UnitLookupKey": "barrensoil"
+    }
+  ],
+  "BoardVisualAlias": "frontyard_5x12",
+  "TargetPerceivedDifficulty": 1,
+  "HasStartingSunOverride": true,
+  "StartingSunOverride": 750,
+  "LevelTypeId": 2,
+  "DisableBonusCoins": true,
+  "DisableMoneyTokens": true,
+  "CascadeTokenDistributionOverride": {},
+  "DisablePlayerAvatar": true,
+  "LoadingScreensOverrides": {
+    "ImageAliases": [
+      "FTUE_L3to4",
+      "ftue2_out"
+    ]
+  },
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoatftue",
+    "coneheadftue",
+    "bucketheadftue",
+    "balloonzombieftuec"
+  ],
+  "SpecialZombieLookupKeys": [
+    "balloonzombie",
+    "browncoat"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

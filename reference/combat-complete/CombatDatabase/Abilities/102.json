@@ -1,0 +1,135 @@
+{
+  "Id": 1331020458,
+  "Name": "Zombie_Goalie_Consume",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 2009201359,
+  "TriggerData": {
+    "Trigger": {
+      "number": 7,
+      "name": "OnProjectileCollidedAndConsumed"
+    },
+    "TriggerConstraints": [
+      {
+        "AttackerTags": {
+          "Tags": [
+            1686077238
+          ],
+          "DoesHaveTags": true
+        }
+      },
+      {
+        "AttackerTags": {
+          "Tags": [
+            48754256
+          ]
+        }
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LinearProjectile": {
+              "SpeedInCentigridsPerSec": 1,
+              "MaxTravelDistanceXInCentigrids": 1,
+              "SpawnOffsetInCentigrids": {
+                "Y": 19999
+              },
+              "PassThroughTargets": {
+                "ScaledValue": {}
+              },
+              "AdditionalPassThroughTargets": {
+                "ScaledValue": {}
+              },
+              "HorizontalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              },
+              "VerticalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              },
+              "OrientTowardsTarget": true,
+              "UseConsumedProjectile": true
+            }
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Destroy": {
+                      "ShouldGenerateScore": true
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "Id": 1413437336,
+  "Name": "Med_Double_Wall_Hiker_HikerArmor_Parasol",
+  "Spawns": [
+    {
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "parasolzombie"
+    }
+  ]
+}

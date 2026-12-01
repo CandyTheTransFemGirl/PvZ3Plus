@@ -1,0 +1,49 @@
+{
+  "Id": 1464289331,
+  "LawnMowerCharges": 1,
+  "Name": "WinStreak_Standard_H_06_Level0006",
+  "BoardVisualAlias": "volcano_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    11,
+    18,
+    14
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1981531918,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Medium",
+    "Cheese",
+    "Cheese_Easy",
+    "SaganakiBlasts",
+    "SaganakiBlasts_2"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    122
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "volcanobrowncoat",
+    "volcanoconehead",
+    "volcanobuckethead",
+    "imp",
+    "volcanologist",
+    "bowlingzombie",
+    "stealthimp"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "volcanologist",
+    "bowlingzombie"
+  ],
+  "SpecialZombieLookupKeys": [
+    "volcanologist",
+    "bowlingzombie",
+    "stealthimp"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

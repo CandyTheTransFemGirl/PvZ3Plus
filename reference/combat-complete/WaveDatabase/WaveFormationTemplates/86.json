@@ -1,0 +1,29 @@
+{
+  "Id": 1686827273,
+  "Name": "Med_<_Center_Acrobat_StealthImp",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "acrobatimp"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "acrobatimp"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "acrobatimp"
+    }
+  ]
+}

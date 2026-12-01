@@ -1,0 +1,114 @@
+{
+  "Id": 327534717,
+  "LawnMowerCharges": 1,
+  "Name": "Test_PreSpawn_03",
+  "PreSpawnedUnits": [
+    {
+      "Row": 1,
+      "UnitLookupKey": "twinsunflower",
+      "ClearCell": true
+    },
+    {
+      "Row": 3,
+      "UnitLookupKey": "twinsunflower",
+      "ClearCell": true
+    },
+    {
+      "Column": 1,
+      "UnitLookupKey": "lilypad"
+    },
+    {
+      "Row": 4,
+      "Column": 1,
+      "UnitLookupKey": "lilypad"
+    },
+    {
+      "Column": 1,
+      "UnitLookupKey": "zaptail"
+    },
+    {
+      "Row": 4,
+      "Column": 1,
+      "UnitLookupKey": "zaptail"
+    },
+    {
+      "Row": 2,
+      "Column": 5,
+      "UnitLookupKey": "lychee",
+      "ClearCell": true
+    }
+  ],
+  "BoardVisualAlias": "frontyard_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    16
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1948416643,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Puddle",
+    "Puddle_Easy"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoat",
+    "conehead",
+    "buckethead",
+    "imp",
+    "landscaper",
+    "bowlingzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "landscaper",
+    "bowlingzombie"
+  ],
+  "LawnMowerUnitLookupKey": "mo",
+  "Events": [
+    {
+      "TargetWaveIndex": 13,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 435889479
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 16,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 1906481487
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 19,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 1029344760
+        }
+      }
+    }
+  ]
+}

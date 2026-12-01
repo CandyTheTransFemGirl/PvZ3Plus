@@ -1,0 +1,41 @@
+{
+  "Id": 884406110,
+  "Name": "rogue_meteor_saganakibarrage",
+  "ModType": {
+    "number": 2,
+    "name": "Meteor"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {}
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1816926475
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1001,
+                  "name": "DesignCustomStat1"
+                },
+                "Value": 10
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "40",
+        "5"
+      ]
+    }
+  ]
+}

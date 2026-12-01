@@ -1,0 +1,225 @@
+{
+  "Id": 1112610377,
+  "Name": "Blover Tier 2: Four-Leaf Blover",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_fourleafblover",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 150,
+      "CooldownInMs": 10000,
+      "IsSelectableInLoadout": true
+    }
+  },
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          400
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          7500
+        ]
+      }
+    },
+    {
+      "key": "NumberOfCharges",
+      "value": {
+        "Values": [
+          4
+        ]
+      }
+    },
+    {
+      "key": "KnockbackDistance",
+      "value": {
+        "Values": [
+          400
+        ]
+      }
+    },
+    {
+      "key": "KnockbackDistanceAirborne",
+      "value": {
+        "Values": [
+          500
+        ]
+      }
+    },
+    {
+      "key": "SpecialKnockbackDistance",
+      "value": {
+        "Values": [
+          500
+        ]
+      }
+    },
+    {
+      "key": "SpecialKnockbackDistanceAirborn",
+      "value": {
+        "Values": [
+          600
+        ]
+      }
+    },
+    {
+      "key": "SpecialKnockbackDistanceHuge",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "SpecialRate",
+      "value": {
+        "Values": [
+          20
+        ]
+      }
+    },
+    {
+      "key": "MaxUnitsSpawned",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000,
+          10000
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          112
+        ]
+      }
+    }
+  ],
+  "Alias": "fourleafblover",
+  "Tags": [
+    1102843030,
+    1055908038,
+    1547660683,
+    956236169
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 776126839,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 989791638,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 805823269,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1109709028,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "On Death",
+      "Abilities": [
+        {
+          "Id": 236461880,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "LookupKey": "fourleafblover"
+}

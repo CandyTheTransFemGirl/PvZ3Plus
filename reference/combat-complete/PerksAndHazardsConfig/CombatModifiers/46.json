@@ -1,0 +1,510 @@
+{
+  "Id": 37172838,
+  "Name": "magnetic",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 245817265,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPulllDistanceStat",
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticAdditionalRangeStat",
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticEnabledStat",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticCooldownStat",
+                "Value": 20000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPullSpeedStat",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "20"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 245817265,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPulllDistanceStat",
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticAdditionalRangeStat",
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticEnabledStat",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticCooldownStat",
+                "Value": 18000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPullSpeedStat",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "18"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 245817265,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPulllDistanceStat",
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticAdditionalRangeStat",
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticEnabledStat",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticCooldownStat",
+                "Value": 16000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPullSpeedStat",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "16"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 245817265,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPulllDistanceStat",
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticAdditionalRangeStat",
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticEnabledStat",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticCooldownStat",
+                "Value": 14000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPullSpeedStat",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "14"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 245817265,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPulllDistanceStat",
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticAdditionalRangeStat",
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticEnabledStat",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticCooldownStat",
+                "Value": 12000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPullSpeedStat",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "12"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 245817265,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPulllDistanceStat",
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticAdditionalRangeStat",
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticEnabledStat",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticCooldownStat",
+                "Value": 10000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPullSpeedStat",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "10"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 245817265,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPulllDistanceStat",
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticAdditionalRangeStat",
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticEnabledStat",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticCooldownStat",
+                "Value": 6000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPullSpeedStat",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "6"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 245817265,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPulllDistanceStat",
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticAdditionalRangeStat",
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticEnabledStat",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticCooldownStat",
+                "Value": 3000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticPullSpeedStat",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,243 @@
+{
+  "Id": 2083117565,
+  "Name": "Plant_PrickerelWeed_SpawnUnits",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 8,
+      "name": "BoardLocation"
+    },
+    "MaxTargets": 1,
+    "Priority": {
+      "number": 5,
+      "name": "TargetPrioritizeAny"
+    },
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            143621115
+          ],
+          "MustHaveTags": true
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "BoardLocation": {
+        "TargetPatternId": 2087340552,
+        "TargetType": {
+          "number": 4,
+          "name": "SpawnTargetCellsWithZombies"
+        },
+        "LookAheadMs": 200
+      }
+    },
+    "UseMinMaxTargets": true,
+    "MinMaxTargets": {
+      "Min": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "MaxUnitsSpawned",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      },
+      "Max": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "MaxUnitsSpawned",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "AttackSpeed",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      },
+      "Max": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "AttackSpeed",
+            "ScaledBy": {
+              "number": 1,
+              "name": "UnitLevel"
+            }
+          }
+        }
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1691356889,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Constraints": [
+        {
+          "TargetTags": {
+            "Tags": [
+              143621115
+            ]
+          }
+        }
+      ],
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 200,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "Health",
+                  "ScaledBy": {
+                    "number": 1,
+                    "name": "UnitLevel"
+                  }
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 979017040,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        }
+                      },
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 8,
+              "name": "BoardLocation"
+            },
+            "MaxTargets": 2,
+            "Priority": {
+              "number": 4,
+              "name": "TargetPrioritizeClosestToHouse"
+            },
+            "TargetCriteria": [
+              {
+                "Tags": {
+                  "Tags": [
+                    143621115
+                  ],
+                  "MustHaveTags": true
+                }
+              }
+            ],
+            "TargetingStrategy": {
+              "BoardLocation": {
+                "TargetPatternId": 2087340552,
+                "TargetType": {
+                  "number": 4,
+                  "name": "SpawnTargetCellsWithZombies"
+                },
+                "LookAheadMs": 200
+              }
+            },
+            "UseMinMaxTargets": true,
+            "MinMaxTargets": {
+              "Min": {
+                "IsScaled": true,
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "MaxUnitsSpawned",
+                    "ScaledBy": {
+                      "number": 1,
+                      "name": "UnitLevel"
+                    }
+                  }
+                }
+              },
+              "Max": {
+                "IsScaled": true,
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "MaxUnitsSpawned",
+                    "ScaledBy": {
+                      "number": 1,
+                      "name": "UnitLevel"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "Id": 286822392,
+  "Name": "rogue_necro_gravestone",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_obstacle_gravestone",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 180,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "OccupiesCell": true,
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 19,
+            "name": "StatusEffectResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 41,
+            "name": "KinematicMovementImmunityStat"
+          },
+          "Value": {
+            "Base": 1,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          1073927805
+        ]
+      }
+    },
+    {
+      "ChangeCellTags": {
+        "AddTags": [
+          1967187366
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1000
+        ]
+      }
+    },
+    {
+      "key": "SpawnCooldown",
+      "value": {
+        "Values": [
+          5000
+        ]
+      }
+    },
+    {
+      "key": "SpawnCount",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    }
+  ],
+  "Alias": "gravestone",
+  "Tags": [
+    27,
+    1954559242,
+    2074622736,
+    1516695833,
+    1953139110,
+    1134214690
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1081849999,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 681250981,
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 217234567,
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 10,
+    "name": "MaterialGravestone"
+  },
+  "DamageTypeId": 1690919164,
+  "ThreatVectorIds": [
+    93
+  ],
+  "LookupKey": "gravestone_rogue_necro"
+}

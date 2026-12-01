@@ -1,0 +1,386 @@
+{
+  "Id": 853372765,
+  "Name": "Pine Needler Tier 2 Hybrid",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_pineneedler",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 175,
+      "IsSelectableInLoadout": true,
+      "LoadoutSortOrder": 3
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "X": 90,
+        "Y": 60
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          550,
+          633,
+          727,
+          836,
+          962,
+          1106,
+          1272,
+          1463,
+          1682,
+          1935
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          17,
+          20,
+          22,
+          26,
+          30,
+          34,
+          39,
+          45,
+          52,
+          60
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000
+        ]
+      }
+    },
+    {
+      "key": "TargetsPierced",
+      "value": {
+        "Values": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "key": "ExtraTargets",
+      "value": {
+        "Values": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "key": "TC_ExtraTargets",
+      "value": {
+        "Values": [
+          3
+        ]
+      }
+    },
+    {
+      "key": "TC_TargetsPierced",
+      "value": {
+        "Values": [
+          4
+        ]
+      }
+    },
+    {
+      "key": "PF_DamageBoost",
+      "value": {
+        "Values": [
+          300
+        ]
+      }
+    },
+    {
+      "key": "PF_ExtraShots",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "PF_FansFired",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "PF_NeedlesPerFan",
+      "value": {
+        "Values": [
+          19
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "pineneedler",
+  "Tags": [
+    555677190,
+    48754256
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1393358439,
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1726142881,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 2123260288,
+          "Type": {
+            "number": 3,
+            "name": "PlantFoodAbilityType"
+          },
+          "ApplicationType": {
+            "number": 2,
+            "name": "OverridePrimaryAbility"
+          },
+          "Duration": {
+            "Attacks": {
+              "NumAttacks": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            }
+          },
+          "AnimationLinkingId": {
+            "number": 10,
+            "name": "PlantFoodAbility"
+          },
+          "CanActivateOnInactiveUnit": true,
+          "ActionType": {
+            "number": 1,
+            "name": "PlantFood"
+          }
+        },
+        {
+          "Id": 2123260399,
+          "Type": {
+            "number": 2,
+            "name": "PromotionAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "AnimationLinkingId": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Promoted",
+      "Abilities": [
+        {
+          "Id": 2122435079,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "AnimationLinkingId": {
+            "number": 20,
+            "name": "PromotedAbility"
+          }
+        },
+        {
+          "Id": 2123260288,
+          "Type": {
+            "number": 3,
+            "name": "PlantFoodAbilityType"
+          },
+          "ApplicationType": {
+            "number": 2,
+            "name": "OverridePrimaryAbility"
+          },
+          "Duration": {
+            "Attacks": {
+              "NumAttacks": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            }
+          },
+          "AnimationLinkingId": {
+            "number": 30,
+            "name": "PromotedPlantFoodAbility"
+          },
+          "CanActivateOnInactiveUnit": true,
+          "ActionType": {
+            "number": 1,
+            "name": "PlantFood"
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 15,
+  "ThreatVectorIds": [
+    36,
+    39
+  ],
+  "LookupKey": "pineneedler"
+}

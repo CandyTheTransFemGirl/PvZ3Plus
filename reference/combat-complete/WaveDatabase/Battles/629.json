@@ -1,0 +1,49 @@
+{
+  "Id": 7174734,
+  "LawnMowerCharges": 1,
+  "Name": "Arc01_Issue_01_Level0157",
+  "BoardVisualAlias": "volcano_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    14,
+    11,
+    18
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 2110305068,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Cheese",
+    "Cheese_Hard",
+    "SaganakiBlasts",
+    "SaganakiBlasts_3"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    133,
+    134,
+    135,
+    136,
+    137
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "volcanobrowncoat",
+    "volcanoconehead",
+    "volcanobuckethead",
+    "imp",
+    "volcanologist",
+    "parasolzombie",
+    "screendoorzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "screendoorzombie",
+    "parasolzombie",
+    "volcanologist"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

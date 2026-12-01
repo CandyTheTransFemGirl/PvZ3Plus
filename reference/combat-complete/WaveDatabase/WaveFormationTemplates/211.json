@@ -1,0 +1,29 @@
+{
+  "Id": 663268101,
+  "Name": "Med_<_VolcanoArmor_Screen_Batter",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "screendoorzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "screendoorzombie"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "batterzombie"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "batterzombie"
+    }
+  ]
+}

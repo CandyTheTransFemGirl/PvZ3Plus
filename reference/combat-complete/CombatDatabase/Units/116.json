@@ -1,0 +1,61 @@
+{
+  "Id": 1707216511,
+  "Name": "Lawn Roll B",
+  "PrefabName": "prefab.lvl_obstacle_lawnrollb",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 900,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "ChangeCellTags": {
+        "RemoveTags": [
+          2135224659
+        ]
+      }
+    },
+    {
+      "ChangeCellOccupancyTags": {
+        "RemoveAllowListedTags": [
+          832690167
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    }
+  ],
+  "Alias": "lawnrollb",
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "LookupKey": "lawnrollb"
+}

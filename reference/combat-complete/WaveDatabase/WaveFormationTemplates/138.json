@@ -1,0 +1,28 @@
+{
+  "Id": 2073401690,
+  "Name": "Small_Mini_C_Center_Armor_ChickenWrangler",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 1,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "chickenwrangler"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "chickenwrangler"
+    }
+  ]
+}

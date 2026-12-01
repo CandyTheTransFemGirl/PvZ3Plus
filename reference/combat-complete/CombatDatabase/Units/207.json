@@ -1,0 +1,176 @@
+{
+  "Id": 203066385,
+  "Name": "rogue_spwnr_digger",
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    },
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "SpawnInitialDelay"
+            }
+          }
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 1001,
+            "name": "DesignCustomStat1"
+          },
+          "Value": {
+            "IsScaled": true,
+            "ScaledValue": {
+              "BaseStat": {
+                "ValueKey": "SpawnCount"
+              }
+            }
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "Lifespan": {
+        "TimeInMs": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "Lifespan"
+            }
+          }
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 1009,
+            "name": "DesignCustomStat9"
+          },
+          "Value": {
+            "ScaledValue": {}
+          },
+          "ReplaceSelf": true
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    },
+    {
+      "key": "SpawnRate",
+      "value": {
+        "Values": [
+          30000
+        ]
+      }
+    },
+    {
+      "key": "SpawnInitialDelay",
+      "value": {
+        "Values": [
+          500
+        ]
+      }
+    },
+    {
+      "key": "SpawnCount",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "SpawnMax",
+      "value": {
+        "Values": [
+          10
+        ]
+      }
+    },
+    {
+      "key": "SpawnAdd",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "Lifespan",
+      "value": {
+        "Values": [
+          450000
+        ]
+      }
+    }
+  ],
+  "Alias": "saganakiblasts",
+  "Tags": [
+    2074622736
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1766697973,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "rogue_spawner_digger"
+}

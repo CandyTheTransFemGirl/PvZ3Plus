@@ -1,0 +1,44 @@
+{
+  "Id": 510538613,
+  "Name": "rogue_hazard_spawn_bowlingzombie",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        1381972702
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1381972702
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1009,
+                  "name": "DesignCustomStat9"
+                },
+                "Value": 10
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "60"
+      ]
+    }
+  ]
+}

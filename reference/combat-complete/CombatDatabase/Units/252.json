@@ -1,0 +1,173 @@
+{
+  "Id": 348752071,
+  "Name": "Conehead (FTUE)",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_zombie_conehead",
+  "AlternativePrefabName": "prefab.lvl_zombie_conehead_female",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "MovementSpeed"
+          }
+        }
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 350,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "Score": 240,
+      "SortPriority": 2,
+      "HasScoreDecayRatePerSecondOverride": true,
+      "ScoreDecayRatePerSecondOverride": 3
+    }
+  },
+  "Attributes": [
+    {
+      "Armor": {
+        "ArmorValue": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "RuntimeStat": {
+              "Stat": {
+                "number": 70,
+                "name": "ArmorValueStat"
+              }
+            }
+          }
+        },
+        "NumStacks": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "RuntimeStat": {
+              "Stat": {
+                "number": 71,
+                "name": "ArmorStacksStat"
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          266
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          266
+        ]
+      }
+    },
+    {
+      "key": "DamageBlockedByArmor",
+      "value": {
+        "Values": [
+          10
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          20
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1000
+        ]
+      }
+    },
+    {
+      "key": "ArmorStacks",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          266
+        ]
+      }
+    }
+  ],
+  "Alias": "conehead",
+  "Tags": [
+    1038490783
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 621265889,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 1,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 6,
+    "name": "MaterialPlastic"
+  },
+  "ThreatVectorIds": [
+    75
+  ],
+  "LookupKey": "coneheadftue"
+}

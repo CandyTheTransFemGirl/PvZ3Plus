@@ -1,0 +1,272 @@
+{
+  "Id": 974780317,
+  "Name": "rogue_hazard_spawn_buckethead",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "Priority": {
+      "number": 2,
+      "name": "TargetPrioritizeRandom"
+    },
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "Base": 4,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 8,
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "SpawnRateMin"
+          }
+        }
+      },
+      "Max": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "SpawnRateMax"
+          }
+        }
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "Health"
+        }
+      }
+    },
+    "IgnoreCooldownReduction": true
+  },
+  "SourceUnitId": 869596443,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "DelayBetweenActionsInMs": 750,
+            "AdditionalActionsPerCycle": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "RuntimeStat": {
+                  "Stat": {
+                    "number": 44,
+                    "name": "CritAttackCountStat"
+                  }
+                }
+              }
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "Damage"
+                }
+              }
+            },
+            "IsUnaffectedByAttackSpeed": true,
+            "ScalableDelayBetweenActionsInMs": {
+              "Base": 750,
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 1004383570,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {
+                            "BaseStat": {
+                              "ValueKey": "Health"
+                            }
+                          }
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {
+                            "BaseStat": {
+                              "ValueKey": "Health"
+                            }
+                          }
+                        }
+                      },
+                      "HasRandomSpawnOffset": true,
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 8,
+              "name": "BoardLocation"
+            },
+            "MaxTargets": 1,
+            "Priority": {
+              "number": 2,
+              "name": "TargetPrioritizeRandom"
+            },
+            "TargetingStrategy": {
+              "BoardLocation": {
+                "TargetPatternId": 1823322300,
+                "RowLocality": {
+                  "number": 1,
+                  "name": "TargetRelativeToBoardOrigin"
+                },
+                "ColumnLocality": {
+                  "number": 1,
+                  "name": "TargetRelativeToBoardOrigin"
+                },
+                "ShiftOutOfColumnBoundsLocationsIn": true
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "Health"
+                  }
+                }
+              },
+              "Max": {
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "Health"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "NumberOfUnits": {
+                    "UnitId": 1004383570,
+                    "NumUnits": {
+                      "IsScaled": true,
+                      "ScaledValue": {
+                        "BaseStat": {
+                          "ValueKey": "SpawnMax"
+                        }
+                      }
+                    },
+                    "Comparison": {
+                      "number": 2,
+                      "name": "ComparisonLessThanOrEqual"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "ModifyUnitStats": {
+                      "Modifiers": [
+                        {
+                          "Stat": {
+                            "number": 44,
+                            "name": "CritAttackCountStat"
+                          },
+                          "Value": {
+                            "Base": 2,
+                            "ScaledValue": {}
+                          },
+                          "StackId": 1
+                        }
+                      ],
+                      "Duration": {
+                        "Permanent": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 1,
+              "name": "Self"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "AllUnits": {}
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

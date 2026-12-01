@@ -1,0 +1,137 @@
+{
+  "Id": 97394054,
+  "Name": "Imp (Boyscout Dev)",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_zombie_imp",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "MovementSpeed"
+          }
+        }
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 180,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "Score": 160,
+      "SortPriority": 1,
+      "HasScoreDecayRatePerSecondOverride": true,
+      "ScoreDecayRatePerSecondOverride": 3
+    }
+  },
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 100,
+          "ScaledValue": {}
+        }
+      }
+    },
+    {
+      "UnitFormation": {
+        "UnitId": 2009201310,
+        "NumUnits": {
+          "Base": 6,
+          "ScaledValue": {}
+        },
+        "DistanceXFromUnitInCg": 100,
+        "FollowersCannotAttack": true,
+        "FormationPattern": {
+          "Horizontal": {
+            "HasCustomEndUnit": true,
+            "EndUnitId": 1
+          }
+        },
+        "SyncForcedMovementOnFollowers": true
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          250
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          150
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1000
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          33
+        ]
+      }
+    }
+  ],
+  "Alias": "imp",
+  "Tags": [
+    6
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1269584440,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "ThreatVectorIds": [
+    18,
+    75,
+    7
+  ],
+  "LookupKey": "impboyscoutdev"
+}

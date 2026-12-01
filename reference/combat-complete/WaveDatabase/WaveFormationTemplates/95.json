@@ -1,0 +1,33 @@
+{
+  "Id": 1789510487,
+  "Name": "Med_>_Center_Basic_Armor_Bowling",
+  "Spawns": [
+    {
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "bowlingzombie"
+    }
+  ]
+}

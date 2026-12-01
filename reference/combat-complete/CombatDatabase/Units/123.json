@@ -1,0 +1,76 @@
+{
+  "Id": 1754400075,
+  "Name": "Barren Soil",
+  "PrefabName": "prefab.lvl_obstacle_barrensoiltile",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "ChangeCellTags": {
+        "AddTags": [
+          2135224659
+        ]
+      }
+    },
+    {
+      "ChangeCellOccupancyTags": {
+        "AddAllowListedTags": [
+          832690167
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    }
+  ],
+  "Alias": "barrensoil",
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "ThreatVectorIds": [
+    87
+  ],
+  "LookupKey": "barrensoil",
+  "AlternativePrefabNameRules": [
+    {
+      "PrefabName": "prefab.lvl_obstacle_barrenmetaltile",
+      "SelectionConditions": [
+        {
+          "BoardVisualAliasCondition": {
+            "TargetBoardVisualAlias": "sewers"
+          }
+        }
+      ]
+    }
+  ]
+}

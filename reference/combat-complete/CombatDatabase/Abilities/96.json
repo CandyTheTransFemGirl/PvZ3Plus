@@ -1,0 +1,223 @@
+{
+  "Id": 1305172288,
+  "Name": "Perk_Shocker_Primary",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 1303347155,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Chain": {
+              "TargetPatternId": 987529003,
+              "MaxHits": {
+                "Base": 3,
+                "ScaledValue": {}
+              },
+              "PercentChanceToChain": {
+                "Base": 100,
+                "ScaledValue": {}
+              },
+              "StatModifiedPerBounce": {
+                "number": 1,
+                "name": "Damage"
+              },
+              "PercentModifierPerBounce": [
+                {
+                  "Id": 1,
+                  "Name": "ShockerFallOff1",
+                  "Terms": [
+                    {
+                      "Polynomial": {
+                        "Coefficient": -100.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "Id": 2,
+                  "Name": "ShockerFallOff2",
+                  "Terms": [
+                    {
+                      "Polynomial": {
+                        "Coefficient": -33.3
+                      }
+                    }
+                  ]
+                },
+                {
+                  "Id": 3,
+                  "Name": "ShockerFallOff3",
+                  "Terms": [
+                    {
+                      "Polynomial": {
+                        "Coefficient": -66.6
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      356470628
+                    ],
+                    "EvaluationType": {
+                      "number": 2,
+                      "name": "MustNotHaveAnyOf"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 10,
+                        "name": "Ice"
+                      }
+                    }
+                  }
+                }
+              ]
+            },
+            {}
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 2,
+              "name": "Enemies"
+            },
+            "MaxTargets": 1,
+            "TargetCriteria": [
+              {
+                "Tags": {
+                  "Tags": [
+                    7
+                  ]
+                }
+              }
+            ],
+            "TargetingStrategy": {
+              "Lane": {
+                "Lanes": [
+                  {
+                    "ForwardDistanceInCentrids": 1200
+                  }
+                ]
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "DestroySelf": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ]
+}

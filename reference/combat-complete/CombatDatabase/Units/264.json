@@ -1,0 +1,79 @@
+{
+  "Id": 426490748,
+  "Name": "Stats_Obstacle_Acidic_X_Frosted",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          9999999
+        ]
+      }
+    },
+    {
+      "key": "AcidicDamage",
+      "value": {
+        "Values": [
+          10
+        ]
+      }
+    },
+    {
+      "key": "AcidicDuration",
+      "value": {
+        "Values": [
+          3000
+        ]
+      }
+    }
+  ],
+  "Alias": "acidicfrostedobstacle",
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1021164558,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "acidicfrostedobstacle"
+}

@@ -1,0 +1,190 @@
+{
+  "Id": 943662257,
+  "Name": "Zombie_Trouthouse_Explosion",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 6,
+    "Priority": {
+      "number": 4,
+      "name": "TargetPrioritizeClosestToHouse"
+    },
+    "TargetingStrategy": {
+      "TargetPattern": {
+        "TargetPatternId": 3
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      1467741446
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "Base": 60000,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 60000,
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "Base": 3,
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "Base": 5000,
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 580626606,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      },
+      {
+        "DistanceFromHouse": {
+          "DistanceFromHouseInCentigrids": 150,
+          "Comparison": {
+            "number": 1,
+            "name": "ComparisonGreaterOrEqual"
+          }
+        }
+      },
+      {
+        "DistanceFromHouse": {
+          "DistanceFromHouseInCentigrids": 150,
+          "Comparison": {
+            "number": 1,
+            "name": "ComparisonGreaterOrEqual"
+          }
+        }
+      },
+      {
+        "SharedTriggerProcChance": {
+          "Range": {
+            "Min": {
+              "Base": 34,
+              "ScaledValue": {}
+            },
+            "Max": {
+              "Base": 65,
+              "ScaledValue": {}
+            }
+          }
+        }
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 1500,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "Base": 3500,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "AttackSpeed"
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      906630489
+                    ],
+                    "EvaluationType": {
+                      "number": 2,
+                      "name": "MustNotHaveAnyOf"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DeathPresentationTag": "Default",
+                      "DamageOverride": {
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "Health"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 2,
+              "name": "Enemies"
+            },
+            "MaxTargets": 6,
+            "Priority": {
+              "number": 4,
+              "name": "TargetPrioritizeClosestToHouse"
+            },
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 3
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "ScaledValue": {}
+              },
+              "Max": {
+                "ScaledValue": {}
+              }
+            },
+            "Tags": [
+              1467741446
+            ]
+          }
+        }
+      ],
+      "AnimationType": {
+        "number": 51,
+        "name": "SpecialAbility2"
+      }
+    }
+  ]
+}

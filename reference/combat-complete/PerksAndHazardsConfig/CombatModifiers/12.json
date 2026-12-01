@@ -1,0 +1,208 @@
+{
+  "Id": 1437016341,
+  "Name": "rogue_perk_spudsplosion",
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        695059077,
+        1291995173,
+        830642015,
+        933843240
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                695059077,
+                1291995173,
+                830642015,
+                1985800259,
+                2046407197
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1944610799,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "spawnCount",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "AttackSpeed",
+                "Value": 140,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "ProcChance",
+                "Value": 100
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                933843240
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1944610799,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "spawnCount",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "AttackSpeed",
+                "Value": 140,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "ProcChance",
+                "Value": 50
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "1",
+        "40"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                695059077,
+                1291995173,
+                830642015,
+                1985800259,
+                2046407197
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1944610799,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "spawnCount",
+                "Value": 2
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "AttackSpeed",
+                "Value": 130,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "ProcChance",
+                "Value": 100
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                933843240
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1944610799,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "spawnCount",
+                "Value": 2
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "AttackSpeed",
+                "Value": 130,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "ProcChance",
+                "Value": 50
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "2",
+        "30"
+      ]
+    }
+  ]
+}

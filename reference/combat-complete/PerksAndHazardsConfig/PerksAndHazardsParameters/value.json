@@ -1,0 +1,136 @@
+{
+  "RapidFireConfig": {
+    "ActionRepeatDelayInMs": 60,
+    "ActionDurationAdditionInMs": 100
+  },
+  "BouncingConfig": {
+    "BounceTargetDefinition": {
+      "Targeting": {
+        "number": 2,
+        "name": "Enemies"
+      },
+      "MaxTargets": 1,
+      "Priority": {
+        "number": 2,
+        "name": "TargetPrioritizeRandom"
+      },
+      "TargetingStrategy": {
+        "TargetPattern": {
+          "TargetPatternId": 2081737194
+        }
+      },
+      "MinMaxTargets": {
+        "Min": {
+          "ScaledValue": {}
+        },
+        "Max": {
+          "ScaledValue": {}
+        }
+      }
+    },
+    "BounceFallbackTargetDefinition": {
+      "Targeting": {
+        "number": 8,
+        "name": "BoardLocation"
+      },
+      "MaxTargets": 1,
+      "Priority": {
+        "number": 2,
+        "name": "TargetPrioritizeRandom"
+      },
+      "TargetingStrategy": {
+        "BoardLocation": {
+          "TargetPatternId": 1751597056,
+          "TargetType": {
+            "number": 2,
+            "name": "SpawnTargetVacantCell"
+          },
+          "FallbackBehaviour": {
+            "number": 1,
+            "name": "FallbackPickFromTargetArea"
+          }
+        }
+      },
+      "MinMaxTargets": {
+        "Min": {
+          "ScaledValue": {}
+        },
+        "Max": {
+          "ScaledValue": {}
+        }
+      }
+    },
+    "BounceProjectile": {
+      "FlightTimeInMs": 600,
+      "MaxHeightInCentiGrids": 50,
+      "OnlyHitsTarget": true,
+      "HomingStrengthInCentigridsPerSec": 6000,
+      "CanFireAcrossLanes": true
+    }
+  },
+  "SplitHitConfig": {
+    "SplitHitTargetDefinition": {
+      "Targeting": {
+        "number": 6,
+        "name": "Zombies"
+      },
+      "MaxTargets": 1,
+      "TargetingStrategy": {
+        "Lane": {
+          "Lanes": [
+            {
+              "Lane": 1,
+              "ForwardDistanceInCentrids": 1200
+            },
+            {
+              "Lane": -1,
+              "ForwardDistanceInCentrids": 1200
+            }
+          ]
+        }
+      },
+      "MinMaxTargets": {
+        "Min": {
+          "ScaledValue": {}
+        },
+        "Max": {
+          "ScaledValue": {}
+        }
+      }
+    },
+    "SplitHitBackupTargetingDefinition": {
+      "Targeting": {
+        "number": 8,
+        "name": "BoardLocation"
+      },
+      "MaxTargets": 1,
+      "Priority": {
+        "number": 2,
+        "name": "TargetPrioritizeRandom"
+      },
+      "TargetingStrategy": {
+        "BoardLocation": {
+          "TargetPatternId": 940471772,
+          "TargetType": {
+            "number": 2,
+            "name": "SpawnTargetVacantCell"
+          },
+          "FallbackBehaviour": {
+            "number": 1,
+            "name": "FallbackPickFromTargetArea"
+          },
+          "ShiftOutOfColumnBoundsLocationsIn": true
+        }
+      },
+      "MinMaxTargets": {
+        "Min": {
+          "ScaledValue": {}
+        },
+        "Max": {
+          "ScaledValue": {}
+        }
+      }
+    },
+    "SplitHitProjectile": {}
+  }
+}

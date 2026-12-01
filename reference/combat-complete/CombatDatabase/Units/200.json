@@ -1,0 +1,66 @@
+{
+  "Id": 2009201565,
+  "Name": "Barren Soil (Occupied)",
+  "PrefabName": "prefab.lvl_obstacle_barrensoiltile",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "OccupiesCell": true,
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "ChangeCellTags": {
+        "AddTags": [
+          2135224659
+        ]
+      }
+    },
+    {
+      "ChangeCellOccupancyTags": {
+        "AddAllowListedTags": [
+          832690167
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    }
+  ],
+  "Alias": "barrensoiloccupied",
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "ThreatVectorIds": [
+    87,
+    92
+  ],
+  "LookupKey": "barrensoiloccupied"
+}

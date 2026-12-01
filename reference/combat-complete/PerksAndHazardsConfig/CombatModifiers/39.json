@@ -1,0 +1,185 @@
+{
+  "Id": 2028344709,
+  "Name": "rogue_hazard_ambush_hard",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        1986437353
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1986437353
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "StunTime"
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 3,
+                  "name": "AttackSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 25
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 780440228
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "25",
+        "4"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1986437353
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "StunTime"
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 3,
+                  "name": "AttackSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 780440228
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "50",
+        "4"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1986437353
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "StunTime"
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 3,
+                  "name": "AttackSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 75
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 780440228
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "75",
+        "4"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1986437353
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "StunTime"
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 3,
+                  "name": "AttackSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 780440228
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "100",
+        "4"
+      ]
+    }
+  ]
+}

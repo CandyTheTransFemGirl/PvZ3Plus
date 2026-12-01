@@ -1,0 +1,57 @@
+{
+  "Id": 998963562,
+  "Name": "rogue_perk_seeya",
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        1378765074
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1378765074
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 591389313,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Knockback_Perk_Distance",
+                "Value": 500
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Knockback_Perk_Cooldown",
+                "Value": 10000
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"5\"",
+        "\"10\""
+      ]
+    }
+  ]
+}

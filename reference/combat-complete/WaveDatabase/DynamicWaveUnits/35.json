@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "counterpunch",
+  "Id": 34,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 2342,
+      "SpawnWeight": 15,
+      "FeaturedSpawnWeight": 30,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 15
+          }
+        }
+      ],
+      "UnitTier": 3
+    }
+  }
+}

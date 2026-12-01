@@ -1,0 +1,124 @@
+{
+  "Id": 1103769480,
+  "LawnMowerCharges": 1,
+  "Name": "Test_PreSpawn_01",
+  "PreSpawnedUnits": [
+    {
+      "Column": 9,
+      "UnitLookupKey": "gravestone"
+    },
+    {
+      "Row": 4,
+      "Column": 9,
+      "UnitLookupKey": "gravestone"
+    },
+    {
+      "Row": 1,
+      "Column": 7,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 2,
+      "Column": 7,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 3,
+      "Column": 7,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Column": 5,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 1,
+      "Column": 5,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 3,
+      "Column": 5,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 4,
+      "Column": 5,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 1,
+      "Column": 1,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 3,
+      "Column": 1,
+      "UnitLookupKey": "barrensoil"
+    },
+    {
+      "Row": 2,
+      "Column": 1,
+      "UnitLookupKey": "pineneedler"
+    },
+    {
+      "Row": 3,
+      "Column": 6,
+      "UnitLookupKey": "peanut"
+    },
+    {
+      "Row": 1,
+      "Column": 6,
+      "UnitLookupKey": "peanut"
+    }
+  ],
+  "BoardVisualAlias": "frontyard_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    9,
+    16
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1836977117,
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    228
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoat",
+    "conehead",
+    "buckethead",
+    "imp",
+    "gargantuar",
+    "screendoorzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "gargantuar",
+    "screendoorzombie"
+  ],
+  "LawnMowerUnitLookupKey": "mo",
+  "Events": [
+    {
+      "TargetWaveIndex": 4,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 86560031
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 9,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 685792479
+        }
+      }
+    }
+  ]
+}

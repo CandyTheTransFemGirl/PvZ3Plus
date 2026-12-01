@@ -1,0 +1,209 @@
+{
+  "Symmetry": {
+    "PercentScoreModifier": 33
+  },
+  "EndOfLevel": {
+    "QuickWinTimeInMs": 270000,
+    "QuickWinPercentModifier": 5
+  },
+  "EveryLoadoutUnitUsed": {
+    "PercentScoreModifier": 13
+  },
+  "PlantInEveryColumn": {
+    "PercentScoreModifier": 100
+  },
+  "ZombiesKilledInLane": {
+    "PercentScoreModifierPerZombie": 2
+  },
+  "ElementalBonus": {
+    "PercentMilleScoreModifierPerZombie": 1000
+  },
+  "FirstStrike": {
+    "PercentScoreModifier": 1,
+    "PercentHealthTrackAmount": 1
+  },
+  "LaneDefense": {
+    "PercentScoreModifier": 20
+  },
+  "EnduranceBonus": {
+    "StartingCounter": 10,
+    "CounterScoreMultiplierPercentMille": 500,
+    "DamagePointsBaseForCounterBonus": 100,
+    "DamagePointsLevelMultiplierPercentForCounterBonus": 130,
+    "HealthPointsForCounterPenalty": 100,
+    "PlantKilledAdditionalCounterPenalty": 1
+  },
+  "DefaultScoringDefinition": 2,
+  "ScoringConfigs": [
+    {
+      "Id": 2,
+      "Name": "ColumnBased",
+      "LifespanScoring": {},
+      "ColumnScoring": {
+        "Multipliers": [
+          {
+            "MultiplierPercent": 1
+          },
+          {
+            "Column": 1,
+            "MultiplierPercent": 8
+          },
+          {
+            "Column": 2,
+            "MultiplierPercent": 16
+          },
+          {
+            "Column": 3,
+            "MultiplierPercent": 24
+          },
+          {
+            "Column": 4,
+            "MultiplierPercent": 32
+          },
+          {
+            "Column": 5,
+            "MultiplierPercent": 40
+          },
+          {
+            "Column": 6,
+            "MultiplierPercent": 48
+          },
+          {
+            "Column": 7,
+            "MultiplierPercent": 56
+          },
+          {
+            "Column": 8,
+            "MultiplierPercent": 65
+          },
+          {
+            "Column": 9,
+            "MultiplierPercent": 76
+          },
+          {
+            "Column": 10,
+            "MultiplierPercent": 84
+          },
+          {
+            "Column": 11,
+            "MultiplierPercent": 92
+          },
+          {
+            "Column": 12,
+            "MultiplierPercent": 100
+          },
+          {
+            "Column": 13,
+            "MultiplierPercent": 100
+          }
+        ],
+        "UseColumnScoring": true
+      },
+      "FarRightScoring": {},
+      "StarThresholdsDefinitions": [
+        {
+          "VisualAlias": "bronze"
+        },
+        {
+          "PercentThreshold": 60,
+          "VisualAlias": "silver"
+        },
+        {
+          "PercentThreshold": 80,
+          "VisualAlias": "gold"
+        }
+      ],
+      "ZombieDamageScoringDefinition": {},
+      "ZombieDefeatScoringDefinition": {},
+      "WavesSurvivedScoring": {}
+    },
+    {
+      "Id": 1005108641,
+      "Name": "roguelike",
+      "LifespanScoring": {},
+      "ColumnScoring": {
+        "Multipliers": [
+          {
+            "MultiplierPercent": 1
+          },
+          {
+            "Column": 1,
+            "MultiplierPercent": 8
+          },
+          {
+            "Column": 2,
+            "MultiplierPercent": 16
+          },
+          {
+            "Column": 3,
+            "MultiplierPercent": 24
+          },
+          {
+            "Column": 4,
+            "MultiplierPercent": 32
+          },
+          {
+            "Column": 5,
+            "MultiplierPercent": 40
+          },
+          {
+            "Column": 6,
+            "MultiplierPercent": 48
+          },
+          {
+            "Column": 7,
+            "MultiplierPercent": 56
+          },
+          {
+            "Column": 8,
+            "MultiplierPercent": 65
+          },
+          {
+            "Column": 9,
+            "MultiplierPercent": 76
+          },
+          {
+            "Column": 10,
+            "MultiplierPercent": 84
+          },
+          {
+            "Column": 11,
+            "MultiplierPercent": 92
+          },
+          {
+            "Column": 12,
+            "MultiplierPercent": 100
+          },
+          {
+            "Column": 13,
+            "MultiplierPercent": 100
+          }
+        ]
+      },
+      "FarRightScoring": {},
+      "StarThresholdsDefinitions": [
+        {
+          "PercentThreshold": 50,
+          "VisualAlias": "5waves"
+        },
+        {
+          "PercentThreshold": 70,
+          "VisualAlias": "7waves"
+        },
+        {
+          "PercentThreshold": 100,
+          "VisualAlias": "allwaves"
+        }
+      ],
+      "ZombieDamageScoringDefinition": {},
+      "ZombieDefeatScoringDefinition": {},
+      "WavesSurvivedScoring": {
+        "UseWavesSurvivedScoring": true
+      }
+    }
+  ],
+  "RoadTripScoringDefinition": 2,
+  "MergeMaster": {
+    "PercentScoreModifier": 13
+  }
+}

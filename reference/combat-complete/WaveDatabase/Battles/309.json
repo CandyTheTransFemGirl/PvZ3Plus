@@ -1,0 +1,56 @@
+{
+  "Id": 1843398689,
+  "LawnMowerCharges": 1,
+  "Name": "WinStreak_Standard_R_02_Level0001",
+  "BoardVisualAlias": "frontyarddisco_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    16,
+    9
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 716514082,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Gravestones",
+    "Gravestones_Easy"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoat",
+    "conehead",
+    "buckethead",
+    "disco",
+    "parasolzombie",
+    "acrobatimp",
+    "balloonzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "disco",
+    "balloonzombie"
+  ],
+  "SpecialZombieLookupKeys": [
+    "disco",
+    "parasolzombie",
+    "acrobatimp",
+    "balloonzombie"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

@@ -1,0 +1,80 @@
+{
+  "Id": 441049960,
+  "Name": "rogue_perk_spikynuts",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                3,
+                1133752750,
+                406898803,
+                839847981
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1786204314,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "Damage",
+                "Value": 20
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_targetsPierced",
+                "Value": 5
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1319967940,
+                1562062411
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1786204314,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_targetsPierced",
+                "Value": 5
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

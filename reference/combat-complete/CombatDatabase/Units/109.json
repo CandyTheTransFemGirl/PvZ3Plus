@@ -1,0 +1,265 @@
+{
+  "Id": 1658091695,
+  "Name": "ChainSawGrassProjectile Spawns",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_chainsawgrass_attackunit",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 1,
+      "CooldownInMs": 20000,
+      "InitialCooldownInMs": 3000,
+      "DoesNotOccupyEntireCell": true,
+      "LoadoutSortOrder": 4
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          1100,
+          1265,
+          1455,
+          1673,
+          1924,
+          2212,
+          2544,
+          2926,
+          3365,
+          3870
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          12,
+          14,
+          16,
+          18,
+          21,
+          24,
+          28,
+          32,
+          37,
+          42
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250,
+          1250
+        ]
+      }
+    },
+    {
+      "key": "RestDuration",
+      "value": {
+        "Values": [
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000
+        ]
+      }
+    },
+    {
+      "key": "TC_DamageBoost",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "TC_RestDuration",
+      "value": {
+        "Values": [
+          20000
+        ]
+      }
+    },
+    {
+      "key": "PF_DamageBoost",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "PF_ExtraShots",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "PF_SawbladesFired",
+      "value": {
+        "Values": [
+          2
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    },
+    {
+      "key": "NumberOfCharges",
+      "value": {
+        "Values": [
+          50,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "chainsawgrassprojectile",
+  "Tags": [
+    1,
+    100900256,
+    -2007542801,
+    906630489
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 792930715,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "StrongAgainstUnitIds": [
+    1004383570,
+    2009201371,
+    151095863,
+    2009201408
+  ],
+  "DamageTypeId": 15,
+  "ThreatVectorIds": [
+    61,
+    2,
+    21,
+    69
+  ],
+  "LookupKey": "chainsawgrassprojectile"
+}

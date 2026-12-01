@@ -1,0 +1,29 @@
+{
+  "Id": 1789886707,
+  "Name": "Small_Sweep_Top_Basic_Armor",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "buckethead"
+    }
+  ]
+}

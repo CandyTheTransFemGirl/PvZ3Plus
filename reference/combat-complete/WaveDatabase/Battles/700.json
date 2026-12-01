@@ -1,0 +1,102 @@
+{
+  "Id": 959675772,
+  "LawnMowerCharges": 1,
+  "Name": "Test_PreSpawn_04",
+  "PreSpawnedUnits": [
+    {
+      "Row": 3,
+      "Column": 7,
+      "UnitLookupKey": "nippycabbage",
+      "ClearCell": true
+    },
+    {
+      "Row": 1,
+      "Column": 6,
+      "UnitLookupKey": "iceweed",
+      "ClearCell": true
+    },
+    {
+      "Row": 3,
+      "Column": 1,
+      "UnitLookupKey": "jumbrellaleaf"
+    },
+    {
+      "Row": 1,
+      "Column": 2,
+      "UnitLookupKey": "jumbrellaleaf"
+    }
+  ],
+  "BoardVisualAlias": "volcano_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    11,
+    18
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1454026872,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "CheeseTile",
+    "CheeseTile_2",
+    "SaganakiBlasts",
+    "SaganakiBlasts_2"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    153,
+    154,
+    155,
+    156,
+    157,
+    158,
+    159,
+    160
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "volcanobrowncoat",
+    "volcanoconehead",
+    "volcanobuckethead",
+    "imp",
+    "stealthimp",
+    "bowlingzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "stealthimp",
+    "bowlingzombie"
+  ],
+  "LawnMowerUnitLookupKey": "mo",
+  "Events": [
+    {
+      "TargetWaveIndex": 13,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 1844571593
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 16,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 1007923928
+        }
+      }
+    },
+    {
+      "TargetWaveIndex": 19,
+      "Replace": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 1748395087
+        }
+      }
+    }
+  ]
+}

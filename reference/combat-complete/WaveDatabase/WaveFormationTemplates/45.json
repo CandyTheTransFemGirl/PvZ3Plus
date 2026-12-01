@@ -1,0 +1,34 @@
+{
+  "Id": 1429078923,
+  "Name": "Small_Mini_C_Center_Top_Basic_Armor",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "browncoat"
+    }
+  ]
+}

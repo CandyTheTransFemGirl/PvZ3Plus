@@ -1,0 +1,188 @@
+{
+  "Id": 1720743255,
+  "Name": "Grapes of Wrath (Tier #1)",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_boost_grapesofwrath",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 1,
+      "CooldownInMs": 20000,
+      "IsSelectableInLoadout": true,
+      "DoesNotOccupyEntireCell": true
+    }
+  },
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    },
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    },
+    {
+      "Lifespan": {
+        "TimeInMs": {
+          "Base": 2000,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          300
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          4737
+        ]
+      }
+    },
+    {
+      "key": "ArmingTime",
+      "value": {
+        "Values": [
+          10000
+        ]
+      }
+    },
+    {
+      "key": "TC_DamageBoost",
+      "value": {
+        "Values": [
+          0
+        ]
+      }
+    },
+    {
+      "key": "PF_PotatoMinesSpawned",
+      "value": {
+        "Values": [
+          2
+        ]
+      }
+    },
+    {
+      "key": "TC_TacoChance",
+      "value": {
+        "Values": [
+          25
+        ]
+      }
+    },
+    {
+      "key": "TC_NoTacoChance",
+      "value": {
+        "Values": [
+          26
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000,
+          20000
+        ]
+      }
+    }
+  ],
+  "Alias": "grapesofwrath1",
+  "Tags": [
+    830668043,
+    1938688859,
+    1,
+    811046244
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 820183662,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 658588578,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 84040586,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "LookupKey": "grapesofwrath1"
+}

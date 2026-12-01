@@ -1,0 +1,54 @@
+{
+  "Id": 545314776,
+  "Name": "Ambiance -  SlimyRain ",
+  "PrefabName": "prefab.lvl_ambience_slimyrain",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    }
+  ],
+  "Alias": "skyslimyrain",
+  "Tags": [
+    1854179387
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default"
+    }
+  ],
+  "ThreatVectorIds": [
+    85,
+    1217181638
+  ],
+  "LookupKey": "skyslimyrain"
+}

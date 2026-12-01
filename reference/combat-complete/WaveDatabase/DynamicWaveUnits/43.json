@@ -1,0 +1,97 @@
+{
+  "UnitLookupKey": "duckytubezombie",
+  "Id": 42,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 266,
+      "SpawnWeight": 16,
+      "SpawnRules": [
+        {
+          "LaneTargeting": {
+            "PercentChance": 20,
+            "LaneTarget": {
+              "UnitTagCount": {
+                "TagId": 504148265,
+                "SortType": {
+                  "number": 2,
+                  "name": "Most"
+                },
+                "MinNumTags": 1,
+                "MaxNumTags": 99
+              }
+            }
+          }
+        },
+        {
+          "LaneTargeting": {
+            "PercentChance": 20,
+            "LaneTarget": {
+              "UnitTagCount": {
+                "TagId": 504148265,
+                "SortType": {
+                  "number": 2,
+                  "name": "Most"
+                },
+                "NthSortPick": 2,
+                "MinNumTags": 1,
+                "MaxNumTags": 99
+              }
+            }
+          }
+        },
+        {
+          "LaneTargeting": {
+            "PercentChance": 20,
+            "LaneTarget": {
+              "UnitTagCount": {
+                "TagId": 504148265,
+                "SortType": {
+                  "number": 2,
+                  "name": "Most"
+                },
+                "NthSortPick": 3,
+                "MinNumTags": 1,
+                "MaxNumTags": 99
+              }
+            }
+          }
+        },
+        {
+          "LaneTargeting": {
+            "PercentChance": 10,
+            "LaneTarget": {
+              "UnitTagCount": {
+                "TagId": 504148265,
+                "SortType": {
+                  "number": 2,
+                  "name": "Most"
+                },
+                "NthSortPick": 4,
+                "MinNumTags": 1,
+                "MaxNumTags": 99
+              }
+            }
+          }
+        },
+        {
+          "LaneTargeting": {
+            "PercentChance": 5,
+            "LaneTarget": {
+              "UnitTagCount": {
+                "TagId": 504148265,
+                "SortType": {
+                  "number": 2,
+                  "name": "Most"
+                },
+                "NthSortPick": 5,
+                "MinNumTags": 1,
+                "MaxNumTags": 99
+              }
+            }
+          }
+        }
+      ],
+      "UnitTier": 1
+    }
+  }
+}

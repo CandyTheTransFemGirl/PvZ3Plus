@@ -1,0 +1,134 @@
+{
+  "Id": 1989359168,
+  "Name": "rogue_perk_strengthgarden",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierLevel": {
+                "LevelDelta": 1
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "1"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierLevel": {
+                "LevelDelta": 2
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "2"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierLevel": {
+                "LevelDelta": 3
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "3"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierLevel": {
+                "LevelDelta": 4
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "4"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierLevel": {
+                "LevelDelta": 5
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "5"
+      ]
+    }
+  ]
+}

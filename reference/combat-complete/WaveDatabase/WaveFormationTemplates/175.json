@@ -1,0 +1,32 @@
+{
+  "Id": 412415276,
+  "Name": "Small_Mini_C_Reverse_Bottom_Armor_Screen",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "screendoorzombie"
+    },
+    {
+      "UnitLookupKey": "screendoorzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "buckethead"
+    }
+  ]
+}

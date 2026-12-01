@@ -1,0 +1,44 @@
+{
+  "Id": 815587348,
+  "Name": "Med_Diamond_Center_VolcanoArmor_StealthImp",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "volcanoconehead"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "volcanobuckethead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "stealthimp"
+    }
+  ]
+}

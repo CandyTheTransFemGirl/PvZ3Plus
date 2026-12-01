@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "iceclimber",
+  "Id": 54,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 10800,
+      "SpawnWeight": 38,
+      "FeaturedSpawnWeight": 30,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 15
+          }
+        }
+      ],
+      "UnitTier": 3
+    }
+  }
+}

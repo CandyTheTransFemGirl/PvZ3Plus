@@ -1,0 +1,235 @@
+{
+  "Id": 1000680317,
+  "Name": "Plant_TinglingPult_Primary",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "AllUnits": {}
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "Damage"
+        }
+      }
+    }
+  },
+  "SourceUnitId": 181725579,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Chain": {
+              "TargetPatternId": 3,
+              "MaxHits": {
+                "Base": 4,
+                "ScaledValue": {}
+              },
+              "PercentChanceToChain": {
+                "ScaledValue": {}
+              },
+              "StatModifiedPerBounce": {
+                "number": 1,
+                "name": "Damage"
+              },
+              "PercentModifierPerBounce": [
+                {
+                  "Id": 1,
+                  "Name": "TinglingPult_FallOff1",
+                  "Terms": [
+                    {
+                      "Polynomial": {}
+                    }
+                  ]
+                },
+                {
+                  "Id": 2,
+                  "Name": "TinglingPult_FallOff2",
+                  "Terms": [
+                    {
+                      "Polynomial": {
+                        "Coefficient": -50.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "Id": 3,
+                  "Name": "TinglingPult_FallOff3",
+                  "Terms": [
+                    {
+                      "Polynomial": {
+                        "Coefficient": -50.0
+                      }
+                    }
+                  ]
+                },
+                {
+                  "Id": 4,
+                  "Name": "TinglingPult_FallOff4",
+                  "Terms": [
+                    {
+                      "Polynomial": {
+                        "Coefficient": -50.0
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Constraints": [
+                {
+                  "PerTargetTags": {
+                    "Tags": [
+                      356470628
+                    ],
+                    "EvaluationType": {
+                      "number": 2,
+                      "name": "MustNotHaveAnyOf"
+                    }
+                  }
+                }
+              ],
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DeathPresentationTag": "Default",
+                      "ShouldOverrideDamageStat": true,
+                      "DamageOverride": {
+                        "IsScaled": true,
+                        "ScaledValue": {
+                          "BaseStat": {
+                            "ValueKey": "SecondaryDamage",
+                            "ScaledBy": {
+                              "number": 1,
+                              "name": "UnitLevel"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 2,
+              "name": "Enemies"
+            },
+            "MaxTargets": 1,
+            "TargetingStrategy": {
+              "TargetPattern": {
+                "TargetPatternId": 1
+              }
+            },
+            "MinMaxTargets": {
+              "Min": {
+                "IsScaled": true,
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "Health"
+                  }
+                }
+              },
+              "Max": {
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "Health"
+                  }
+                }
+              }
+            },
+            "Tags": [
+              0
+            ]
+          }
+        },
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "DestroySelf": {}
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ]
+}

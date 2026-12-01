@@ -1,0 +1,68 @@
+{
+  "Id": 1542894496,
+  "Name": "DarkTile",
+  "PrefabName": "prefab.lvl_generic_emptyinvisible",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    },
+    {
+      "ChangeCellTags": {
+        "AddTags": [
+          635895791
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    }
+  ],
+  "Alias": "darktile",
+  "Tags": [
+    635895791
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default"
+    },
+    {
+      "Id": 1,
+      "Name": "Backlit"
+    }
+  ],
+  "ThreatVectorIds": [
+    806555317
+  ],
+  "LookupKey": "darktile"
+}

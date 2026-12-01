@@ -1,0 +1,86 @@
+{
+  "Id": 2009201544,
+  "Name": "Rain",
+  "PrefabName": "prefab.lvl_ambience_rain",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {},
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "Attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          999999
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {}
+    },
+    {
+      "key": "PuddleSpawnRate",
+      "value": {
+        "Values": [
+          6500
+        ]
+      }
+    }
+  ],
+  "Alias": "rain",
+  "Tags": [
+    1748911849,
+    1280211266
+  ],
+  "Type": {
+    "number": 1,
+    "name": "Obstacle"
+  },
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 235859451,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "FullBoard"
+    }
+  ],
+  "ThreatVectorIds": [
+    77
+  ],
+  "LookupKey": "rain"
+}

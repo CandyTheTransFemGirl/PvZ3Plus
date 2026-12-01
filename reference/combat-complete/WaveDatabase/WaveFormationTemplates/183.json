@@ -1,0 +1,47 @@
+{
+  "Id": 475007513,
+  "Name": "Med_X_Center_Hiker_HikerArmor_Screen_CampGarg",
+  "Spawns": [
+    {
+      "UnitLookupKey": "screendoorzombie"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "screendoorzombie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "hikerbuckethead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "zscoutleader"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "hiker"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "Id": 880847456,
+  "Name": "Beach Buckethead",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_zombie_beachbuckethead",
+  "AlternativePrefabName": "prefab.lvl_zombie_beachbuckethead_female",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "MovementSpeed"
+          }
+        }
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 350,
+    "BreadthInCentigrids": 95
+  },
+  "UnitProperties": {
+    "Zombie": {
+      "Score": 200,
+      "SortPriority": -1,
+      "HasScoreDecayRatePerSecondOverride": true,
+      "ScoreDecayRatePerSecondOverride": 4
+    }
+  },
+  "Attributes": [
+    {
+      "Armor": {
+        "ArmorValue": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "ArmorValue"
+            }
+          }
+        },
+        "NumStacks": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "ArmorStacks"
+            }
+          }
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 74,
+            "name": "SlimedStat"
+          },
+          "Value": {
+            "Base": 1,
+            "ScaledValue": {}
+          },
+          "ReplaceSelf": true
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          266
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          100
+        ]
+      }
+    },
+    {
+      "key": "Armor",
+      "value": {
+        "Values": [
+          532
+        ]
+      }
+    },
+    {
+      "key": "DamageBlockedByArmor",
+      "value": {
+        "Values": [
+          10
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          20
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1000
+        ]
+      }
+    },
+    {
+      "key": "ArmorValue",
+      "value": {
+        "Values": [
+          532
+        ]
+      }
+    },
+    {
+      "key": "ArmorStacks",
+      "value": {
+        "Values": [
+          1
+        ]
+      }
+    }
+  ],
+  "Alias": "beachbuckethead",
+  "Tags": [
+    1038490783,
+    826244634
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 621265889,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        },
+        {
+          "Id": 1,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 3,
+    "name": "MaterialMetal"
+  },
+  "DamageTypeId": 1346784345,
+  "ThreatVectorIds": [
+    4,
+    75
+  ],
+  "LookupKey": "beachbuckethead",
+  "WeakAgainstUnitIds": [
+    1707737209
+  ],
+  "WeaknessCutoffForRecommendations": 1
+}

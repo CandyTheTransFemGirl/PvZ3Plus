@@ -1,0 +1,226 @@
+{
+  "Id": 5,
+  "Name": "Bonk Choy Tier 2: Bonk Choy",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_bonkchoy",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 200,
+      "IsSelectableInLoadout": true,
+      "LoadoutSortOrder": 3
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "Y": 25
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          550,
+          633,
+          727,
+          836,
+          962,
+          1106,
+          1272,
+          1463,
+          1682,
+          1935
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          135,
+          155,
+          179,
+          205,
+          236,
+          272,
+          312,
+          359,
+          413,
+          475
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000,
+          1000
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          270,
+          311,
+          357,
+          411,
+          472,
+          543,
+          625,
+          718,
+          826,
+          950
+        ]
+      }
+    },
+    {
+      "key": "TC_ExtraTargets",
+      "value": {
+        "Values": [
+          2
+        ]
+      }
+    },
+    {
+      "key": "TC_FireballTargets",
+      "value": {
+        "Values": [
+          3
+        ]
+      }
+    },
+    {
+      "key": "TC_DamagePercent",
+      "value": {
+        "Values": [
+          -66
+        ]
+      }
+    },
+    {
+      "key": "PF_ExtraShots",
+      "value": {
+        "Values": [
+          49
+        ]
+      }
+    },
+    {
+      "key": "PF_PunchesThrown",
+      "value": {
+        "Values": [
+          50
+        ]
+      }
+    },
+    {
+      "key": "PF_ShotInterval",
+      "value": {
+        "Values": [
+          61
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "bonkchoy",
+  "Tags": [
+    15,
+    555677190
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 6,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 15,
+  "ThreatVectorIds": [
+    31,
+    40,
+    39
+  ],
+  "LookupKey": "bonkchoy"
+}

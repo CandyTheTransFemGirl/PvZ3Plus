@@ -1,0 +1,36 @@
+{
+  "Id": 1678837101,
+  "Name": "Test",
+  "Waves": [
+    {
+      "StartTimeInMs": 20000,
+      "DurationInMs": 20000,
+      "DifficultyTier": 1
+    },
+    {
+      "StartTimeInMs": 60000,
+      "DurationInMs": 20000,
+      "DifficultyTier": 3,
+      "HasFeaturedZombies": true
+    },
+    {
+      "StartTimeInMs": 100000,
+      "DurationInMs": 20000,
+      "DifficultyTier": 5,
+      "IsHugeWave": true,
+      "HasFeaturedZombies": true
+    },
+    {
+      "StartTimeInMs": 140000,
+      "DurationInMs": 20000,
+      "DifficultyTier": 3
+    },
+    {
+      "StartTimeInMs": 200000,
+      "DurationInMs": 20000,
+      "DifficultyTier": 8,
+      "IsHugeWave": true,
+      "HasFeaturedZombies": true
+    }
+  ]
+}

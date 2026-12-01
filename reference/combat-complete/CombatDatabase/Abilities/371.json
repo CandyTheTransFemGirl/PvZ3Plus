@@ -1,0 +1,235 @@
+{
+  "Id": 2122435079,
+  "Name": "Plant_PineNeedler_Promotion",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 2,
+      "name": "Enemies"
+    },
+    "MaxTargets": 1,
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 900
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "Tags": [
+      396119170
+    ]
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    }
+  },
+  "SourceUnitId": 853372765,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "LinearProjectile": {
+              "SpeedInCentigridsPerSec": 800,
+              "SpawnOffsetInCentigrids": {},
+              "PassThroughTargets": {
+                "IsScaled": true,
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "TC_ExtraTargets",
+                    "ScaledBy": {
+                      "number": 2,
+                      "name": "PromotionLevel"
+                    }
+                  }
+                }
+              },
+              "AdditionalPassThroughTargets": {
+                "ScaledValue": {}
+              },
+              "HorizontalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              },
+              "VerticalOffset": {
+                "Min": {
+                  "ScaledValue": {}
+                },
+                "Max": {
+                  "ScaledValue": {}
+                }
+              }
+            }
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 400,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "AttackSpeed"
+                }
+              }
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ImpactActions": {
+                      "ActionTypes": [
+                        {
+                          "LinearProjectile": {
+                            "SpeedInCentigridsPerSec": 800,
+                            "MaxTravelDistanceXInCentigrids": 200,
+                            "SpawnOffsetInCentigrids": {},
+                            "PassThroughTargets": {
+                              "ScaledValue": {}
+                            },
+                            "AdditionalPassThroughTargets": {
+                              "ScaledValue": {}
+                            },
+                            "AngleInDegrees": 30,
+                            "HorizontalOffset": {
+                              "Min": {
+                                "ScaledValue": {}
+                              },
+                              "Max": {
+                                "ScaledValue": {}
+                              }
+                            },
+                            "VerticalOffset": {
+                              "Min": {
+                                "ScaledValue": {}
+                              },
+                              "Max": {
+                                "ScaledValue": {}
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "LinearProjectile": {
+                            "SpeedInCentigridsPerSec": 800,
+                            "MaxTravelDistanceXInCentigrids": 200,
+                            "SpawnOffsetInCentigrids": {},
+                            "PassThroughTargets": {
+                              "ScaledValue": {}
+                            },
+                            "AdditionalPassThroughTargets": {
+                              "ScaledValue": {}
+                            },
+                            "AngleInDegrees": 330,
+                            "HorizontalOffset": {
+                              "Min": {
+                                "ScaledValue": {}
+                              },
+                              "Max": {
+                                "ScaledValue": {}
+                              }
+                            },
+                            "VerticalOffset": {
+                              "Min": {
+                                "ScaledValue": {}
+                              },
+                              "Max": {
+                                "ScaledValue": {}
+                              }
+                            }
+                          }
+                        }
+                      ],
+                      "Actions": [
+                        {
+                          "Effects": [
+                            {
+                              "Effect": {
+                                "Attack": {
+                                  "DamageOverride": {
+                                    "ScaledValue": {}
+                                  }
+                                }
+                              }
+                            }
+                          ]
+                        }
+                      ],
+                      "SpawnAtImpactLocation": true
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "Impact": {
+                      "ImpactType": {
+                        "number": 7,
+                        "name": "Pierce"
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ]
+    }
+  ],
+  "HasRandomDelayBeforeStarting": true
+}

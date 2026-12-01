@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "balloonatic",
+  "Id": 2047826378,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 4053,
+      "SpawnWeight": 50,
+      "FeaturedSpawnWeight": 100,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 1,
+            "MaxSpawnCountPerLevel": 10
+          }
+        }
+      ],
+      "UnitTier": 4
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "Id": 904127310,
+  "Name": "rogue_perk_stun_punch",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                286889748,
+                5,
+                1378765074,
+                1076434710
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1032049396
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_chance",
+                "Value": 15
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "15"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                286889748,
+                5,
+                1378765074,
+                1076434710
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1032049396
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_chance",
+                "Value": 25
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "25"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                286889748,
+                5,
+                1378765074,
+                1076434710
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1032049396
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_chance",
+                "Value": 35
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "35"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                286889748,
+                5,
+                1378765074,
+                1076434710
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1032049396
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "stun_chance",
+                "Value": 50
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "50"
+      ]
+    }
+  ]
+}

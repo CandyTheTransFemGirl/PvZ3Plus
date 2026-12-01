@@ -1,0 +1,44 @@
+{
+  "Id": 1810751912,
+  "LawnMowerCharges": 1,
+  "Name": "LawnPatrolLumberjack01_Level008",
+  "BoardVisualAlias": "campground_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    1,
+    17,
+    23
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1278687222,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Hard",
+    "Water",
+    "Water_3"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    298,
+    299,
+    300,
+    416
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "hiker",
+    "hikerconehead",
+    "hikerbuckethead",
+    "lumberjack",
+    "duckytubezombie",
+    "duckytubeconehead",
+    "duckytubebuckethead"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "lumberjack"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

@@ -1,0 +1,129 @@
+{
+  "Id": 1977206194,
+  "Name": "rogue_perk_speed_seeds",
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 1,
+        "name": "Plants"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "SeedPacketCooldown",
+                "Value": 75,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "25"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "SeedPacketCooldown",
+                "Value": 50,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "50"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "SeedPacketCooldown",
+                "Value": 25,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "75"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 1,
+                "name": "Plants"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "SeedPacketCooldown",
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "100"
+      ]
+    }
+  ]
+}

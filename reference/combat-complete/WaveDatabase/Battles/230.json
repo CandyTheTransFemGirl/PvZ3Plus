@@ -1,0 +1,45 @@
+{
+  "Id": 1602877742,
+  "LawnMowerCharges": 1,
+  "Name": "Expedition_Sewer01_Level024",
+  "BoardVisualAlias": "sewers",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    13,
+    5,
+    19
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 176734527,
+  "BattleGenerationTags": [
+    "DarkTile",
+    "DarkTile_3",
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "LightTile"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    208,
+    209,
+    210,
+    211,
+    217
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "beachbrowncoat",
+    "beachconehead",
+    "beachbuckethead",
+    "stealthimp",
+    "goalie",
+    "volleyballzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "volleyballzombie",
+    "goalie"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

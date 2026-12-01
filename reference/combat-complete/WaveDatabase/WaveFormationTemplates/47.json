@@ -1,0 +1,33 @@
+{
+  "Id": 1453459156,
+  "Name": "Small_Even_Lanes_Basic_Armor_Parasol",
+  "Spawns": [
+    {
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnDelayInMs": 1000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 5000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "parasolzombie"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 9000,
+      "UnitLookupKey": "conehead"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "Id": 40098968,
+  "Name": "VolleyballZombie_Deflector",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_generic_emptyinvisiblevolleyball",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Zombie": {}
+  },
+  "Attributes": [
+    {
+      "Lifespan": {
+        "TimeInMs": {
+          "Base": 1000,
+          "ScaledValue": {}
+        }
+      }
+    },
+    {
+      "AfterSpawnTargetableDelay": {
+        "TimeInMs": {
+          "Base": 5000,
+          "ScaledValue": {}
+        }
+      }
+    },
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1969569547
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          8000
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ],
+  "Alias": "volleyballdeflector",
+  "Tags": [
+    56810992
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 2139442593,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Timed": {
+              "TimeInMs": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "LookupKey": "volleyballdeflector"
+}

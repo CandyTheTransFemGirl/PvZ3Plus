@@ -1,0 +1,19 @@
+{
+  "UnitLookupKey": "bowlingzombie",
+  "Id": 16,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 2693,
+      "SpawnWeight": 12,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 1,
+            "MaxSpawnCountPerLevel": 10
+          }
+        }
+      ],
+      "UnitTier": 3
+    }
+  }
+}

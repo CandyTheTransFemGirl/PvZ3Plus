@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "zscoutimpflag2",
+  "Id": 113,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 2545,
+      "SpawnWeight": 15,
+      "FeaturedSpawnWeight": 30,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 15
+          }
+        }
+      ],
+      "UnitTier": 3
+    }
+  }
+}

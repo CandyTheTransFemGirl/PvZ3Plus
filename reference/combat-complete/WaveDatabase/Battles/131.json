@@ -1,0 +1,45 @@
+{
+  "Id": 1339852666,
+  "LawnMowerCharges": 1,
+  "Name": "LawnPatrol_Lifegarg_Level005",
+  "BoardVisualAlias": "sewers",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    13,
+    2076096206,
+    19,
+    16
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 176734527,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "DarkTile",
+    "DarkTile_1",
+    "LightTile",
+    "SlimeBarrel",
+    "SlimeBarrel_1"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    261,
+    262
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "beachbrowncoat",
+    "beachconehead",
+    "beachbuckethead",
+    "imp",
+    "lifeguardgarg",
+    "acrobatimp"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "lifeguardgarg"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

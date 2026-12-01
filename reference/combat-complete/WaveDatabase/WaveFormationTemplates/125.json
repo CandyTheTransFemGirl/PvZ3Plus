@@ -1,0 +1,29 @@
+{
+  "Id": 1963535341,
+  "Name": "Med_Double_Mini_<_Armor_ChickenWrangler",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "chickenwrangler"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "conehead"
+    }
+  ]
+}

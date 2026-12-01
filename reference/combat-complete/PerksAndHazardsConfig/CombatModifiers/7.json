@@ -1,0 +1,125 @@
+{
+  "Id": 117422978,
+  "Name": "rogue_perk_quickfuse",
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        7
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                7
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "AttackSpeed",
+                "Value": 75,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "25"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                7
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "AttackSpeed",
+                "Value": 50,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "50"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                7
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "AttackSpeed",
+                "Value": 25,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "75"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                7
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "AttackSpeed",
+                "Value": 1,
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentBaseStatValueType"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "100"
+      ]
+    }
+  ]
+}

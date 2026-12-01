@@ -1,0 +1,105 @@
+{
+  "Id": 1599078245,
+  "LawnMowerCharges": 1,
+  "Name": "Arc01_Issue_01_Level0007_TU20",
+  "PreSpawnedUnits": [
+    {
+      "Row": 1,
+      "Column": 9,
+      "UnitLookupKey": "spikeweed",
+      "ClearCell": true
+    },
+    {
+      "Row": 2,
+      "Column": 9,
+      "UnitLookupKey": "spikeweed",
+      "ClearCell": true
+    },
+    {
+      "Row": 3,
+      "Column": 9,
+      "UnitLookupKey": "spikeweed",
+      "ClearCell": true
+    },
+    {
+      "Row": 3,
+      "Column": 8,
+      "UnitLookupKey": "gravestonespawner"
+    }
+  ],
+  "BoardVisualAlias": "frontyard_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    9,
+    16
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1836977117,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy"
+  ],
+  "LoadingScreensOverrides": {
+    "ImageAliases": [
+      "mla7_in",
+      "mla7_out"
+    ]
+  },
+  "AllPossibleLayoutIds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    109,
+    110
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoat",
+    "conehead",
+    "buckethead",
+    "imp",
+    "chickenwrangler",
+    "balloonzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "chickenwrangler",
+    "balloonzombie"
+  ],
+  "LawnMowerUnitLookupKey": "mo",
+  "Events": [
+    {
+      "TargetWaveIndex": 12,
+      "Add": {},
+      "Variant": {
+        "WaveFormation": {
+          "WaveFormationTemplateId": 134618436
+        }
+      }
+    }
+  ]
+}

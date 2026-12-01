@@ -1,0 +1,354 @@
+{
+  "Id": 296582663,
+  "Name": "Snow Pea Hybrid Tier 2",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_snowpea",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 100,
+      "IsSelectableInLoadout": true,
+      "LoadoutSortOrder": 3
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "X": 90,
+        "Y": 60
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          550,
+          633,
+          727,
+          836,
+          962,
+          1106,
+          1272,
+          1463,
+          1682,
+          1935
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          45,
+          52,
+          60,
+          68,
+          79,
+          91,
+          104,
+          120,
+          138,
+          158
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          1500,
+          1500,
+          1500,
+          1500,
+          1500,
+          1500,
+          1500,
+          1500,
+          1500,
+          1500
+        ]
+      }
+    },
+    {
+      "key": "ChillDuration",
+      "value": {
+        "Values": [
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000,
+          2000
+        ]
+      }
+    },
+    {
+      "key": "ChillSpeedReduction",
+      "value": {
+        "Values": [
+          -20
+        ]
+      }
+    },
+    {
+      "key": "TC_FreezeProcChance",
+      "value": {
+        "Values": [
+          10
+        ]
+      }
+    },
+    {
+      "key": "TC_FreezeDuration",
+      "value": {
+        "Values": [
+          3000
+        ]
+      }
+    },
+    {
+      "key": "PF_ExtraShots",
+      "value": {
+        "Values": [
+          39
+        ]
+      }
+    },
+    {
+      "key": "PF_PeasFired",
+      "value": {
+        "Values": [
+          40
+        ]
+      }
+    },
+    {
+      "key": "PF_ChillSpeedReduction",
+      "value": {
+        "Values": [
+          -50
+        ]
+      }
+    },
+    {
+      "key": "PF_ChillDuration",
+      "value": {
+        "Values": [
+          5000
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          33,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "snowpea",
+  "Tags": [
+    555677190,
+    798155374
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default",
+      "Abilities": [
+        {
+          "Id": 1275,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1721868345,
+          "Type": {
+            "number": 3,
+            "name": "PlantFoodAbilityType"
+          },
+          "ApplicationType": {
+            "number": 2,
+            "name": "OverridePrimaryAbility"
+          },
+          "Duration": {
+            "Attacks": {
+              "NumAttacks": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            }
+          },
+          "AnimationLinkingId": {
+            "number": 10,
+            "name": "PlantFoodAbility"
+          },
+          "CanActivateOnInactiveUnit": true,
+          "ActionType": {
+            "number": 1,
+            "name": "PlantFood"
+          }
+        },
+        {
+          "Id": 2123260399,
+          "Type": {
+            "number": 2,
+            "name": "PromotionAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "AnimationLinkingId": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Promoted",
+      "Abilities": [
+        {
+          "Id": 218447732,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "AnimationLinkingId": {
+            "number": 20,
+            "name": "PromotedAbility"
+          }
+        },
+        {
+          "Id": 2123260561,
+          "Type": {
+            "number": 3,
+            "name": "PlantFoodAbilityType"
+          },
+          "ApplicationType": {
+            "number": 2,
+            "name": "OverridePrimaryAbility"
+          },
+          "Duration": {
+            "Attacks": {
+              "NumAttacks": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            }
+          },
+          "AnimationLinkingId": {
+            "number": 30,
+            "name": "PromotedPlantFoodAbility"
+          },
+          "CanActivateOnInactiveUnit": true,
+          "ActionType": {
+            "number": 1,
+            "name": "PlantFood"
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 7,
+  "ThreatVectorIds": [
+    6,
+    39,
+    46,
+    38,
+    71
+  ],
+  "LookupKey": "snowpea"
+}

@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "magmazombie",
+  "Id": 67,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 10774,
+      "SpawnWeight": 15,
+      "FeaturedSpawnWeight": 30,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 10
+          }
+        }
+      ],
+      "UnitTier": 4
+    }
+  }
+}

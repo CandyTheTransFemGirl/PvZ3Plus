@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "doubleagentimp",
+  "Id": 38,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 10800,
+      "SpawnWeight": 15,
+      "FeaturedSpawnWeight": 30,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 3,
+            "MaxSpawnCountPerLevel": 20
+          }
+        }
+      ],
+      "UnitTier": 3
+    }
+  }
+}

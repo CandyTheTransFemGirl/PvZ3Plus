@@ -1,0 +1,93 @@
+{
+  "Id": 515976132,
+  "LawnMowerCharges": 1,
+  "Name": "Arc01_Issue_01_Level0040_PreSpawn",
+  "PreSpawnedUnits": [
+    {
+      "Column": 7,
+      "UnitLookupKey": "wallnut",
+      "ClearCell": true
+    },
+    {
+      "Row": 1,
+      "Column": 6,
+      "UnitLookupKey": "tallnut",
+      "ClearCell": true
+    },
+    {
+      "Row": 2,
+      "Column": 7,
+      "UnitLookupKey": "wallnut",
+      "ClearCell": true
+    },
+    {
+      "Row": 3,
+      "Column": 6,
+      "UnitLookupKey": "tallnut",
+      "ClearCell": true
+    },
+    {
+      "Row": 4,
+      "Column": 7,
+      "UnitLookupKey": "wallnut",
+      "ClearCell": true
+    },
+    {
+      "Row": 2,
+      "UnitLookupKey": "sunshroom",
+      "ClearCell": true
+    },
+    {
+      "Row": 4,
+      "UnitLookupKey": "sunflower",
+      "ClearCell": true
+    }
+  ],
+  "BoardVisualAlias": "campground_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    9,
+    1,
+    17
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 176734527,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Gravestones",
+    "Gravestones_Easy",
+    "Water",
+    "Water_1"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    39,
+    40,
+    41,
+    313
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "hiker",
+    "hikerconehead",
+    "hikerbuckethead",
+    "imp",
+    "zscoutleader",
+    "balloonzombie",
+    "chickenwrangler"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "zscoutleader"
+  ],
+  "SpecialZombieLookupKeys": [
+    "zscoutleader",
+    "chickenwrangler",
+    "balloonzombie",
+    "imp"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

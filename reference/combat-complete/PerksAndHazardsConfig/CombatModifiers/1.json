@@ -1,0 +1,118 @@
+{
+  "Id": 102118367,
+  "Name": "rogue_meteor_sidestep",
+  "ModType": {
+    "number": 2,
+    "name": "Meteor"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 2,
+        "name": "Zombies"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1,
+                1642571084,
+                1004383570,
+                1986437353,
+                638843130,
+                847079624,
+                2009201310,
+                2009201331,
+                1082185787
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 630085549,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "perk_sidestep_min_cooldown",
+                "Value": 8000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "perk_sidestep_max_cooldown",
+                "Value": 16000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "perk_sidestep_procchance",
+                "Value": 75
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                151095863
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 630085549,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "perk_sidestep_min_cooldown",
+                "Value": 8000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "perk_sidestep_max_cooldown",
+                "Value": 16000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "perk_sidestep_procchance",
+                "Value": 50
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "8",
+        "16"
+      ]
+    }
+  ]
+}

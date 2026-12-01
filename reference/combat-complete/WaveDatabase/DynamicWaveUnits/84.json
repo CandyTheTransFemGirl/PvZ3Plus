@@ -1,0 +1,38 @@
+{
+  "UnitLookupKey": "shocktopus",
+  "Id": 83,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 40404,
+      "SpawnWeight": 8,
+      "FeaturedSpawnWeight": 100,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "LaneTargeting": {
+            "PercentChance": 75,
+            "LaneTarget": {
+              "UnitCount": {
+                "UnitType": {
+                  "number": 1,
+                  "name": "Plants"
+                },
+                "SortType": {
+                  "number": 2,
+                  "name": "Most"
+                }
+              }
+            }
+          }
+        },
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 1,
+            "MaxSpawnCountPerLevel": 1
+          }
+        }
+      ],
+      "UnitTier": 8
+    }
+  }
+}

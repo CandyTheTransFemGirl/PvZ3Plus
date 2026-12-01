@@ -1,0 +1,29 @@
+{
+  "Id": 876667886,
+  "Name": "Small_Mini_U_Reverse_Top_Center_Hiker_HikerArmor_CampGarg",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "hiker"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "zscoutleader"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "hikerconehead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "hiker"
+    }
+  ]
+}

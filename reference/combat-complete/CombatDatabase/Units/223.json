@@ -1,0 +1,255 @@
+{
+  "Id": 2127752864,
+  "Name": "Zombomination #1: Es-Garg-ot (Obstacle)",
+  "Faction": {
+    "number": 2,
+    "name": "Zombies"
+  },
+  "PrefabName": "prefab.lvl_zombie_esgargot",
+  "MovementType": {
+    "Linear": {
+      "ScalableSpeedInCGpS": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "OnSpawnMovementSpeed"
+          }
+        }
+      }
+    }
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 300,
+    "HeightInCentigrids": 600,
+    "BreadthInCentigrids": 160
+  },
+  "UnitProperties": {
+    "Obstacle": {
+      "Orientation": {
+        "number": 1,
+        "name": "Left"
+      }
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "Y": 90
+      }
+    }
+  ],
+  "Attributes": [
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          906630489
+        ]
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          9999999
+        ]
+      }
+    },
+    {
+      "key": "ChompDamage",
+      "value": {
+        "Values": [
+          20000
+        ]
+      }
+    },
+    {
+      "key": "ChompAttackSpeed",
+      "value": {
+        "Values": [
+          5000
+        ]
+      }
+    },
+    {
+      "key": "OnSpawnMovementSpeed",
+      "value": {
+        "Values": [
+          16
+        ]
+      }
+    },
+    {
+      "key": "MovementSpeed",
+      "value": {
+        "Values": [
+          8
+        ]
+      }
+    }
+  ],
+  "Alias": "esgargotobstacle",
+  "Tags": [
+    5,
+    1114859139,
+    1467741446,
+    2026762140
+  ],
+  "Behaviors": [
+    {
+      "Name": "Default Entry",
+      "Abilities": [
+        {
+          "Id": 566271402,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "RandomSelectionWeight": 300
+        },
+        {
+          "Id": 1496761528,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Attack Default",
+      "Abilities": [
+        {
+          "Id": 1614786979,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1534434094,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1847527167,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1414578822,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 104499474,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        },
+        {
+          "Id": 1614975995,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "RandomSelectionWeight": 25000
+        },
+        {
+          "Id": 1081382422,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "RandomSelectionWeight": 15000
+        },
+        {
+          "Id": 894266944,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "RandomSelectionWeight": 300
+        },
+        {
+          "Id": 1496761528,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          },
+          "CanActivateOnInactiveUnit": true
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "DamageTypeId": 18,
+  "ThreatVectorIds": [
+    4,
+    21
+  ],
+  "LookupKey": "esgargotobstacle",
+  "WeaknessCutoffForRecommendations": 1
+}

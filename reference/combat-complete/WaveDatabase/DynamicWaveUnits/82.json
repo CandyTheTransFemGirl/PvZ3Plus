@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "screendoorzombie",
+  "Id": 81,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 200,
+      "SpawnWeight": 8,
+      "FeaturedSpawnWeight": 30,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 100
+          }
+        }
+      ],
+      "UnitTier": 2
+    }
+  }
+}

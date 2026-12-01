@@ -1,0 +1,332 @@
+{
+  "DamageTypes": [
+    {
+      "Id": 1,
+      "Alias": "fire",
+      "Name": "fire",
+      "DamageTypeMatchups": [
+        {
+          "Id": 2,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          }
+        },
+        {
+          "Id": 4,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Alias": "earth",
+      "Name": "earth",
+      "DamageTypeMatchups": [
+        {
+          "Id": 3,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          }
+        },
+        {
+          "Id": 1,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Alias": "electric",
+      "Name": "electric",
+      "DamageTypeMatchups": [
+        {
+          "Id": 4,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          }
+        },
+        {
+          "Id": 2,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 4,
+      "Alias": "cold",
+      "Name": "cold",
+      "DamageTypeMatchups": [
+        {
+          "Id": 1,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          }
+        },
+        {
+          "Id": 3,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 5,
+      "Alias": "explosion",
+      "Name": "explosion"
+    },
+    {
+      "Id": 7,
+      "Alias": "cold",
+      "Name": "plant_cold",
+      "DamageTypeMatchups": [
+        {
+          "Id": 1485690251,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          }
+        },
+        {
+          "Id": 1346784345,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        },
+        {
+          "Id": 18,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 8,
+      "Alias": "none",
+      "Name": "none (empty)"
+    },
+    {
+      "Id": 9,
+      "Alias": "electric",
+      "Name": "plant_electric",
+      "DamageTypeMatchups": [
+        {
+          "Id": 524664841,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          }
+        },
+        {
+          "Id": 1485690251,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        },
+        {
+          "Id": 18,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 12,
+      "Alias": "acidic",
+      "Name": "plant_acidic",
+      "DamageTypeMatchups": [
+        {
+          "Id": 1346784345,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          }
+        },
+        {
+          "Id": 524664841,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        },
+        {
+          "Id": 18,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 13,
+      "Alias": "cold",
+      "Name": "zombie_cold",
+      "DamageTypeMatchups": [
+        {
+          "Id": 8,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          }
+        },
+        {
+          "Id": 8,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 14,
+      "Alias": "fire",
+      "Name": "plant_fire"
+    },
+    {
+      "Id": 15,
+      "Alias": "none",
+      "Name": "plant_neutral",
+      "DamageTypeMatchups": [
+        {
+          "Id": 18,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 16,
+      "Alias": "rock",
+      "Name": "zombie_rock",
+      "DamageTypeMatchups": [
+        {
+          "Id": 8,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          }
+        },
+        {
+          "Id": 8,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 17,
+      "Alias": "explosive",
+      "Name": "plant_explosive",
+      "DamageTypeMatchups": [
+        {
+          "Id": 18,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          },
+          "PercentModifierOverride": 300
+        }
+      ]
+    },
+    {
+      "Id": 18,
+      "Alias": "dud_obstacle",
+      "Name": "dud_obstacle"
+    },
+    {
+      "Id": 19,
+      "Alias": "sonic",
+      "Name": "plant_sonic",
+      "DamageTypeMatchups": [
+        {
+          "Id": 20,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          }
+        },
+        {
+          "Id": 18,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 20,
+      "Alias": "sonic",
+      "Name": "zombie_sonic",
+      "DamageTypeMatchups": [
+        {
+          "Id": 8,
+          "Matchup": {
+            "number": 2,
+            "name": "Strong"
+          }
+        },
+        {
+          "Id": 8,
+          "Matchup": {
+            "number": 1,
+            "name": "Weak"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 524664841,
+      "Alias": "soaked",
+      "Name": "soaked"
+    },
+    {
+      "Id": 1690919164,
+      "Alias": "none",
+      "Name": "dry"
+    },
+    {
+      "Id": 1346784345,
+      "Alias": "slimed",
+      "Name": "slimed"
+    },
+    {
+      "Id": 1485690251,
+      "Alias": "cheesed",
+      "Name": "cheesed"
+    },
+    {
+      "Id": 1458930395,
+      "Alias": "frosted",
+      "Name": "frosted"
+    }
+  ],
+  "StrongAgainstPercentModifier": 400,
+  "WeakAgainstPercentModifier": 50
+}

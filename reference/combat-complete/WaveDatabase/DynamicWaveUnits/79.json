@@ -1,0 +1,45 @@
+{
+  "UnitLookupKey": "polevaulter",
+  "Id": 78,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 1632,
+      "SpawnWeight": 15,
+      "FeaturedSpawnWeight": 30,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "WaveSpawnPositionPreference": {
+            "RangePercentageMin": 40,
+            "RangePercentageMax": 80
+          }
+        },
+        {
+          "LaneTargeting": {
+            "PercentChance": 50,
+            "LaneTarget": {
+              "UnitCount": {
+                "UnitType": {
+                  "number": 1,
+                  "name": "Plants"
+                },
+                "SortType": {
+                  "number": 1,
+                  "name": "Least"
+                },
+                "NthSortPick": 1
+              }
+            }
+          }
+        },
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 3,
+            "MaxSpawnCountPerLevel": 20
+          }
+        }
+      ],
+      "UnitTier": 3
+    }
+  }
+}

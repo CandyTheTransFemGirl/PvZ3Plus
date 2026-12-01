@@ -1,0 +1,254 @@
+{
+  "Id": 1513763792,
+  "Name": "rogue_hazard_lava_wave",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 2,
+        "name": "Zombies"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                638843130
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1768658826,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                638843130
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1768658826,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                233846628
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 25
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                638843130
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1768658826,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                233846628
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 50
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                638843130
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1768658826,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                233846628
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 75
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                638843130
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 1768658826,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                233846628
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 2,
+                  "name": "DamageStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 100
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

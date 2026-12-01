@@ -1,0 +1,215 @@
+{
+  "Id": 91165411,
+  "Name": "rogue_meteor_saganaki",
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 1,
+      "name": "Self"
+    },
+    "Priority": {
+      "number": 2,
+      "name": "TargetPrioritizeRandom"
+    },
+    "IsLockedToTargets": true,
+    "TargetCriteria": [
+      {
+        "Tags": {
+          "Tags": [
+            143621115,
+            202200513
+          ]
+        }
+      }
+    ],
+    "TargetingStrategy": {},
+    "MinMaxTargets": {
+      "Min": {
+        "Base": 4,
+        "ScaledValue": {}
+      },
+      "Max": {
+        "Base": 8,
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "FireballSpawnRate"
+          }
+        }
+      },
+      "Max": {
+        "IsScaled": true,
+        "ScaledValue": {
+          "BaseStat": {
+            "ValueKey": "FireballSpawnRate"
+          }
+        }
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {
+        "BaseStat": {
+          "ValueKey": "Health"
+        }
+      }
+    },
+    "IgnoreCooldownReduction": true
+  },
+  "SourceUnitId": 1816926475,
+  "TriggerData": {
+    "Trigger": {
+      "number": 2,
+      "name": "OnAction"
+    },
+    "TriggerConstraints": [
+      {
+        "Stat": {
+          "StatType": {
+            "number": 1001,
+            "name": "DesignCustomStat1"
+          },
+          "Comparison": {
+            "number": 1,
+            "name": "ComparisonGreaterOrEqual"
+          },
+          "StatValue": {
+            "Base": 10,
+            "ScaledValue": {}
+          }
+        }
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "IsImmuneToEnemiesWhileActive": true,
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "FireballSpawnRateMin"
+                }
+              }
+            },
+            "IsUnaffectedByAttackSpeed": true,
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "SpawnUnits": {
+                      "UnitId": 632966459,
+                      "NumUnits": {
+                        "Min": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        }
+                      },
+                      "DelayBetweenSpawns": 500,
+                      "HasRandomSpawnOffset": true,
+                      "InitialRandomSpawnDelay": {
+                        "Min": {
+                          "ScaledValue": {}
+                        },
+                        "Max": {
+                          "ScaledValue": {}
+                        }
+                      },
+                      "PlacementOffsetX": {
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "TargetDefinition": {
+            "Targeting": {
+              "number": 8,
+              "name": "BoardLocation"
+            },
+            "Priority": {
+              "number": 2,
+              "name": "TargetPrioritizeRandom"
+            },
+            "IsLockedToTargets": true,
+            "TargetCriteria": [
+              {
+                "Tags": {
+                  "Tags": [
+                    143621115,
+                    202200513,
+                    1954559242
+                  ]
+                }
+              }
+            ],
+            "TargetingStrategy": {
+              "BoardLocation": {
+                "TargetPatternId": 1051628469,
+                "RowLocality": {
+                  "number": 1,
+                  "name": "TargetRelativeToBoardOrigin"
+                },
+                "ColumnLocality": {
+                  "number": 1,
+                  "name": "TargetRelativeToBoardOrigin"
+                },
+                "ShiftOutOfRowBoundsLocatonsIn": true,
+                "ShiftOutOfColumnBoundsLocationsIn": true
+              }
+            },
+            "UseMinMaxTargets": true,
+            "MinMaxTargets": {
+              "Min": {
+                "IsScaled": true,
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "SpawnCountMin"
+                  }
+                }
+              },
+              "Max": {
+                "IsScaled": true,
+                "ScaledValue": {
+                  "BaseStat": {
+                    "ValueKey": "SpawnCountMax"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

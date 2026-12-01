@@ -1,0 +1,294 @@
+{
+  "Id": 1086439223,
+  "Name": "HP_EarlyGame_5Minute_5Flag_HeavilyFeatured",
+  "Waves": [
+    {
+      "DurationInMs": 1000,
+      "DifficultyTier": 1
+    },
+    {
+      "StartTimeInMs": 1500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 2,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 70.0,
+              "WavesHealthPercentageMax": 80.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 17500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 2,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 70.0,
+              "WavesHealthPercentageMax": 80.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 33500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 3,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 70.0,
+              "WavesHealthPercentageMax": 80.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 49500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 10,
+      "IsHugeWave": true,
+      "HasFeaturedZombies": true,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 60.0,
+              "WavesHealthPercentageMax": 70.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 65500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 4,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 60.0,
+              "WavesHealthPercentageMax": 70.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 81500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 5,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 50.0,
+              "WavesHealthPercentageMax": 60.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 97500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 21,
+      "IsHugeWave": true,
+      "HasFeaturedZombies": true,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 60.0,
+              "WavesHealthPercentageMax": 70.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 113500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 7,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 60.0,
+              "WavesHealthPercentageMax": 70.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 129500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 8,
+      "HasFeaturedZombies": true,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 40.0,
+              "WavesHealthPercentageMax": 50.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 145500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 29,
+      "IsHugeWave": true,
+      "HasFeaturedZombies": true,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 60.0,
+              "WavesHealthPercentageMax": 70.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 161500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 9,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 50.0,
+              "WavesHealthPercentageMax": 60.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 177500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 10,
+      "HasFeaturedZombies": true,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 50.0,
+              "WavesHealthPercentageMax": 60.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 193500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 40,
+      "IsHugeWave": true,
+      "HasFeaturedZombies": true,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 30.0,
+              "WavesHealthPercentageMax": 40.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 210500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 11,
+      "HasFeaturedZombies": true,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 40.0,
+              "WavesHealthPercentageMax": 50.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 226500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 12,
+      "HasFeaturedZombies": true,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 50.0,
+              "WavesHealthPercentageMax": 60.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 242500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 13,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 40.0,
+              "WavesHealthPercentageMax": 60.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 268500,
+      "DurationInMs": 16000,
+      "DifficultyTier": 55,
+      "IsHugeWave": true,
+      "HasFeaturedZombies": true,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 70.0,
+              "WavesHealthPercentageMax": 80.0
+            }
+          }
+        ]
+      }
+    },
+    {
+      "StartTimeInMs": 300500,
+      "DurationInMs": 8000,
+      "DifficultyTier": 9,
+      "NextWaveTrigger": {
+        "NextWaveTriggerTypes": [
+          {
+            "CurrentWaveHealth": {
+              "WavesHealthPercentageMin": 80.0,
+              "WavesHealthPercentageMax": 90.0
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

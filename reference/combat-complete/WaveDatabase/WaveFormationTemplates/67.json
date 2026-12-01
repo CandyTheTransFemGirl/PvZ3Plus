@@ -1,0 +1,47 @@
+{
+  "Id": 1583327183,
+  "Name": "Med_X_Center_Armor_StealthImps_Goalie",
+  "Spawns": [
+    {
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "goalie"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "goalie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "goalie"
+    },
+    {
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "conehead"
+    }
+  ]
+}

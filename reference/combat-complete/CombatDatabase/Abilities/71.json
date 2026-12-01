@@ -1,0 +1,162 @@
+{
+  "Id": 1244860214,
+  "Name": "rogue_perk_spiked",
+  "SourceType": {
+    "number": 1,
+    "name": "CombatModifier"
+  },
+  "TargetDefinition": {
+    "Targeting": {
+      "number": 6,
+      "name": "Zombies"
+    },
+    "MaxTargets": 9999,
+    "TargetCriteria": [
+      {
+        "StatComparison": {
+          "StatType": {
+            "number": 9,
+            "name": "StunStat"
+          },
+          "Comparison": {
+            "number": 1,
+            "name": "ComparisonGreaterOrEqual"
+          },
+          "StatValue": {
+            "Base": 1,
+            "ScaledValue": {}
+          }
+        }
+      }
+    ],
+    "TargetingStrategy": {
+      "Lane": {
+        "Lanes": [
+          {
+            "ForwardDistanceInCentrids": 55,
+            "BackwardDistanceInCentrids": 55
+          }
+        ]
+      }
+    },
+    "MinMaxTargets": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    }
+  },
+  "Cooldown": {
+    "CooldownInMs": {
+      "Min": {
+        "ScaledValue": {}
+      },
+      "Max": {
+        "ScaledValue": {}
+      }
+    },
+    "CooldownInAbilityUses": {
+      "ScaledValue": {}
+    },
+    "ScalableInitialCooldownInMs": {
+      "ScaledValue": {}
+    },
+    "IgnoreCooldownReduction": true
+  },
+  "SourceUnitId": 1454595252,
+  "TriggerData": {
+    "Trigger": {
+      "number": 15,
+      "name": "OnDealDamage"
+    },
+    "TriggerConstraints": [
+      {
+        "MustHaveVisibleTarget": {}
+      },
+      {
+        "ProcChance": {
+          "PercentChance": {
+            "IsScaled": true,
+            "ScaledValue": {
+              "BaseStat": {
+                "ValueKey": "stun_chance"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "NumCharges": {
+      "ScaledValue": {}
+    }
+  },
+  "TimelineGroups": [
+    {
+      "Timelines": [
+        {
+          "ActionType": {
+            "Instant": {}
+          },
+          "ActionCycle": {
+            "ActionDelayInMs": 500,
+            "AdditionalActionsPerCycle": {
+              "ScaledValue": {}
+            },
+            "ScalableIntervalInMs": {
+              "ScaledValue": {}
+            },
+            "ScalableDelayBetweenActionsInMs": {
+              "ScaledValue": {}
+            }
+          },
+          "Actions": [
+            {
+              "Effects": [
+                {
+                  "Effect": {
+                    "Attack": {
+                      "DamageOverride": {
+                        "Base": 1000,
+                        "ScaledValue": {
+                          "RuntimeStat": {
+                            "Stat": {
+                              "number": 2,
+                              "name": "DamageStat"
+                            }
+                          }
+                        },
+                        "PercentMilleMultiplier": 1000
+                      }
+                    }
+                  }
+                },
+                {
+                  "Effect": {
+                    "ModifyValuePercent": {
+                      "Type": {
+                        "number": 1,
+                        "name": "Damage"
+                      },
+                      "Modifier": {
+                        "Base": 100,
+                        "ScaledValue": {}
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ],
+          "InheritTriggerTargeting": true
+        }
+      ],
+      "AnimationType": {
+        "number": 40,
+        "name": "PassiveAbility"
+      }
+    }
+  ],
+  "EmptySourceUnit": true
+}

@@ -1,0 +1,61 @@
+{
+  "Id": 53382910,
+  "LawnMowerCharges": 1,
+  "Name": "Arc01_Issue_01_Level0004_TU20",
+  "PreSpawnedUnits": [
+    {
+      "Row": 1,
+      "Column": 3,
+      "UnitLookupKey": "sunflower",
+      "ClearCell": true
+    },
+    {
+      "Row": 3,
+      "Column": 2,
+      "UnitLookupKey": "sunflower",
+      "ClearCell": true
+    }
+  ],
+  "BoardVisualAlias": "frontyard_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    9
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 1132936945,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Easy",
+    "Gravestones",
+    "Gravestones_Intro"
+  ],
+  "LoadingScreensOverrides": {
+    "ImageAliases": [
+      "mla3_in",
+      "mla3_out"
+    ]
+  },
+  "AllPossibleLayoutIds": [
+    56
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "browncoat",
+    "conehead",
+    "imp",
+    "parasolzombie"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "parasolzombie"
+  ],
+  "SpecialZombieLookupKeys": [
+    "browncoat",
+    "conehead",
+    "imp",
+    "parasolzombie"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

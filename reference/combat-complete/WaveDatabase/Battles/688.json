@@ -1,0 +1,54 @@
+{
+  "Id": 919536076,
+  "LawnMowerCharges": 1,
+  "Name": "WinStreak_Standard_E_03_Level0003",
+  "BoardVisualAlias": "campground_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    5,
+    17,
+    9
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 156776714,
+  "BattleGenerationTags": [
+    "BarrenSoil",
+    "BarrenSoil_Hard",
+    "Water",
+    "Water_2"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    98,
+    99,
+    100,
+    101,
+    111
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "hiker",
+    "hikerconehead",
+    "hikerbuckethead",
+    "imp",
+    "zscoutimpflag",
+    "duckytubebuckethead",
+    "duckytubeconehead",
+    "duckytubezombie",
+    "digger",
+    "landscaper"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "zscoutimpflag",
+    "digger",
+    "landscaper"
+  ],
+  "SpecialZombieLookupKeys": [
+    "landscaper",
+    "digger",
+    "zscoutimpflag"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}

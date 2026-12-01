@@ -1,0 +1,161 @@
+{
+  "Id": 2005867718,
+  "Name": "rogue_hazard_ambush",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        1986437353
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1986437353
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "StunTime"
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 3,
+                  "name": "AttackSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 25
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "25"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1986437353
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "StunTime"
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 3,
+                  "name": "AttackSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 50
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "50"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1986437353
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "StunTime"
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 3,
+                  "name": "AttackSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 75
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "75"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1986437353
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "StunTime"
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 3,
+                  "name": "AttackSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 100
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "100"
+      ]
+    }
+  ]
+}

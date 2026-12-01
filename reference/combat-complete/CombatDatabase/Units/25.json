@@ -1,0 +1,350 @@
+{
+  "Id": 1164203321,
+  "Name": "Bamboo Shoots Tier 2 Hybrid",
+  "Faction": {
+    "number": 1,
+    "name": "Plants"
+  },
+  "PrefabName": "prefab.lvl_plant_bambooshoots",
+  "MovementType": {
+    "Stationary": {}
+  },
+  "Hitbox": {
+    "WidthInCentigrids": 50,
+    "HeightInCentigrids": 50,
+    "BreadthInCentigrids": 50
+  },
+  "UnitProperties": {
+    "Plant": {
+      "SunCost": 125,
+      "IsSelectableInLoadout": true,
+      "LoadoutSortOrder": 3
+    }
+  },
+  "ProjectileSpawnPoints": [
+    {
+      "Position": {
+        "X": 40,
+        "Y": 80
+      }
+    }
+  ],
+  "CustomData": [
+    {
+      "key": "Health",
+      "value": {
+        "Values": [
+          550,
+          633,
+          727,
+          836,
+          962,
+          1106,
+          1272,
+          1463,
+          1682,
+          1935
+        ]
+      }
+    },
+    {
+      "key": "Damage",
+      "value": {
+        "Values": [
+          170,
+          196,
+          225,
+          259,
+          297,
+          342,
+          393,
+          452,
+          520,
+          598
+        ]
+      }
+    },
+    {
+      "key": "GameDamage",
+      "value": {
+        "Values": [
+          170,
+          204,
+          245,
+          294,
+          353,
+          423,
+          508,
+          609,
+          731,
+          877,
+          1053,
+          1263,
+          1516,
+          1819,
+          2183,
+          2619,
+          3143,
+          3772,
+          4526,
+          5431
+        ]
+      }
+    },
+    {
+      "key": "AttackSpeed",
+      "value": {
+        "Values": [
+          7000,
+          7000,
+          7000,
+          7000,
+          7000,
+          7000,
+          7000,
+          7000,
+          7000,
+          7000
+        ]
+      }
+    },
+    {
+      "key": "KnockbackDistance",
+      "value": {
+        "Values": [
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15,
+          15
+        ]
+      }
+    },
+    {
+      "key": "AttackCooldown",
+      "value": {
+        "Values": [
+          5000,
+          4876,
+          4876,
+          4876,
+          4876,
+          4876,
+          4751,
+          4751,
+          4627,
+          4252,
+          4252,
+          4252,
+          4252,
+          4127,
+          4127,
+          4127,
+          4003,
+          4003,
+          4003,
+          3628
+        ]
+      }
+    },
+    {
+      "key": "LoadingTime",
+      "value": {
+        "Values": [
+          2500,
+          2438,
+          2438,
+          2438,
+          2438,
+          2438,
+          2376,
+          2376,
+          2313,
+          2126,
+          2126,
+          2126,
+          2126,
+          2064,
+          2064,
+          2064,
+          2001,
+          2001,
+          2001,
+          1814
+        ]
+      }
+    },
+    {
+      "key": "ProjectilesFired",
+      "value": {
+        "Values": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "key": "SeedPacketCooldown",
+      "value": {
+        "Values": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "key": "SecondaryDamage",
+      "value": {
+        "Values": [
+          30,
+          35,
+          40,
+          46,
+          52,
+          60,
+          69,
+          80,
+          92,
+          106
+        ]
+      }
+    },
+    {
+      "key": "HealthDecay",
+      "value": {
+        "Values": [
+          55,
+          39,
+          45,
+          51,
+          57,
+          66,
+          75,
+          87,
+          102,
+          117
+        ]
+      }
+    }
+  ],
+  "Alias": "bambooshoots",
+  "Behaviors": [
+    {
+      "Name": "WaitForZombie",
+      "Abilities": [
+        {
+          "Id": 673455521,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1,
+      "Name": "Loading",
+      "Abilities": [
+        {
+          "Id": 1023343975,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 2,
+      "Name": "CanShoot",
+      "Abilities": [
+        {
+          "Id": 671687150,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    },
+    {
+      "Id": 3,
+      "Name": "AttackCooldown",
+      "Abilities": [
+        {
+          "Id": 526108722,
+          "Type": {
+            "number": 1,
+            "name": "DefaultAbilityType"
+          },
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      ]
+    }
+  ],
+  "Material": {
+    "number": 2,
+    "name": "MaterialOrganic"
+  },
+  "StrongAgainstUnitIds": [
+    2009201377,
+    344920712
+  ],
+  "DamageTypeId": 17,
+  "ThreatVectorIds": [
+    38,
+    6,
+    2
+  ],
+  "LookupKey": "bambooshoots"
+}

@@ -1,0 +1,129 @@
+{
+  "Id": 1086016194,
+  "Name": "rogue_hazard_pocketchicken",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 2,
+        "name": "Zombies"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1,
+                1642571084,
+                1004383570,
+                151095863,
+                1082185787,
+                2009201310,
+                638843130
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 217234567,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "1"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1,
+                1642571084,
+                1004383570,
+                151095863,
+                1082185787,
+                2009201310,
+                638843130
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 72771525,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "2"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1,
+                1642571084,
+                1004383570,
+                151095863,
+                1082185787,
+                2009201310,
+                638843130
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 326025730,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "3"
+      ]
+    }
+  ]
+}

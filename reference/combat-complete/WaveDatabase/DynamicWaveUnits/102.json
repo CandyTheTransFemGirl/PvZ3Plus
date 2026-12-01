@@ -1,0 +1,19 @@
+{
+  "UnitLookupKey": "trickdoubleagentimpattacksmall",
+  "Id": 100,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 150,
+      "SpawnWeight": 10,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 10
+          }
+        }
+      ],
+      "UnitTier": 2
+    }
+  }
+}

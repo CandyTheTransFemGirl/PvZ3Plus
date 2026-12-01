@@ -1,0 +1,918 @@
+{
+  "Id": 2039984395,
+  "Name": "rogue_hazard_zombie_health",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 2,
+        "name": "Zombies"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 10
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 10
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "10"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 20
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 20
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "20"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 30
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 30
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "30"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 40
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 40
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "40"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 50
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "50"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 60
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 60
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "60"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 3,
+                  "name": "ReplaceStatBlockValueType"
+                },
+                "Value": 70
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 70
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "70"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 80
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 80
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "80"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 90
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 90
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "90"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 100
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "100"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 110
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 110
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "110"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 120
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 120
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "120"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 130
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 130
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "130"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 140
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 140
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "140"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 150
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 150
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "150"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 160
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 160
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "160"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 170
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 170
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "170"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 180
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 180
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "180"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 190
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 190
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "190"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 6,
+                  "name": "MaxHealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 200
+              }
+            },
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1,
+                  "name": "HealthStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "200"
+      ]
+    }
+  ]
+}

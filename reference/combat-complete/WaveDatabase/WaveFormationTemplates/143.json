@@ -1,0 +1,28 @@
+{
+  "Id": 211731148,
+  "Name": "Small_Mini_C_Center_Armor_Landscaper",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 1,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "landscaper"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "UnitLookupKey": "buckethead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    }
+  ]
+}

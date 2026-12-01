@@ -1,0 +1,513 @@
+{
+  "Id": 1387655097,
+  "Name": "runner",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedFaction": {
+      "Faction": {
+        "number": 2,
+        "name": "Zombies"
+      }
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 5
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 1\"",
+        "\"5%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 10
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 2\"",
+        "\"10%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 15
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 3\"",
+        "\"15%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 20
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 4\"",
+        "\"20%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 25
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 5\"",
+        "\"25%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 30
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 6\"",
+        "\"30%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 35
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 7\"",
+        "\"35%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 40
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 8\"",
+        "\"40%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 45
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 9\"",
+        "\"45%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 50
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 10\"",
+        "\"50%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 55
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 11\"",
+        "\"55%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 60
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 12\"",
+        "\"60%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 65
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 13\"",
+        "\"65%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 70
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 14\"",
+        "\"70%\""
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedFaction": {
+              "Faction": {
+                "number": 2,
+                "name": "Zombies"
+              }
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 12,
+                  "name": "MovementSpeedRawStat"
+                },
+                "ValueType": {
+                  "number": 1,
+                  "name": "PercentStatBlockValueType"
+                },
+                "Value": 75
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "\"Runner 15\"",
+        "\"75%\""
+      ]
+    }
+  ]
+}

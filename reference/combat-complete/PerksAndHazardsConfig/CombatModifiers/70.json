@@ -1,0 +1,44 @@
+{
+  "Id": 992797032,
+  "Name": "rogue_hazard_spawn_polevaulter",
+  "ModType": {
+    "number": 1,
+    "name": "Hazard"
+  },
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        1148642493
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                1148642493
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierStatBlock": {
+                "Stat": {
+                  "number": 1009,
+                  "name": "DesignCustomStat9"
+                },
+                "Value": 10
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "40"
+      ]
+    }
+  ]
+}

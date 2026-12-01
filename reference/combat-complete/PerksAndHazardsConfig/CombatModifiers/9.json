@@ -1,0 +1,208 @@
+{
+  "Id": 12540257,
+  "Name": "rogue_perk_draw_closer",
+  "UnitsEffected": {
+    "UnitsEffectedIds": {
+      "UnitIds": [
+        286889748,
+        5,
+        1378765074,
+        1076434710
+      ]
+    }
+  },
+  "Tiers": [
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                286889748,
+                5,
+                1378765074,
+                1076434710
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 454611914,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticPulllDistanceStat",
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticAdditionalRangeStat",
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticEnabledStat",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticCooldownStat",
+                "Value": 10000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticPullSpeedStat",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "10"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                286889748,
+                5,
+                1378765074,
+                1076434710
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 454611914,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticPulllDistanceStat",
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticAdditionalRangeStat",
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticEnabledStat",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticCooldownStat",
+                "Value": 6000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticPullSpeedStat",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "6"
+      ]
+    },
+    {
+      "Groups": [
+        {
+          "UnitsEffected": {
+            "UnitsEffectedIds": {
+              "UnitIds": [
+                286889748,
+                5,
+                1378765074,
+                1076434710
+              ]
+            }
+          },
+          "ModifierEffects": [
+            {
+              "CombatModifierAbility": {
+                "AbilityId": 454611914,
+                "BehaviorType": {
+                  "number": 1,
+                  "name": "SecondaryAbilityType"
+                },
+                "AnimationType": {
+                  "number": 40,
+                  "name": "PassiveAbility"
+                }
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticPulllDistanceStat",
+                "Value": 100
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticAdditionalRangeStat",
+                "Value": 50
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "MagneticEnabledStat",
+                "Value": 1
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticCooldownStat",
+                "Value": 3000
+              }
+            },
+            {
+              "CombatModifierBaseStat": {
+                "Stat": "rogue_MagneticPullSpeedStat",
+                "Value": 200
+              }
+            }
+          ]
+        }
+      ],
+      "DescriptionParameters": [
+        "3"
+      ]
+    }
+  ]
+}

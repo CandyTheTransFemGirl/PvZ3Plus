@@ -1,0 +1,21 @@
+{
+  "UnitLookupKey": "volleyballzombie",
+  "Id": 109,
+  "FactionSpecificConfig": {
+    "Zombie": {
+      "BasePower": 5387,
+      "SpawnWeight": 15,
+      "FeaturedSpawnWeight": 20,
+      "HasFeaturedSpawnWeightOverride": true,
+      "SpawnRules": [
+        {
+          "SpawnCountLimit": {
+            "MaxSpawnCountPerWave": 2,
+            "MaxSpawnCountPerLevel": 15
+          }
+        }
+      ],
+      "UnitTier": 3
+    }
+  }
+}

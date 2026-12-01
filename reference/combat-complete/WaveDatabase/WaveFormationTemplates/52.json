@@ -1,0 +1,29 @@
+{
+  "Id": 1479569630,
+  "Name": "Med_<_Center_Imp_StealthImp",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "stealthimp"
+    },
+    {
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "imp"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "imp"
+    }
+  ]
+}

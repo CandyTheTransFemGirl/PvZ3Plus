@@ -1,0 +1,38 @@
+{
+  "Id": 187572725,
+  "Name": "Med_>_Center_Armor_Screen",
+  "Spawns": [
+    {
+      "SpawnLaneIndex": 2,
+      "UnitLookupKey": "screendoorzombie"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 4000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 1,
+      "SpawnDelayInMs": 8000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnLaneIndex": 3,
+      "SpawnDelayInMs": 12000,
+      "UnitLookupKey": "conehead"
+    },
+    {
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnLaneIndex": 4,
+      "SpawnDelayInMs": 16000,
+      "UnitLookupKey": "browncoat"
+    },
+    {
+      "SpawnDelayInMs": 22000,
+      "UnitLookupKey": "conehead"
+    }
+  ]
+}

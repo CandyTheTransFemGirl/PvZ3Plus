@@ -1,0 +1,47 @@
+{
+  "Id": 1537688435,
+  "LawnMowerCharges": 1,
+  "Name": "Arc01_Issue_01NEW_Level0249",
+  "BoardVisualAlias": "frontyard_5x12",
+  "BaseTemplate": {
+    "number": 3,
+    "name": "Dailyseed"
+  },
+  "BoardMechanicIds": [
+    22,
+    9,
+    5,
+    24,
+    16
+  ],
+  "CascadeTokenDistributionOverride": {},
+  "WaveDifficultyTemplateId": 2110305068,
+  "BattleGenerationTags": [
+    "AcidRain",
+    "Gravestones",
+    "Gravestones_Hard",
+    "BarrenSoil",
+    "BarrenSoil_Easy"
+  ],
+  "LoadingScreensOverrides": {},
+  "AllPossibleLayoutIds": [
+    47,
+    48,
+    49
+  ],
+  "DynamicWaveZombiePoolLookupKeys": [
+    "lineswinger",
+    "lineswingerconehead",
+    "lineswingerbuckethead",
+    "imp",
+    "counterpunch",
+    "pigeonfeeder",
+    "gargantuar"
+  ],
+  "DynamicWaveFeaturedZombieLookupKeys": [
+    "counterpunch",
+    "pigeonfeeder",
+    "gargantuar"
+  ],
+  "LawnMowerUnitLookupKey": "mo"
+}
