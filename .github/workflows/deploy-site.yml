@@ -1,0 +1,46 @@
+name: Deploy website assets
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'remastered-progress.json'
+      - 'progress.json'
+      - 'downtime.json'
+  workflow_run:
+    workflows: ['Index Almanac animations']
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages-site
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - name: Package static website
+        run: |
+          mkdir -p /tmp/pvz-site
+          git archive HEAD | tar -x -C /tmp/pvz-site
+          rm -rf /tmp/pvz-site/.github
+          touch /tmp/pvz-site/.nojekyll
+          test -f /tmp/pvz-site/index.html
+          python -m json.tool /tmp/pvz-site/animations.json > /dev/null
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: /tmp/pvz-site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
