@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 543,
+  "revision": 544,
   "level": 0,
   "stars": 0,
   "wins": 0,
@@ -238,22 +238,16 @@
       "id": "frostroot",
       "content": [
         "Frostroot",
-        "Snowy content",
-        "Frostroot Plant Pass",
-        "New plants",
-        "Swiss Stallion",
-        "Brain Freeze Basin",
-        "Snow stage zombies",
-        "Snow event"
+        "Frostroot Plant Pass"
       ],
-      "zombie": "Swiss Stallion",
       "previewOnly": true,
       "confirmed": true,
-      "releaseAt": "2026-12-12T18:00:00Z",
+      "releaseAt": "2026-12-23T17:00:00Z",
       "previewAt": "2026-12-05T18:00:00Z",
-      "passStartAt": "2026-12-12T18:00:00Z",
-      "plantObtainableAt": "2026-12-12T18:00:00Z",
-      "zombieEncounterableAt": "2026-12-12T18:00:00Z"
+      "passStartAt": "2026-12-23T17:00:00Z",
+      "plantObtainableAt": "2026-12-23T17:00:00Z",
+      "zombieEncounterableAt": "2026-12-12T18:00:00Z",
+      "passEndAt": "2027-01-12T20:00:00Z"
     },
     {
       "id": "dirtsheet20261222",
@@ -285,12 +279,13 @@
       "phase": "Release Candidate",
       "updateName": "RC 2 — Thunder Choy",
       "confirmed": true,
-      "releaseAt": "2026-12-27T22:00:00Z",
-      "previewAt": "2026-12-20T22:00:00Z",
-      "passStartAt": "2026-12-27T22:00:00Z",
-      "plantObtainableAt": "2026-12-27T22:00:00Z",
-      "zombieEncounterableAt": "2026-12-27T22:00:00Z",
-      "previewOnly": true
+      "releaseAt": "2026-12-08T17:00:00Z",
+      "previewAt": "2026-12-01T17:00:00Z",
+      "passStartAt": "2026-12-08T17:00:00Z",
+      "plantObtainableAt": "2026-12-08T17:00:00Z",
+      "zombieEncounterableAt": "2026-12-08T17:00:00Z",
+      "previewOnly": true,
+      "passEndAt": "2026-12-23T17:00:00Z"
     },
     {
       "id": "cowbell",
@@ -327,6 +322,19 @@
       "phase": "Full Release",
       "confirmed": true,
       "releaseAt": "2027-02-05T17:00:00Z"
+    },
+    {
+      "id": "snowycontent",
+      "updateName": "Snowy world",
+      "releaseAt": "2026-12-12T18:00:00Z",
+      "zombie": "Swiss Stallion",
+      "content": [
+        "Swiss Stallion",
+        "Brain Freeze Basin",
+        "Snow stage zombies",
+        "Snow event"
+      ],
+      "confirmed": true
     }
   ],
   "plantPass": {
@@ -344,17 +352,56 @@
     "endAt": "2026-12-08T16:59:00Z",
     "rewardTrack": {
       "free": {
+        "1": {
+          "coins": 500
+        },
+        "2": {
+          "gems": 10
+        },
+        "3": {
+          "decoration": "Snowballs"
+        },
         "4": {
           "meteorShards": 30
+        },
+        "5": {
+          "coins": 750
+        },
+        "6": {
+          "seedId": "umbrellaleaf",
+          "seeds": 25
         },
         "7": {
           "meteorShards": 50
         },
+        "8": {
+          "gems": 20
+        },
         "9": {
           "meteorShards": 50
         },
+        "10": {
+          "seedId": "iceberglettuce",
+          "seeds": 25
+        },
+        "11": {
+          "coins": 1000
+        },
         "12": {
           "meteorShards": 80
+        },
+        "13": {
+          "gems": 30
+        },
+        "14": {
+          "seedId": "umbrellaleaf",
+          "seeds": 25
+        },
+        "15": {
+          "coins": 1250
+        },
+        "16": {
+          "decoration": "Balloon Bouquet"
         },
         "17": {
           "plantId": "snowbellista"
@@ -362,34 +409,109 @@
         "18": {
           "meteorShards": 100
         },
+        "19": {
+          "skin": "Snow Bellista Uncommon"
+        },
         "20": {
           "meteorChunks": 20
         }
       },
       "premium": {
         "0": {
-          "plantId": "snowbellista"
+          "plantId": "snowbellista",
+          "additionalPlantIds": [
+            "coldslaw",
+            "jumbrellaleaf",
+            "umbrellaleaf",
+            "iceberglettuce"
+          ]
+        },
+        "1": {
+          "gems": 200
         },
         "2": {
           "meteorShards": 100
         },
+        "3": {
+          "coins": 1000
+        },
         "4": {
           "meteorShards": 125
+        },
+        "5": {
+          "coins": 1250
+        },
+        "6": {
+          "decoration": "Swan Sleigh"
         },
         "7": {
           "meteorShards": 150
         },
+        "8": {
+          "wild": 20
+        },
+        "9": {
+          "coins": 1500
+        },
         "10": {
           "meteorChunks": 40
+        },
+        "11": {
+          "coins": 1750
         },
         "12": {
           "meteorShards": 250
         },
+        "13": {
+          "coins": 2000
+        },
+        "14": {
+          "wild": 30
+        },
+        "15": {
+          "gems": 250
+        },
+        "16": {
+          "coins": 2500
+        },
+        "17": {
+          "wild": 50
+        },
+        "18": {
+          "decoration": "Hot Air Balloon"
+        },
         "19": {
           "meteorChunks": 80
+        },
+        "20": {
+          "skin": "Snow Bellista Rare2"
         }
       }
-    }
+    },
+    "pointThresholds": [
+      0,
+      100,
+      250,
+      400,
+      550,
+      700,
+      1055,
+      1410,
+      1765,
+      2120,
+      2475,
+      2830,
+      3185,
+      3540,
+      3895,
+      4250,
+      4605,
+      4960,
+      5315,
+      5670,
+      6025
+    ],
+    "skipCostGems": 170
   },
   "plantPassRules": {
     "featuredPlantUnlock": "pass-only while featured pass active",
@@ -403,18 +525,103 @@
     "rankPointCosts": [
       {
         "from": 1,
+        "to": 1,
+        "points": 100
+      },
+      {
+        "from": 2,
+        "to": 2,
+        "points": 150
+      },
+      {
+        "from": 3,
+        "to": 3,
+        "points": 150
+      },
+      {
+        "from": 4,
+        "to": 4,
+        "points": 150
+      },
+      {
+        "from": 5,
+        "to": 5,
+        "points": 150
+      },
+      {
+        "from": 6,
+        "to": 6,
+        "points": 355
+      },
+      {
+        "from": 7,
+        "to": 7,
+        "points": 355
+      },
+      {
+        "from": 8,
+        "to": 8,
+        "points": 355
+      },
+      {
+        "from": 9,
+        "to": 9,
+        "points": 355
+      },
+      {
+        "from": 10,
         "to": 10,
-        "points": 200
+        "points": 355
       },
       {
         "from": 11,
+        "to": 11,
+        "points": 355
+      },
+      {
+        "from": 12,
+        "to": 12,
+        "points": 355
+      },
+      {
+        "from": 13,
+        "to": 13,
+        "points": 355
+      },
+      {
+        "from": 14,
+        "to": 14,
+        "points": 355
+      },
+      {
+        "from": 15,
+        "to": 15,
+        "points": 355
+      },
+      {
+        "from": 16,
         "to": 16,
-        "points": 350
+        "points": 355
       },
       {
         "from": 17,
-        "to": null,
-        "points": 450
+        "to": 17,
+        "points": 355
+      },
+      {
+        "from": 18,
+        "to": 18,
+        "points": 355
+      },
+      {
+        "from": 19,
+        "to": 19,
+        "points": 355
+      },
+      {
+        "from": 20,
+        "to": 20,
+        "points": 355
       }
     ],
     "questRefreshHours": 5,
@@ -25716,17 +25923,45 @@
     },
     "frostroot": {
       "previewAt": "2026-12-05T18:00:00Z",
-      "releaseAt": "2026-12-12T18:00:00Z",
-      "passStartAt": "2026-12-12T18:00:00Z",
-      "plantObtainableAt": "2026-12-12T18:00:00Z",
+      "releaseAt": "2026-12-23T17:00:00Z",
+      "passStartAt": "2026-12-23T17:00:00Z",
+      "plantObtainableAt": "2026-12-23T17:00:00Z",
       "group": "Upcoming"
     },
     "thunderchoy": {
-      "previewAt": "2026-12-20T22:00:00Z",
-      "releaseAt": "2026-12-27T22:00:00Z",
-      "passStartAt": "2026-12-27T22:00:00Z",
-      "plantObtainableAt": "2026-12-27T22:00:00Z",
+      "previewAt": "2026-12-01T17:00:00Z",
+      "releaseAt": "2026-12-08T17:00:00Z",
+      "passStartAt": "2026-12-08T17:00:00Z",
+      "plantObtainableAt": "2026-12-08T17:00:00Z",
       "group": "Tier 3"
+    },
+    "swissstallion": {
+      "releaseAt": "2026-12-12T18:00:00Z",
+      "zombieEncounterableAt": "2026-12-12T18:00:00Z"
+    },
+    "snowybrowncoat": {
+      "releaseAt": "2026-12-12T18:00:00Z"
+    },
+    "snowybuckethead": {
+      "releaseAt": "2026-12-12T18:00:00Z"
+    },
+    "snowyconehead": {
+      "releaseAt": "2026-12-12T18:00:00Z"
+    },
+    "snowyflagzombie": {
+      "releaseAt": "2026-12-12T18:00:00Z"
+    },
+    "snowmachineimp": {
+      "releaseAt": "2026-12-12T18:00:00Z"
+    },
+    "snowmanimps": {
+      "releaseAt": "2026-12-12T18:00:00Z"
+    },
+    "snowfortgarg": {
+      "releaseAt": "2026-12-12T18:00:00Z"
+    },
+    "iceclimberzombie": {
+      "releaseAt": "2026-12-12T18:00:00Z"
     }
   },
   "adventureMaxLevel": null,
@@ -26056,5 +26291,374 @@
   },
   "plantExpansionUpdate": {
     "releaseAt": "2026-12-08T17:00:00Z"
+  },
+  "plantPassDefinitions": {
+    "snowbellista": {
+      "featured": "Snow-Bellista",
+      "freeUnlockRank": 17,
+      "premiumUnlockRank": 0,
+      "maxRank": 20,
+      "rank": 0,
+      "points": 0,
+      "premium": false,
+      "claimed": [],
+      "exclusiveUnlock": true,
+      "seedUnlockAllowed": false,
+      "seedUnlockAllowedAfterExpiry": true,
+      "endAt": "2026-12-08T16:59:00Z",
+      "rewardTrack": {
+        "free": {
+          "1": {
+            "coins": 500
+          },
+          "2": {
+            "gems": 10
+          },
+          "3": {
+            "decoration": "Snowballs"
+          },
+          "4": {
+            "meteorShards": 30
+          },
+          "5": {
+            "coins": 750
+          },
+          "6": {
+            "seedId": "umbrellaleaf",
+            "seeds": 25
+          },
+          "7": {
+            "meteorShards": 50
+          },
+          "8": {
+            "gems": 20
+          },
+          "9": {
+            "meteorShards": 50
+          },
+          "10": {
+            "seedId": "iceberglettuce",
+            "seeds": 25
+          },
+          "11": {
+            "coins": 1000
+          },
+          "12": {
+            "meteorShards": 80
+          },
+          "13": {
+            "gems": 30
+          },
+          "14": {
+            "seedId": "umbrellaleaf",
+            "seeds": 25
+          },
+          "15": {
+            "coins": 1250
+          },
+          "16": {
+            "decoration": "Balloon Bouquet"
+          },
+          "17": {
+            "plantId": "snowbellista"
+          },
+          "18": {
+            "meteorShards": 100
+          },
+          "19": {
+            "skin": "Snow Bellista Uncommon"
+          },
+          "20": {
+            "meteorChunks": 20
+          }
+        },
+        "premium": {
+          "0": {
+            "plantId": "snowbellista",
+            "additionalPlantIds": [
+              "coldslaw",
+              "jumbrellaleaf",
+              "umbrellaleaf",
+              "iceberglettuce"
+            ]
+          },
+          "1": {
+            "gems": 200
+          },
+          "2": {
+            "meteorShards": 100
+          },
+          "3": {
+            "coins": 1000
+          },
+          "4": {
+            "meteorShards": 125
+          },
+          "5": {
+            "coins": 1250
+          },
+          "6": {
+            "decoration": "Swan Sleigh"
+          },
+          "7": {
+            "meteorShards": 150
+          },
+          "8": {
+            "wild": 20
+          },
+          "9": {
+            "coins": 1500
+          },
+          "10": {
+            "meteorChunks": 40
+          },
+          "11": {
+            "coins": 1750
+          },
+          "12": {
+            "meteorShards": 250
+          },
+          "13": {
+            "coins": 2000
+          },
+          "14": {
+            "wild": 30
+          },
+          "15": {
+            "gems": 250
+          },
+          "16": {
+            "coins": 2500
+          },
+          "17": {
+            "wild": 50
+          },
+          "18": {
+            "decoration": "Hot Air Balloon"
+          },
+          "19": {
+            "meteorChunks": 80
+          },
+          "20": {
+            "skin": "Snow Bellista Rare2"
+          }
+        }
+      },
+      "pointThresholds": [
+        0,
+        100,
+        250,
+        400,
+        550,
+        700,
+        1055,
+        1410,
+        1765,
+        2120,
+        2475,
+        2830,
+        3185,
+        3540,
+        3895,
+        4250,
+        4605,
+        4960,
+        5315,
+        5670,
+        6025
+      ],
+      "skipCostGems": 170
+    },
+    "thunderchoy": {
+      "featured": "Thunder Choy",
+      "startAt": "2026-12-08T17:00:00Z",
+      "endAt": "2026-12-23T17:00:00Z",
+      "maxRank": 20,
+      "freeUnlockRank": 17,
+      "premiumUnlockRank": 0,
+      "pointThresholds": [
+        0,
+        100,
+        250,
+        400,
+        550,
+        700,
+        1125,
+        1550,
+        1975,
+        2400,
+        2825,
+        3250,
+        3675,
+        4100,
+        4525,
+        4950,
+        5375,
+        5800,
+        6225,
+        6650,
+        7075
+      ],
+      "rewardTrack": {
+        "free": {
+          "1": {
+            "gems": 10
+          },
+          "2": {
+            "item": "Vasebreaker Hammer",
+            "quantity": 1
+          },
+          "3": {
+            "decoration": "Gymna-Z-um Base"
+          },
+          "4": {
+            "meteorShards": 10
+          },
+          "5": {
+            "coins": 1000
+          },
+          "6": {
+            "seedId": "bopchoy",
+            "seeds": 25
+          },
+          "7": {
+            "meteorShards": 10
+          },
+          "8": {
+            "item": "Decombobulizer",
+            "quantity": 1
+          },
+          "9": {
+            "meteorShards": 10
+          },
+          "10": {
+            "seedId": "tanglekelp",
+            "seeds": 25
+          },
+          "11": {
+            "coins": 1500
+          },
+          "12": {
+            "meteorShards": 10
+          },
+          "13": {
+            "item": "Sod Square",
+            "quantity": 3
+          },
+          "14": {
+            "seedId": "bopchoy",
+            "seeds": 25
+          },
+          "15": {
+            "coins": 3000
+          },
+          "16": {
+            "decoration": "Strongman Standee"
+          },
+          "17": {
+            "plantId": "thunderchoy"
+          },
+          "18": {
+            "meteorShards": 20
+          },
+          "19": {
+            "gems": 30
+          },
+          "20": {
+            "skin": "Thunder Choy Uncommon"
+          }
+        },
+        "premium": {
+          "0": {
+            "plantId": "thunderchoy",
+            "additionalPlantIds": [
+              "buzzchoy",
+              "wranglekelp",
+              "bopchoy",
+              "tanglekelp"
+            ]
+          },
+          "1": {
+            "gems": 200
+          },
+          "2": {
+            "meteorShards": 10
+          },
+          "3": {
+            "decoration": "Gymna-Z-um Roof"
+          },
+          "4": {
+            "meteorShards": 10
+          },
+          "5": {
+            "coins": 1500
+          },
+          "6": {
+            "seedId": "bopchoy",
+            "seeds": 50
+          },
+          "7": {
+            "meteorShards": 20
+          },
+          "8": {
+            "item": "Golden Shovel",
+            "quantity": 3
+          },
+          "9": {
+            "coins": 2000
+          },
+          "10": {
+            "seedId": "tanglekelp",
+            "seeds": 50
+          },
+          "11": {
+            "coins": 3000
+          },
+          "12": {
+            "meteorShards": 20
+          },
+          "13": {
+            "coins": 3300
+          },
+          "14": {
+            "seedId": "bopchoy",
+            "seeds": 50
+          },
+          "15": {
+            "meteorShards": 20
+          },
+          "16": {
+            "coins": 4000
+          },
+          "17": {
+            "gems": 300
+          },
+          "18": {
+            "decoration": "Electric Punching Bag"
+          },
+          "19": {
+            "meteorChunks": 5
+          },
+          "20": {
+            "skin": "Thunder Choy Rare2"
+          }
+        }
+      },
+      "skipCostGems": 170,
+      "exclusiveUnlock": true,
+      "seedUnlockAllowed": false,
+      "seedUnlockAllowedAfterExpiry": true
+    },
+    "frostroot": {
+      "featured": "Frost Root",
+      "startAt": "2026-12-23T17:00:00Z",
+      "endAt": "2027-01-12T20:00:00Z",
+      "rewardTrackPending": true
+    },
+    "cowbell": {
+      "featured": "Cowbell",
+      "startAt": "2027-01-12T20:00:00Z",
+      "rewardTrackPending": true
+    }
   }
 }
