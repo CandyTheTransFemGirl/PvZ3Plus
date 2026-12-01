@@ -1,0 +1,2336 @@
+{
+  "147": {
+    "trip": "MainAdventure",
+    "level_index": 146,
+    "day": 20784,
+    "difficulty_tier": 0,
+    "battle_id": 388538260,
+    "battle": "Arc01_Issue_01_Level0315_preSL",
+    "seed": 699606975,
+    "seeded": true,
+    "layout_id": 83,
+    "rating": 13667,
+    "level_tier": 0,
+    "waves": [
+      {
+        "kind": "dynamic",
+        "start_ms": 0,
+        "end_ms": 1000,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            132,
+            1
+          ]
+        ],
+        "tier": 1,
+        "budget": 300,
+        "tier_limit": 1,
+        "lanes": 1,
+        "duration_ms": 1000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 1500,
+        "end_ms": 17500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            6327,
+            3
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 17500,
+        "end_ms": 33500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            25509,
+            1
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 33500,
+        "end_ms": 49500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            49005,
+            4
+          ]
+        ],
+        "tier": 3,
+        "budget": 368,
+        "tier_limit": 1,
+        "lanes": 3,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 49500,
+        "end_ms": 65500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 4
+        },
+        "spawns": [
+          [
+            "browncoat",
+            51617,
+            3
+          ],
+          [
+            "browncoat",
+            61491,
+            1
+          ],
+          [
+            "browncoat",
+            63437,
+            2
+          ],
+          [
+            "browncoat",
+            63872,
+            3
+          ]
+        ],
+        "tier": 4,
+        "budget": 1180,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 65500,
+        "end_ms": 81500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "browncoat": 4,
+          "conehead": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            67362,
+            0
+          ],
+          [
+            "browncoat",
+            69362,
+            4
+          ],
+          [
+            "browncoat",
+            73224,
+            0
+          ],
+          [
+            "conehead",
+            73776,
+            4
+          ],
+          [
+            "browncoat",
+            77086,
+            3
+          ],
+          [
+            "browncoat",
+            81500,
+            0
+          ]
+        ],
+        "tier": 13,
+        "budget": 1663,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 81500,
+        "end_ms": 97500,
+        "huge": false,
+        "zombies": {
+          "conehead": 1,
+          "browncoat": 2
+        },
+        "spawns": [
+          [
+            "conehead",
+            84308,
+            3
+          ],
+          [
+            "browncoat",
+            88266,
+            1
+          ],
+          [
+            "browncoat",
+            94979,
+            1
+          ]
+        ],
+        "tier": 6,
+        "budget": 1300,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 97500,
+        "end_ms": 113500,
+        "huge": false,
+        "zombies": {
+          "conehead": 1,
+          "browncoat": 2
+        },
+        "spawns": [
+          [
+            "conehead",
+            100989,
+            1
+          ],
+          [
+            "browncoat",
+            103629,
+            1
+          ],
+          [
+            "browncoat",
+            107292,
+            3
+          ]
+        ],
+        "tier": 7,
+        "budget": 1300,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 113500,
+        "end_ms": 129500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 2,
+          "conehead": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            116989,
+            3
+          ],
+          [
+            "conehead",
+            125491,
+            1
+          ],
+          [
+            "browncoat",
+            126501,
+            4
+          ]
+        ],
+        "tier": 8,
+        "budget": 1300,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 129500,
+        "end_ms": 145500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "goalie": 2,
+          "buckethead": 3,
+          "polevaulter": 1,
+          "conehead": 2,
+          "browncoat": 1,
+          "pigeonfeeder": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            131362,
+            0
+          ],
+          [
+            "goalie",
+            133362,
+            1
+          ],
+          [
+            "buckethead",
+            134466,
+            1
+          ],
+          [
+            "polevaulter",
+            136672,
+            4
+          ],
+          [
+            "goalie",
+            137224,
+            3
+          ],
+          [
+            "buckethead",
+            137776,
+            1
+          ],
+          [
+            "conehead",
+            138879,
+            0
+          ],
+          [
+            "browncoat",
+            139983,
+            2
+          ],
+          [
+            "conehead",
+            141638,
+            1
+          ],
+          [
+            "buckethead",
+            143845,
+            1
+          ],
+          [
+            "pigeonfeeder",
+            144397,
+            4
+          ]
+        ],
+        "tier": 26,
+        "budget": 12199,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 145500,
+        "end_ms": 161500,
+        "huge": false,
+        "zombies": {
+          "conehead": 2,
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "conehead",
+            148989,
+            2
+          ],
+          [
+            "conehead",
+            153509,
+            0
+          ],
+          [
+            "browncoat",
+            158004,
+            0
+          ]
+        ],
+        "tier": 10,
+        "budget": 1543,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 161500,
+        "end_ms": 177500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 3,
+          "conehead": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            161500,
+            3
+          ],
+          [
+            "conehead",
+            166327,
+            0
+          ],
+          [
+            "browncoat",
+            168266,
+            4
+          ],
+          [
+            "browncoat",
+            176662,
+            4
+          ]
+        ],
+        "tier": 11,
+        "budget": 1543,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 177500,
+        "end_ms": 193500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 4,
+          "conehead": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            180989,
+            1
+          ],
+          [
+            "browncoat",
+            185509,
+            0
+          ],
+          [
+            "browncoat",
+            186115,
+            4
+          ],
+          [
+            "browncoat",
+            192282,
+            2
+          ],
+          [
+            "conehead",
+            193500,
+            0
+          ]
+        ],
+        "tier": 12,
+        "budget": 1663,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 193500,
+        "end_ms": 211500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "conehead": 7,
+          "buckethead": 4,
+          "browncoat": 9,
+          "pigeonfeeder": 2,
+          "goalie": 2,
+          "polevaulter": 3
+        },
+        "spawns": [
+          [
+            "flag",
+            193500,
+            3
+          ],
+          [
+            "conehead",
+            195500,
+            4
+          ],
+          [
+            "conehead",
+            196603,
+            3
+          ],
+          [
+            "buckethead",
+            197155,
+            3
+          ],
+          [
+            "browncoat",
+            197707,
+            4
+          ],
+          [
+            "pigeonfeeder",
+            198259,
+            2
+          ],
+          [
+            "buckethead",
+            198810,
+            3
+          ],
+          [
+            "conehead",
+            199362,
+            2
+          ],
+          [
+            "browncoat",
+            199914,
+            0
+          ],
+          [
+            "goalie",
+            200466,
+            4
+          ],
+          [
+            "buckethead",
+            201017,
+            4
+          ],
+          [
+            "pigeonfeeder",
+            202121,
+            1
+          ],
+          [
+            "browncoat",
+            202672,
+            2
+          ],
+          [
+            "browncoat",
+            203224,
+            2
+          ],
+          [
+            "conehead",
+            204879,
+            0
+          ],
+          [
+            "conehead",
+            205431,
+            0
+          ],
+          [
+            "polevaulter",
+            205431,
+            4
+          ],
+          [
+            "goalie",
+            205983,
+            0
+          ],
+          [
+            "polevaulter",
+            206534,
+            2
+          ],
+          [
+            "polevaulter",
+            206534,
+            4
+          ],
+          [
+            "browncoat",
+            207086,
+            2
+          ],
+          [
+            "browncoat",
+            207638,
+            4
+          ],
+          [
+            "conehead",
+            208190,
+            1
+          ],
+          [
+            "conehead",
+            208741,
+            2
+          ],
+          [
+            "browncoat",
+            209293,
+            4
+          ],
+          [
+            "browncoat",
+            210397,
+            0
+          ],
+          [
+            "buckethead",
+            210948,
+            2
+          ],
+          [
+            "browncoat",
+            211500,
+            1
+          ]
+        ],
+        "tier": 39,
+        "budget": 23810,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 210500,
+        "end_ms": 226500,
+        "huge": false,
+        "zombies": {
+          "conehead": 2,
+          "browncoat": 2
+        },
+        "spawns": [
+          [
+            "conehead",
+            211214,
+            4
+          ],
+          [
+            "conehead",
+            218509,
+            3
+          ],
+          [
+            "browncoat",
+            224872,
+            0
+          ],
+          [
+            "browncoat",
+            225282,
+            2
+          ]
+        ],
+        "tier": 14,
+        "budget": 1663,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 226500,
+        "end_ms": 242500,
+        "huge": false,
+        "zombies": {
+          "conehead": 2,
+          "browncoat": 4
+        },
+        "spawns": [
+          [
+            "conehead",
+            233266,
+            0
+          ],
+          [
+            "browncoat",
+            234509,
+            0
+          ],
+          [
+            "browncoat",
+            236292,
+            1
+          ],
+          [
+            "browncoat",
+            239004,
+            1
+          ],
+          [
+            "conehead",
+            240872,
+            3
+          ],
+          [
+            "browncoat",
+            242005,
+            3
+          ]
+        ],
+        "tier": 15,
+        "budget": 2360,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 242500,
+        "end_ms": 260500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "buckethead": 11,
+          "browncoat": 13,
+          "conehead": 8,
+          "polevaulter": 3,
+          "goalie": 2,
+          "pigeonfeeder": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            242500,
+            0
+          ],
+          [
+            "buckethead",
+            244500,
+            2
+          ],
+          [
+            "browncoat",
+            245052,
+            4
+          ],
+          [
+            "buckethead",
+            245052,
+            1
+          ],
+          [
+            "conehead",
+            245603,
+            1
+          ],
+          [
+            "browncoat",
+            246155,
+            3
+          ],
+          [
+            "conehead",
+            246155,
+            1
+          ],
+          [
+            "browncoat",
+            246707,
+            4
+          ],
+          [
+            "browncoat",
+            247259,
+            1
+          ],
+          [
+            "browncoat",
+            247259,
+            1
+          ],
+          [
+            "conehead",
+            247810,
+            0
+          ],
+          [
+            "buckethead",
+            248362,
+            0
+          ],
+          [
+            "buckethead",
+            248914,
+            3
+          ],
+          [
+            "buckethead",
+            249466,
+            2
+          ],
+          [
+            "conehead",
+            250017,
+            1
+          ],
+          [
+            "conehead",
+            250017,
+            1
+          ],
+          [
+            "browncoat",
+            250569,
+            0
+          ],
+          [
+            "polevaulter",
+            251121,
+            4
+          ],
+          [
+            "browncoat",
+            251672,
+            4
+          ],
+          [
+            "conehead",
+            252224,
+            4
+          ],
+          [
+            "buckethead",
+            252224,
+            1
+          ],
+          [
+            "browncoat",
+            252224,
+            0
+          ],
+          [
+            "buckethead",
+            252776,
+            0
+          ],
+          [
+            "browncoat",
+            253328,
+            4
+          ],
+          [
+            "polevaulter",
+            253328,
+            4
+          ],
+          [
+            "buckethead",
+            253879,
+            1
+          ],
+          [
+            "browncoat",
+            254431,
+            2
+          ],
+          [
+            "browncoat",
+            254431,
+            4
+          ],
+          [
+            "goalie",
+            254983,
+            2
+          ],
+          [
+            "buckethead",
+            255534,
+            1
+          ],
+          [
+            "buckethead",
+            255534,
+            3
+          ],
+          [
+            "pigeonfeeder",
+            256086,
+            1
+          ],
+          [
+            "pigeonfeeder",
+            256638,
+            4
+          ],
+          [
+            "browncoat",
+            257190,
+            3
+          ],
+          [
+            "polevaulter",
+            257741,
+            3
+          ],
+          [
+            "conehead",
+            258293,
+            4
+          ],
+          [
+            "goalie",
+            258845,
+            2
+          ],
+          [
+            "buckethead",
+            259397,
+            4
+          ],
+          [
+            "browncoat",
+            259948,
+            1
+          ],
+          [
+            "conehead",
+            260500,
+            3
+          ]
+        ],
+        "tier": 49,
+        "budget": 30984,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 268500,
+        "end_ms": 284500,
+        "huge": false,
+        "zombies": {
+          "conehead": 1,
+          "polevaulter": 1,
+          "browncoat": 2
+        },
+        "spawns": [
+          [
+            "conehead",
+            273983,
+            1
+          ],
+          [
+            "polevaulter",
+            276509,
+            3
+          ],
+          [
+            "browncoat",
+            277115,
+            2
+          ],
+          [
+            "browncoat",
+            283662,
+            0
+          ]
+        ],
+        "tier": 18,
+        "budget": 2727,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 284500,
+        "end_ms": 300500,
+        "huge": false,
+        "zombies": {
+          "pigeonfeeder": 1
+        },
+        "spawns": [
+          [
+            "pigeonfeeder",
+            289983,
+            3
+          ]
+        ],
+        "tier": 19,
+        "budget": 2835,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 300500,
+        "end_ms": 322500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "browncoat": 28,
+          "conehead": 16,
+          "buckethead": 27,
+          "pigeonfeeder": 2,
+          "goalie": 2,
+          "polevaulter": 3
+        },
+        "spawns": [
+          [
+            "flag",
+            300500,
+            0
+          ],
+          [
+            "browncoat",
+            302500,
+            1
+          ],
+          [
+            "browncoat",
+            302500,
+            3
+          ],
+          [
+            "conehead",
+            302500,
+            2
+          ],
+          [
+            "buckethead",
+            303190,
+            2
+          ],
+          [
+            "browncoat",
+            303190,
+            4
+          ],
+          [
+            "browncoat",
+            303190,
+            0
+          ],
+          [
+            "conehead",
+            303879,
+            4
+          ],
+          [
+            "conehead",
+            303879,
+            3
+          ],
+          [
+            "browncoat",
+            303879,
+            3
+          ],
+          [
+            "buckethead",
+            303879,
+            0
+          ],
+          [
+            "pigeonfeeder",
+            304569,
+            4
+          ],
+          [
+            "browncoat",
+            304569,
+            2
+          ],
+          [
+            "goalie",
+            305259,
+            0
+          ],
+          [
+            "buckethead",
+            305259,
+            2
+          ],
+          [
+            "browncoat",
+            305948,
+            4
+          ],
+          [
+            "buckethead",
+            306638,
+            1
+          ],
+          [
+            "conehead",
+            306638,
+            4
+          ],
+          [
+            "buckethead",
+            307328,
+            1
+          ],
+          [
+            "buckethead",
+            307328,
+            0
+          ],
+          [
+            "buckethead",
+            307328,
+            0
+          ],
+          [
+            "buckethead",
+            307328,
+            3
+          ],
+          [
+            "buckethead",
+            307328,
+            2
+          ],
+          [
+            "buckethead",
+            308017,
+            0
+          ],
+          [
+            "pigeonfeeder",
+            308017,
+            4
+          ],
+          [
+            "buckethead",
+            308017,
+            3
+          ],
+          [
+            "conehead",
+            308707,
+            2
+          ],
+          [
+            "browncoat",
+            308707,
+            3
+          ],
+          [
+            "conehead",
+            308707,
+            1
+          ],
+          [
+            "browncoat",
+            308707,
+            0
+          ],
+          [
+            "browncoat",
+            309397,
+            0
+          ],
+          [
+            "buckethead",
+            309397,
+            4
+          ],
+          [
+            "conehead",
+            309397,
+            2
+          ],
+          [
+            "conehead",
+            309397,
+            2
+          ],
+          [
+            "buckethead",
+            310086,
+            1
+          ],
+          [
+            "browncoat",
+            310086,
+            3
+          ],
+          [
+            "browncoat",
+            310776,
+            4
+          ],
+          [
+            "conehead",
+            310776,
+            3
+          ],
+          [
+            "browncoat",
+            310776,
+            1
+          ],
+          [
+            "browncoat",
+            310776,
+            0
+          ],
+          [
+            "buckethead",
+            311466,
+            2
+          ],
+          [
+            "buckethead",
+            312155,
+            0
+          ],
+          [
+            "buckethead",
+            312155,
+            3
+          ],
+          [
+            "conehead",
+            312155,
+            1
+          ],
+          [
+            "browncoat",
+            312845,
+            1
+          ],
+          [
+            "buckethead",
+            312845,
+            3
+          ],
+          [
+            "polevaulter",
+            312845,
+            0
+          ],
+          [
+            "polevaulter",
+            312845,
+            0
+          ],
+          [
+            "browncoat",
+            313534,
+            3
+          ],
+          [
+            "browncoat",
+            313534,
+            1
+          ],
+          [
+            "buckethead",
+            314224,
+            0
+          ],
+          [
+            "buckethead",
+            314224,
+            4
+          ],
+          [
+            "browncoat",
+            314224,
+            2
+          ],
+          [
+            "buckethead",
+            314224,
+            1
+          ],
+          [
+            "polevaulter",
+            314224,
+            0
+          ],
+          [
+            "browncoat",
+            314914,
+            4
+          ],
+          [
+            "buckethead",
+            314914,
+            1
+          ],
+          [
+            "browncoat",
+            315603,
+            3
+          ],
+          [
+            "conehead",
+            315603,
+            0
+          ],
+          [
+            "browncoat",
+            315603,
+            4
+          ],
+          [
+            "buckethead",
+            316293,
+            0
+          ],
+          [
+            "buckethead",
+            316293,
+            3
+          ],
+          [
+            "buckethead",
+            316983,
+            2
+          ],
+          [
+            "conehead",
+            316983,
+            4
+          ],
+          [
+            "buckethead",
+            316983,
+            1
+          ],
+          [
+            "conehead",
+            317672,
+            0
+          ],
+          [
+            "conehead",
+            317672,
+            3
+          ],
+          [
+            "buckethead",
+            318362,
+            1
+          ],
+          [
+            "browncoat",
+            319052,
+            2
+          ],
+          [
+            "browncoat",
+            319052,
+            3
+          ],
+          [
+            "goalie",
+            319741,
+            0
+          ],
+          [
+            "browncoat",
+            320431,
+            1
+          ],
+          [
+            "browncoat",
+            320431,
+            3
+          ],
+          [
+            "conehead",
+            321121,
+            1
+          ],
+          [
+            "buckethead",
+            321121,
+            3
+          ],
+          [
+            "conehead",
+            321810,
+            0
+          ],
+          [
+            "browncoat",
+            321810,
+            2
+          ],
+          [
+            "browncoat",
+            321810,
+            2
+          ],
+          [
+            "browncoat",
+            322500,
+            2
+          ]
+        ],
+        "tier": 60,
+        "budget": 52073,
+        "tier_limit": 4,
+        "lanes": 5,
+        "duration_ms": 20000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      }
+    ],
+    "prespawned_zombies": {},
+    "zombies": {
+      "browncoat": 85,
+      "flag": 5,
+      "conehead": 46,
+      "goalie": 8,
+      "buckethead": 45,
+      "polevaulter": 11,
+      "pigeonfeeder": 8
+    },
+    "length_ms": 322500
+  }
+}

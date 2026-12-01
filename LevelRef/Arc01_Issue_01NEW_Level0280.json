@@ -1,0 +1,1245 @@
+{
+  "280": {
+    "trip": "MainAdventure",
+    "level_index": 279,
+    "day": 20784,
+    "difficulty_tier": 0,
+    "battle_id": 1151842599,
+    "battle": "Arc01_Issue_01NEW_Level0280",
+    "seed": 1102891466,
+    "seeded": true,
+    "layout_id": 425,
+    "rating": 6750,
+    "level_tier": 0,
+    "waves": [
+      {
+        "kind": "dynamic",
+        "start_ms": 0,
+        "end_ms": 1000,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            343,
+            3
+          ]
+        ],
+        "tier": 1,
+        "budget": 300,
+        "tier_limit": 1,
+        "lanes": 1,
+        "duration_ms": 1000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 1500,
+        "end_ms": 17500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            11862,
+            4
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 17500,
+        "end_ms": 33500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            33500,
+            4
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 33500,
+        "end_ms": 49500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            35617,
+            1
+          ]
+        ],
+        "tier": 3,
+        "budget": 368,
+        "tier_limit": 1,
+        "lanes": 3,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 49500,
+        "end_ms": 65500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 4
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            52989,
+            3
+          ],
+          [
+            "duckytubezombie",
+            54983,
+            4
+          ],
+          [
+            "duckytubezombie",
+            56893,
+            1
+          ],
+          [
+            "duckytubezombie",
+            58115,
+            4
+          ]
+        ],
+        "tier": 4,
+        "budget": 1212,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 65500,
+        "end_ms": 81500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "stealthimp": 1,
+          "duckytubezombie": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            67914,
+            4
+          ],
+          [
+            "stealthimp",
+            69914,
+            2
+          ],
+          [
+            "duckytubezombie",
+            80948,
+            3
+          ]
+        ],
+        "tier": 13,
+        "budget": 1704,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 81500,
+        "end_ms": 97500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 3,
+          "duckytubeconehead": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            81500,
+            1
+          ],
+          [
+            "duckytubeconehead",
+            84989,
+            1
+          ],
+          [
+            "duckytubezombie",
+            97005,
+            2
+          ],
+          [
+            "duckytubezombie",
+            97299,
+            4
+          ]
+        ],
+        "tier": 6,
+        "budget": 1332,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 97500,
+        "end_ms": 113500,
+        "huge": false,
+        "zombies": {
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "stealthimp",
+            101663,
+            0
+          ]
+        ],
+        "tier": 7,
+        "budget": 1332,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 113500,
+        "end_ms": 129500,
+        "huge": false,
+        "zombies": {
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "stealthimp",
+            125491,
+            3
+          ]
+        ],
+        "tier": 8,
+        "budget": 1332,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 129500,
+        "end_ms": 145500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "zscoutimpflag": 1,
+          "duckytubeconehead": 1,
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            134672,
+            1
+          ],
+          [
+            "zscoutimpflag",
+            136672,
+            0
+          ],
+          [
+            "duckytubeconehead",
+            139431,
+            2
+          ],
+          [
+            "stealthimp",
+            142190,
+            4
+          ]
+        ],
+        "tier": 26,
+        "budget": 4494,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 145500,
+        "end_ms": 161500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 1,
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            154115,
+            1
+          ],
+          [
+            "stealthimp",
+            154709,
+            2
+          ]
+        ],
+        "tier": 10,
+        "budget": 1584,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 161500,
+        "end_ms": 177500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 1,
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            166983,
+            0
+          ],
+          [
+            "stealthimp",
+            170115,
+            0
+          ]
+        ],
+        "tier": 11,
+        "budget": 1584,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 177500,
+        "end_ms": 193500,
+        "huge": false,
+        "zombies": {
+          "stealthimp": 1,
+          "duckytubezombie": 1
+        },
+        "spawns": [
+          [
+            "stealthimp",
+            181663,
+            1
+          ],
+          [
+            "duckytubezombie",
+            186709,
+            4
+          ]
+        ],
+        "tier": 12,
+        "budget": 1704,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 193500,
+        "end_ms": 209500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "duckytubezombie": 3,
+          "duckytubeconehead": 1,
+          "zscoutimpflag": 2,
+          "duckytubebuckethead": 2,
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            197569,
+            3
+          ],
+          [
+            "duckytubezombie",
+            199569,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            200672,
+            2
+          ],
+          [
+            "zscoutimpflag",
+            201776,
+            2
+          ],
+          [
+            "duckytubezombie",
+            203431,
+            0
+          ],
+          [
+            "duckytubezombie",
+            206190,
+            1
+          ],
+          [
+            "duckytubebuckethead",
+            207293,
+            2
+          ],
+          [
+            "stealthimp",
+            208397,
+            1
+          ],
+          [
+            "duckytubebuckethead",
+            208948,
+            3
+          ],
+          [
+            "zscoutimpflag",
+            209500,
+            1
+          ]
+        ],
+        "tier": 39,
+        "budget": 9265,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 210500,
+        "end_ms": 226500,
+        "huge": false,
+        "zombies": {
+          "stealthimp": 1,
+          "duckytubezombie": 1
+        },
+        "spawns": [
+          [
+            "stealthimp",
+            213308,
+            1
+          ],
+          [
+            "duckytubezombie",
+            215327,
+            1
+          ]
+        ],
+        "tier": 14,
+        "budget": 1704,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 226500,
+        "end_ms": 242500,
+        "huge": false,
+        "zombies": {
+          "duckytubeconehead": 1,
+          "duckytubezombie": 3,
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "duckytubeconehead",
+            228617,
+            1
+          ],
+          [
+            "duckytubezombie",
+            229989,
+            3
+          ],
+          [
+            "duckytubezombie",
+            237963,
+            1
+          ],
+          [
+            "stealthimp",
+            238491,
+            2
+          ],
+          [
+            "duckytubezombie",
+            241282,
+            2
+          ]
+        ],
+        "tier": 15,
+        "budget": 2544,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 242500,
+        "end_ms": 259948,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "zscoutimpflag": 1,
+          "duckytubebuckethead": 4,
+          "duckytubeconehead": 6,
+          "duckytubezombie": 4,
+          "stealthimp": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            242500,
+            4
+          ],
+          [
+            "zscoutimpflag",
+            244500,
+            2
+          ],
+          [
+            "duckytubebuckethead",
+            246155,
+            4
+          ],
+          [
+            "duckytubeconehead",
+            247259,
+            2
+          ],
+          [
+            "duckytubeconehead",
+            248362,
+            1
+          ],
+          [
+            "duckytubebuckethead",
+            249466,
+            3
+          ],
+          [
+            "duckytubebuckethead",
+            251121,
+            2
+          ],
+          [
+            "duckytubezombie",
+            251672,
+            1
+          ],
+          [
+            "duckytubezombie",
+            252224,
+            0
+          ],
+          [
+            "stealthimp",
+            252776,
+            2
+          ],
+          [
+            "duckytubeconehead",
+            253328,
+            1
+          ],
+          [
+            "duckytubeconehead",
+            253879,
+            2
+          ],
+          [
+            "duckytubeconehead",
+            254431,
+            2
+          ],
+          [
+            "duckytubezombie",
+            254983,
+            3
+          ],
+          [
+            "duckytubezombie",
+            257190,
+            3
+          ],
+          [
+            "duckytubebuckethead",
+            258845,
+            0
+          ],
+          [
+            "stealthimp",
+            259397,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            259948,
+            4
+          ]
+        ],
+        "tier": 49,
+        "budget": 12634,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 268500,
+        "end_ms": 284500,
+        "huge": false,
+        "zombies": {
+          "duckytubebuckethead": 1,
+          "duckytubezombie": 1,
+          "duckytubeconehead": 1,
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "duckytubebuckethead",
+            272663,
+            0
+          ],
+          [
+            "duckytubezombie",
+            279963,
+            1
+          ],
+          [
+            "duckytubeconehead",
+            281004,
+            3
+          ],
+          [
+            "stealthimp",
+            282872,
+            1
+          ]
+        ],
+        "tier": 18,
+        "budget": 2916,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 284500,
+        "end_ms": 300500,
+        "huge": false,
+        "zombies": {
+          "stealthimp": 1,
+          "duckytubeconehead": 1,
+          "duckytubezombie": 1,
+          "duckytubebuckethead": 1
+        },
+        "spawns": [
+          [
+            "stealthimp",
+            293115,
+            0
+          ],
+          [
+            "duckytubeconehead",
+            294862,
+            2
+          ],
+          [
+            "duckytubezombie",
+            297979,
+            0
+          ],
+          [
+            "duckytubebuckethead",
+            300005,
+            1
+          ]
+        ],
+        "tier": 19,
+        "budget": 3005,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 300500,
+        "end_ms": 320500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "zscoutleader": 1,
+          "duckytubezombie": 3,
+          "duckytubebuckethead": 2,
+          "duckytubeconehead": 6,
+          "zscoutimpflag": 2,
+          "stealthimp": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            300500,
+            3
+          ],
+          [
+            "zscoutleader",
+            302500,
+            3
+          ],
+          [
+            "duckytubezombie",
+            303190,
+            0
+          ],
+          [
+            "duckytubebuckethead",
+            304569,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            305259,
+            4
+          ],
+          [
+            "duckytubeconehead",
+            307328,
+            4
+          ],
+          [
+            "zscoutimpflag",
+            308018,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            308707,
+            0
+          ],
+          [
+            "stealthimp",
+            309397,
+            0
+          ],
+          [
+            "stealthimp",
+            313535,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            314224,
+            3
+          ],
+          [
+            "duckytubebuckethead",
+            314914,
+            1
+          ],
+          [
+            "zscoutimpflag",
+            315604,
+            0
+          ],
+          [
+            "duckytubeconehead",
+            317673,
+            1
+          ],
+          [
+            "duckytubeconehead",
+            318362,
+            1
+          ],
+          [
+            "duckytubezombie",
+            319742,
+            0
+          ],
+          [
+            "duckytubezombie",
+            320431,
+            1
+          ]
+        ],
+        "tier": 60,
+        "budget": 20885,
+        "tier_limit": 4,
+        "lanes": 5,
+        "duration_ms": 20000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      }
+    ],
+    "prespawned_zombies": {},
+    "zombies": {
+      "duckytubezombie": 31,
+      "flag": 5,
+      "stealthimp": 16,
+      "duckytubeconehead": 18,
+      "zscoutimpflag": 6,
+      "duckytubebuckethead": 10,
+      "zscoutleader": 1
+    },
+    "length_ms": 320500
+  }
+}

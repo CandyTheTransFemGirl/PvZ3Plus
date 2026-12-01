@@ -1,0 +1,1439 @@
+{
+  "279": {
+    "trip": "MainAdventure",
+    "level_index": 278,
+    "day": 20784,
+    "difficulty_tier": 0,
+    "battle_id": 1807933057,
+    "battle": "Arc01_Issue_01NEW_Level0279",
+    "seed": 1102891465,
+    "seeded": true,
+    "layout_id": 424,
+    "rating": 6722,
+    "level_tier": 0,
+    "waves": [
+      {
+        "kind": "dynamic",
+        "start_ms": 0,
+        "end_ms": 1000,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            423,
+            1
+          ]
+        ],
+        "tier": 1,
+        "budget": 300,
+        "tier_limit": 1,
+        "lanes": 1,
+        "duration_ms": 1000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 1500,
+        "end_ms": 17500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            1500,
+            1
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 17500,
+        "end_ms": 33500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            19617,
+            2
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 33500,
+        "end_ms": 49500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            37663,
+            2
+          ]
+        ],
+        "tier": 3,
+        "budget": 368,
+        "tier_limit": 1,
+        "lanes": 3,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 49500,
+        "end_ms": 65500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 4
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            52308,
+            1
+          ],
+          [
+            "duckytubezombie",
+            59862,
+            3
+          ],
+          [
+            "duckytubezombie",
+            60963,
+            0
+          ],
+          [
+            "duckytubezombie",
+            65500,
+            3
+          ]
+        ],
+        "tier": 4,
+        "budget": 1201,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 65500,
+        "end_ms": 81500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "duckytubeconehead": 2,
+          "duckytubezombie": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            65500,
+            4
+          ],
+          [
+            "duckytubeconehead",
+            67500,
+            3
+          ],
+          [
+            "duckytubezombie",
+            68604,
+            1
+          ],
+          [
+            "duckytubezombie",
+            74673,
+            0
+          ],
+          [
+            "duckytubeconehead",
+            75225,
+            1
+          ]
+        ],
+        "tier": 13,
+        "budget": 1690,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 81500,
+        "end_ms": 97500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 2,
+          "duckytubeconehead": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            88266,
+            4
+          ],
+          [
+            "duckytubeconehead",
+            91292,
+            4
+          ],
+          [
+            "duckytubezombie",
+            96282,
+            0
+          ]
+        ],
+        "tier": 6,
+        "budget": 1321,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 97500,
+        "end_ms": 113500,
+        "huge": false,
+        "zombies": {
+          "duckytubeconehead": 1,
+          "duckytubezombie": 2
+        },
+        "spawns": [
+          [
+            "duckytubeconehead",
+            102983,
+            2
+          ],
+          [
+            "duckytubezombie",
+            110004,
+            4
+          ],
+          [
+            "duckytubezombie",
+            111872,
+            4
+          ]
+        ],
+        "tier": 7,
+        "budget": 1321,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 113500,
+        "end_ms": 129500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 2,
+          "duckytubeconehead": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            117663,
+            2
+          ],
+          [
+            "duckytubeconehead",
+            128662,
+            1
+          ],
+          [
+            "duckytubezombie",
+            129500,
+            0
+          ]
+        ],
+        "tier": 8,
+        "budget": 1321,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 129500,
+        "end_ms": 145500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "lumberjack": 1,
+          "duckytubezombie": 2,
+          "duckytubeconehead": 2,
+          "duckytubebuckethead": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            130259,
+            2
+          ],
+          [
+            "lumberjack",
+            132259,
+            0
+          ],
+          [
+            "duckytubezombie",
+            133914,
+            3
+          ],
+          [
+            "duckytubezombie",
+            136121,
+            4
+          ],
+          [
+            "duckytubeconehead",
+            140534,
+            0
+          ],
+          [
+            "duckytubeconehead",
+            141638,
+            0
+          ],
+          [
+            "duckytubebuckethead",
+            143293,
+            2
+          ]
+        ],
+        "tier": 26,
+        "budget": 4455,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 145500,
+        "end_ms": 161500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 1,
+          "duckytubeconehead": 2
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            149663,
+            4
+          ],
+          [
+            "duckytubeconehead",
+            152893,
+            2
+          ],
+          [
+            "duckytubeconehead",
+            161500,
+            3
+          ]
+        ],
+        "tier": 10,
+        "budget": 1570,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 161500,
+        "end_ms": 177500,
+        "huge": false,
+        "zombies": {
+          "duckytubeconehead": 1,
+          "duckytubezombie": 3
+        },
+        "spawns": [
+          [
+            "duckytubeconehead",
+            163617,
+            4
+          ],
+          [
+            "duckytubezombie",
+            164308,
+            2
+          ],
+          [
+            "duckytubezombie",
+            168266,
+            4
+          ],
+          [
+            "duckytubezombie",
+            174004,
+            1
+          ]
+        ],
+        "tier": 11,
+        "budget": 1570,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 177500,
+        "end_ms": 193500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 2,
+          "duckytubeconehead": 2
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            183629,
+            1
+          ],
+          [
+            "duckytubeconehead",
+            186709,
+            2
+          ],
+          [
+            "duckytubezombie",
+            187292,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            190979,
+            4
+          ]
+        ],
+        "tier": 12,
+        "budget": 1690,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 193500,
+        "end_ms": 209845,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "duckytubebuckethead": 4,
+          "duckytubezombie": 2,
+          "duckytubeconehead": 3,
+          "lumberjack": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            193500,
+            3
+          ],
+          [
+            "duckytubebuckethead",
+            195500,
+            1
+          ],
+          [
+            "duckytubezombie",
+            196603,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            198258,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            199914,
+            4
+          ],
+          [
+            "duckytubezombie",
+            200465,
+            3
+          ],
+          [
+            "lumberjack",
+            201569,
+            0
+          ],
+          [
+            "duckytubebuckethead",
+            203776,
+            0
+          ],
+          [
+            "duckytubeconehead",
+            204879,
+            3
+          ],
+          [
+            "duckytubebuckethead",
+            205431,
+            4
+          ],
+          [
+            "duckytubebuckethead",
+            207086,
+            2
+          ],
+          [
+            "lumberjack",
+            209845,
+            3
+          ]
+        ],
+        "tier": 39,
+        "budget": 9184,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 210500,
+        "end_ms": 226500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 2,
+          "duckytubeconehead": 2
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            211919,
+            1
+          ],
+          [
+            "duckytubeconehead",
+            221419,
+            2
+          ],
+          [
+            "duckytubezombie",
+            225282,
+            1
+          ],
+          [
+            "duckytubeconehead",
+            226299,
+            2
+          ]
+        ],
+        "tier": 14,
+        "budget": 1690,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 226500,
+        "end_ms": 242500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 2,
+          "lumberjack": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            239501,
+            3
+          ],
+          [
+            "duckytubezombie",
+            240437,
+            4
+          ],
+          [
+            "lumberjack",
+            241662,
+            4
+          ]
+        ],
+        "tier": 15,
+        "budget": 2522,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 242500,
+        "end_ms": 259396,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "lumberjack": 2,
+          "duckytubeconehead": 5,
+          "duckytubezombie": 2,
+          "duckytubebuckethead": 7
+        },
+        "spawns": [
+          [
+            "flag",
+            242500,
+            2
+          ],
+          [
+            "lumberjack",
+            244500,
+            1
+          ],
+          [
+            "duckytubeconehead",
+            245603,
+            3
+          ],
+          [
+            "duckytubezombie",
+            248362,
+            4
+          ],
+          [
+            "duckytubebuckethead",
+            248914,
+            3
+          ],
+          [
+            "duckytubezombie",
+            250569,
+            4
+          ],
+          [
+            "duckytubebuckethead",
+            251672,
+            0
+          ],
+          [
+            "duckytubeconehead",
+            252224,
+            0
+          ],
+          [
+            "duckytubebuckethead",
+            252776,
+            4
+          ],
+          [
+            "duckytubeconehead",
+            253327,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            253879,
+            3
+          ],
+          [
+            "lumberjack",
+            254431,
+            2
+          ],
+          [
+            "duckytubeconehead",
+            255534,
+            1
+          ],
+          [
+            "duckytubebuckethead",
+            256086,
+            2
+          ],
+          [
+            "duckytubebuckethead",
+            257741,
+            4
+          ],
+          [
+            "duckytubebuckethead",
+            258293,
+            2
+          ],
+          [
+            "duckytubebuckethead",
+            259396,
+            0
+          ]
+        ],
+        "tier": 49,
+        "budget": 12524,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 268500,
+        "end_ms": 284500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 2,
+          "lumberjack": 1,
+          "duckytubeconehead": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            269919,
+            1
+          ],
+          [
+            "lumberjack",
+            273983,
+            1
+          ],
+          [
+            "duckytubeconehead",
+            276509,
+            2
+          ],
+          [
+            "duckytubezombie",
+            279419,
+            4
+          ]
+        ],
+        "tier": 18,
+        "budget": 2891,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 284500,
+        "end_ms": 300500,
+        "huge": false,
+        "zombies": {
+          "duckytubezombie": 2,
+          "duckytubeconehead": 1,
+          "lumberjack": 1
+        },
+        "spawns": [
+          [
+            "duckytubezombie",
+            287989,
+            4
+          ],
+          [
+            "duckytubeconehead",
+            289327,
+            0
+          ],
+          [
+            "duckytubezombie",
+            294862,
+            3
+          ],
+          [
+            "lumberjack",
+            298437,
+            4
+          ]
+        ],
+        "tier": 19,
+        "budget": 2979,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 300500,
+        "end_ms": 322500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "duckytubebuckethead": 7,
+          "lumberjack": 3,
+          "duckytubeconehead": 11,
+          "duckytubezombie": 2,
+          "landscaper": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            300500,
+            3
+          ],
+          [
+            "duckytubebuckethead",
+            302500,
+            0
+          ],
+          [
+            "lumberjack",
+            303190,
+            4
+          ],
+          [
+            "duckytubeconehead",
+            304569,
+            0
+          ],
+          [
+            "duckytubeconehead",
+            305259,
+            1
+          ],
+          [
+            "duckytubebuckethead",
+            305948,
+            3
+          ],
+          [
+            "duckytubezombie",
+            306638,
+            3
+          ],
+          [
+            "duckytubebuckethead",
+            307328,
+            4
+          ],
+          [
+            "duckytubebuckethead",
+            308017,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            309397,
+            4
+          ],
+          [
+            "duckytubebuckethead",
+            310086,
+            2
+          ],
+          [
+            "duckytubeconehead",
+            310776,
+            3
+          ],
+          [
+            "duckytubebuckethead",
+            311466,
+            4
+          ],
+          [
+            "lumberjack",
+            312155,
+            4
+          ],
+          [
+            "duckytubeconehead",
+            314224,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            314914,
+            0
+          ],
+          [
+            "lumberjack",
+            315603,
+            0
+          ],
+          [
+            "duckytubebuckethead",
+            316293,
+            2
+          ],
+          [
+            "duckytubeconehead",
+            317672,
+            2
+          ],
+          [
+            "duckytubezombie",
+            318362,
+            4
+          ],
+          [
+            "duckytubeconehead",
+            319052,
+            0
+          ],
+          [
+            "landscaper",
+            319741,
+            2
+          ],
+          [
+            "duckytubeconehead",
+            320431,
+            3
+          ],
+          [
+            "duckytubeconehead",
+            321810,
+            0
+          ],
+          [
+            "duckytubeconehead",
+            322500,
+            0
+          ]
+        ],
+        "tier": 60,
+        "budget": 20703,
+        "tier_limit": 4,
+        "lanes": 5,
+        "duration_ms": 20000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ]
+        ],
+        "next_wave_health_pct": null
+      }
+    ],
+    "prespawned_zombies": {},
+    "zombies": {
+      "duckytubezombie": 38,
+      "flag": 5,
+      "duckytubeconehead": 35,
+      "lumberjack": 11,
+      "duckytubebuckethead": 19,
+      "landscaper": 1
+    },
+    "length_ms": 322500
+  }
+}

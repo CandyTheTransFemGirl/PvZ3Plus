@@ -1,0 +1,2183 @@
+{
+  "101": {
+    "trip": "MainAdventure",
+    "level_index": 100,
+    "day": 20784,
+    "difficulty_tier": 0,
+    "battle_id": 2100556400,
+    "battle": "Arc01_Issue_01_Level0206",
+    "seed": -1269761491,
+    "seeded": true,
+    "layout_id": 65,
+    "rating": 12500,
+    "level_tier": 0,
+    "waves": [
+      {
+        "kind": "dynamic",
+        "start_ms": 0,
+        "end_ms": 1000,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            260,
+            4
+          ]
+        ],
+        "tier": 1,
+        "budget": 300,
+        "tier_limit": 1,
+        "lanes": 1,
+        "duration_ms": 1000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 1500,
+        "end_ms": 17500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            6983,
+            4
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 17500,
+        "end_ms": 33500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            19617,
+            3
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 33500,
+        "end_ms": 49500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            35617,
+            4
+          ]
+        ],
+        "tier": 3,
+        "budget": 368,
+        "tier_limit": 1,
+        "lanes": 3,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 49500,
+        "end_ms": 65500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 4
+        },
+        "spawns": [
+          [
+            "browncoat",
+            54327,
+            3
+          ],
+          [
+            "browncoat",
+            58709,
+            3
+          ],
+          [
+            "browncoat",
+            62979,
+            3
+          ],
+          [
+            "browncoat",
+            63872,
+            3
+          ]
+        ],
+        "tier": 4,
+        "budget": 1116,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 65500,
+        "end_ms": 83500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "browncoat": 3,
+          "conehead": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            65500,
+            4
+          ],
+          [
+            "browncoat",
+            67500,
+            0
+          ],
+          [
+            "browncoat",
+            69155,
+            3
+          ],
+          [
+            "browncoat",
+            76879,
+            4
+          ],
+          [
+            "conehead",
+            83500,
+            2
+          ]
+        ],
+        "tier": 13,
+        "budget": 1580,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 81500,
+        "end_ms": 97500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 2,
+          "conehead": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            84308,
+            3
+          ],
+          [
+            "browncoat",
+            92419,
+            1
+          ],
+          [
+            "conehead",
+            94979,
+            1
+          ]
+        ],
+        "tier": 6,
+        "budget": 1235,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 97500,
+        "end_ms": 113500,
+        "huge": false,
+        "zombies": {
+          "conehead": 1,
+          "browncoat": 2
+        },
+        "spawns": [
+          [
+            "conehead",
+            103629,
+            3
+          ],
+          [
+            "browncoat",
+            110979,
+            4
+          ],
+          [
+            "browncoat",
+            113500,
+            0
+          ]
+        ],
+        "tier": 7,
+        "budget": 1235,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 113500,
+        "end_ms": 129500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 2,
+          "conehead": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            114214,
+            0
+          ],
+          [
+            "conehead",
+            115617,
+            4
+          ],
+          [
+            "browncoat",
+            116308,
+            0
+          ]
+        ],
+        "tier": 8,
+        "budget": 1235,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 129500,
+        "end_ms": 146397,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "acrobatimp": 3,
+          "buckethead": 4,
+          "conehead": 4,
+          "browncoat": 4,
+          "disco": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            129500,
+            2
+          ],
+          [
+            "acrobatimp",
+            131500,
+            2
+          ],
+          [
+            "acrobatimp",
+            132052,
+            2
+          ],
+          [
+            "buckethead",
+            133155,
+            3
+          ],
+          [
+            "conehead",
+            133707,
+            4
+          ],
+          [
+            "conehead",
+            134259,
+            1
+          ],
+          [
+            "buckethead",
+            135362,
+            0
+          ],
+          [
+            "browncoat",
+            136466,
+            4
+          ],
+          [
+            "disco",
+            137569,
+            0
+          ],
+          [
+            "conehead",
+            138121,
+            4
+          ],
+          [
+            "browncoat",
+            138672,
+            3
+          ],
+          [
+            "conehead",
+            139224,
+            3
+          ],
+          [
+            "browncoat",
+            140328,
+            1
+          ],
+          [
+            "buckethead",
+            143086,
+            3
+          ],
+          [
+            "acrobatimp",
+            144741,
+            3
+          ],
+          [
+            "buckethead",
+            145293,
+            4
+          ],
+          [
+            "browncoat",
+            146397,
+            2
+          ]
+        ],
+        "tier": 26,
+        "budget": 11267,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 145500,
+        "end_ms": 161500,
+        "huge": false,
+        "zombies": {
+          "conehead": 1,
+          "browncoat": 3
+        },
+        "spawns": [
+          [
+            "conehead",
+            153509,
+            3
+          ],
+          [
+            "browncoat",
+            154115,
+            2
+          ],
+          [
+            "browncoat",
+            159872,
+            4
+          ],
+          [
+            "browncoat",
+            160282,
+            2
+          ]
+        ],
+        "tier": 10,
+        "budget": 1461,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 161500,
+        "end_ms": 177500,
+        "huge": false,
+        "zombies": {
+          "conehead": 2,
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "conehead",
+            167629,
+            4
+          ],
+          [
+            "browncoat",
+            171862,
+            3
+          ],
+          [
+            "conehead",
+            174004,
+            3
+          ]
+        ],
+        "tier": 11,
+        "budget": 1461,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 177500,
+        "end_ms": 193500,
+        "huge": false,
+        "zombies": {
+          "conehead": 2,
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "conehead",
+            182327,
+            1
+          ],
+          [
+            "browncoat",
+            193005,
+            1
+          ],
+          [
+            "conehead",
+            193500,
+            3
+          ]
+        ],
+        "tier": 12,
+        "budget": 1580,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 193500,
+        "end_ms": 210948,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "conehead": 2,
+          "buckethead": 7,
+          "disco": 2,
+          "browncoat": 5,
+          "acrobatimp": 8
+        },
+        "spawns": [
+          [
+            "flag",
+            193500,
+            3
+          ],
+          [
+            "conehead",
+            195500,
+            1
+          ],
+          [
+            "buckethead",
+            196052,
+            2
+          ],
+          [
+            "disco",
+            196603,
+            0
+          ],
+          [
+            "browncoat",
+            197707,
+            1
+          ],
+          [
+            "acrobatimp",
+            198259,
+            1
+          ],
+          [
+            "buckethead",
+            198810,
+            4
+          ],
+          [
+            "acrobatimp",
+            199362,
+            0
+          ],
+          [
+            "browncoat",
+            199914,
+            4
+          ],
+          [
+            "conehead",
+            200466,
+            1
+          ],
+          [
+            "buckethead",
+            201017,
+            2
+          ],
+          [
+            "acrobatimp",
+            201569,
+            0
+          ],
+          [
+            "disco",
+            202121,
+            3
+          ],
+          [
+            "browncoat",
+            202672,
+            2
+          ],
+          [
+            "browncoat",
+            204328,
+            0
+          ],
+          [
+            "buckethead",
+            204879,
+            2
+          ],
+          [
+            "acrobatimp",
+            205983,
+            4
+          ],
+          [
+            "acrobatimp",
+            206534,
+            0
+          ],
+          [
+            "browncoat",
+            207086,
+            0
+          ],
+          [
+            "acrobatimp",
+            207638,
+            1
+          ],
+          [
+            "acrobatimp",
+            208190,
+            2
+          ],
+          [
+            "buckethead",
+            208741,
+            1
+          ],
+          [
+            "acrobatimp",
+            209293,
+            2
+          ],
+          [
+            "buckethead",
+            209845,
+            2
+          ],
+          [
+            "buckethead",
+            210948,
+            4
+          ]
+        ],
+        "tier": 39,
+        "budget": 19996,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 210500,
+        "end_ms": 226500,
+        "huge": false,
+        "zombies": {
+          "browncoat": 3,
+          "conehead": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            215327,
+            2
+          ],
+          [
+            "browncoat",
+            216629,
+            1
+          ],
+          [
+            "browncoat",
+            219709,
+            3
+          ],
+          [
+            "conehead",
+            222491,
+            2
+          ]
+        ],
+        "tier": 14,
+        "budget": 1580,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 226500,
+        "end_ms": 242500,
+        "huge": false,
+        "zombies": {
+          "disco": 1,
+          "conehead": 1
+        },
+        "spawns": [
+          [
+            "disco",
+            235115,
+            0
+          ],
+          [
+            "conehead",
+            236292,
+            3
+          ]
+        ],
+        "tier": 15,
+        "budget": 2231,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 242500,
+        "end_ms": 260500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "acrobatimp": 10,
+          "buckethead": 13,
+          "disco": 2,
+          "browncoat": 7,
+          "conehead": 4
+        },
+        "spawns": [
+          [
+            "flag",
+            242500,
+            1
+          ],
+          [
+            "acrobatimp",
+            244500,
+            4
+          ],
+          [
+            "buckethead",
+            245052,
+            1
+          ],
+          [
+            "disco",
+            245603,
+            2
+          ],
+          [
+            "browncoat",
+            246155,
+            0
+          ],
+          [
+            "buckethead",
+            246707,
+            0
+          ],
+          [
+            "acrobatimp",
+            247259,
+            0
+          ],
+          [
+            "browncoat",
+            247259,
+            1
+          ],
+          [
+            "buckethead",
+            247810,
+            3
+          ],
+          [
+            "acrobatimp",
+            248362,
+            0
+          ],
+          [
+            "buckethead",
+            248914,
+            2
+          ],
+          [
+            "conehead",
+            249466,
+            1
+          ],
+          [
+            "conehead",
+            250017,
+            1
+          ],
+          [
+            "acrobatimp",
+            250569,
+            0
+          ],
+          [
+            "browncoat",
+            250569,
+            3
+          ],
+          [
+            "browncoat",
+            250569,
+            2
+          ],
+          [
+            "buckethead",
+            251121,
+            1
+          ],
+          [
+            "buckethead",
+            251121,
+            1
+          ],
+          [
+            "acrobatimp",
+            251672,
+            0
+          ],
+          [
+            "buckethead",
+            252224,
+            2
+          ],
+          [
+            "browncoat",
+            252776,
+            1
+          ],
+          [
+            "acrobatimp",
+            253328,
+            0
+          ],
+          [
+            "conehead",
+            253879,
+            0
+          ],
+          [
+            "buckethead",
+            254431,
+            4
+          ],
+          [
+            "buckethead",
+            254431,
+            3
+          ],
+          [
+            "conehead",
+            254983,
+            3
+          ],
+          [
+            "buckethead",
+            255534,
+            2
+          ],
+          [
+            "acrobatimp",
+            255534,
+            2
+          ],
+          [
+            "disco",
+            256086,
+            1
+          ],
+          [
+            "buckethead",
+            256638,
+            1
+          ],
+          [
+            "browncoat",
+            257190,
+            3
+          ],
+          [
+            "acrobatimp",
+            257741,
+            1
+          ],
+          [
+            "acrobatimp",
+            258293,
+            4
+          ],
+          [
+            "browncoat",
+            258845,
+            4
+          ],
+          [
+            "buckethead",
+            259397,
+            0
+          ],
+          [
+            "acrobatimp",
+            259948,
+            1
+          ],
+          [
+            "buckethead",
+            260500,
+            0
+          ]
+        ],
+        "tier": 49,
+        "budget": 28446,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 268500,
+        "end_ms": 284500,
+        "huge": false,
+        "zombies": {
+          "acrobatimp": 1,
+          "conehead": 1,
+          "buckethead": 1
+        },
+        "spawns": [
+          [
+            "acrobatimp",
+            268500,
+            2
+          ],
+          [
+            "conehead",
+            269214,
+            0
+          ],
+          [
+            "buckethead",
+            271308,
+            3
+          ]
+        ],
+        "tier": 18,
+        "budget": 2590,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 284500,
+        "end_ms": 300500,
+        "huge": false,
+        "zombies": {
+          "acrobatimp": 1,
+          "browncoat": 1,
+          "buckethead": 1,
+          "conehead": 1
+        },
+        "spawns": [
+          [
+            "acrobatimp",
+            287308,
+            1
+          ],
+          [
+            "browncoat",
+            289983,
+            2
+          ],
+          [
+            "buckethead",
+            293709,
+            2
+          ],
+          [
+            "conehead",
+            296491,
+            1
+          ]
+        ],
+        "tier": 19,
+        "budget": 2688,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 300500,
+        "end_ms": 322500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "conehead": 17,
+          "buckethead": 19,
+          "browncoat": 15,
+          "acrobatimp": 12,
+          "landscaper": 1,
+          "disco": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            300500,
+            0
+          ],
+          [
+            "conehead",
+            302500,
+            1
+          ],
+          [
+            "buckethead",
+            302500,
+            2
+          ],
+          [
+            "conehead",
+            303190,
+            0
+          ],
+          [
+            "buckethead",
+            303879,
+            0
+          ],
+          [
+            "browncoat",
+            303879,
+            4
+          ],
+          [
+            "browncoat",
+            304569,
+            0
+          ],
+          [
+            "browncoat",
+            304569,
+            2
+          ],
+          [
+            "buckethead",
+            304569,
+            4
+          ],
+          [
+            "acrobatimp",
+            305259,
+            1
+          ],
+          [
+            "landscaper",
+            305948,
+            4
+          ],
+          [
+            "browncoat",
+            305948,
+            0
+          ],
+          [
+            "conehead",
+            305948,
+            3
+          ],
+          [
+            "browncoat",
+            306638,
+            3
+          ],
+          [
+            "acrobatimp",
+            306638,
+            1
+          ],
+          [
+            "buckethead",
+            307328,
+            2
+          ],
+          [
+            "browncoat",
+            307328,
+            2
+          ],
+          [
+            "conehead",
+            307328,
+            1
+          ],
+          [
+            "buckethead",
+            308017,
+            3
+          ],
+          [
+            "browncoat",
+            308017,
+            0
+          ],
+          [
+            "buckethead",
+            308707,
+            3
+          ],
+          [
+            "conehead",
+            308707,
+            0
+          ],
+          [
+            "browncoat",
+            308707,
+            4
+          ],
+          [
+            "conehead",
+            308707,
+            1
+          ],
+          [
+            "disco",
+            308707,
+            1
+          ],
+          [
+            "buckethead",
+            309397,
+            2
+          ],
+          [
+            "acrobatimp",
+            309397,
+            0
+          ],
+          [
+            "acrobatimp",
+            310086,
+            0
+          ],
+          [
+            "browncoat",
+            310086,
+            2
+          ],
+          [
+            "conehead",
+            310086,
+            4
+          ],
+          [
+            "buckethead",
+            310776,
+            4
+          ],
+          [
+            "browncoat",
+            311466,
+            0
+          ],
+          [
+            "acrobatimp",
+            311466,
+            0
+          ],
+          [
+            "buckethead",
+            312155,
+            2
+          ],
+          [
+            "browncoat",
+            312845,
+            4
+          ],
+          [
+            "acrobatimp",
+            313534,
+            4
+          ],
+          [
+            "acrobatimp",
+            313534,
+            1
+          ],
+          [
+            "buckethead",
+            314224,
+            0
+          ],
+          [
+            "conehead",
+            314224,
+            4
+          ],
+          [
+            "conehead",
+            314224,
+            0
+          ],
+          [
+            "acrobatimp",
+            314914,
+            2
+          ],
+          [
+            "browncoat",
+            314914,
+            2
+          ],
+          [
+            "conehead",
+            315603,
+            1
+          ],
+          [
+            "disco",
+            315603,
+            1
+          ],
+          [
+            "buckethead",
+            316293,
+            4
+          ],
+          [
+            "conehead",
+            316293,
+            1
+          ],
+          [
+            "acrobatimp",
+            316983,
+            3
+          ],
+          [
+            "buckethead",
+            316983,
+            1
+          ],
+          [
+            "conehead",
+            316983,
+            3
+          ],
+          [
+            "conehead",
+            317672,
+            1
+          ],
+          [
+            "buckethead",
+            317672,
+            4
+          ],
+          [
+            "browncoat",
+            317672,
+            0
+          ],
+          [
+            "acrobatimp",
+            318362,
+            2
+          ],
+          [
+            "conehead",
+            318362,
+            4
+          ],
+          [
+            "buckethead",
+            319052,
+            3
+          ],
+          [
+            "browncoat",
+            319052,
+            2
+          ],
+          [
+            "buckethead",
+            319052,
+            2
+          ],
+          [
+            "acrobatimp",
+            319741,
+            2
+          ],
+          [
+            "conehead",
+            320431,
+            3
+          ],
+          [
+            "conehead",
+            321121,
+            4
+          ],
+          [
+            "buckethead",
+            321121,
+            0
+          ],
+          [
+            "acrobatimp",
+            321121,
+            2
+          ],
+          [
+            "browncoat",
+            321810,
+            4
+          ],
+          [
+            "buckethead",
+            321810,
+            0
+          ],
+          [
+            "buckethead",
+            321810,
+            0
+          ],
+          [
+            "conehead",
+            322500,
+            1
+          ],
+          [
+            "buckethead",
+            322500,
+            2
+          ]
+        ],
+        "tier": 60,
+        "budget": 47235,
+        "tier_limit": 4,
+        "lanes": 5,
+        "duration_ms": 20000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      }
+    ],
+    "prespawned_zombies": {},
+    "zombies": {
+      "browncoat": 57,
+      "flag": 5,
+      "conehead": 40,
+      "acrobatimp": 35,
+      "buckethead": 45,
+      "disco": 8,
+      "landscaper": 1
+    },
+    "length_ms": 322500
+  }
+}

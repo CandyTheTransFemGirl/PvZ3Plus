@@ -1,0 +1,406 @@
+{
+  "2": {
+    "trip": "MainAdventure",
+    "level_index": 1,
+    "day": 20784,
+    "difficulty_tier": 0,
+    "battle_id": 705615493,
+    "battle": "Arc01_Issue_01_Level0002_CU45",
+    "seed": -1014912659,
+    "seeded": true,
+    "layout_id": 109,
+    "rating": 1200,
+    "level_tier": 0,
+    "waves": [
+      {
+        "kind": "dynamic",
+        "start_ms": 0,
+        "end_ms": 1000,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            302,
+            2
+          ]
+        ],
+        "tier": 1,
+        "budget": 300,
+        "tier_limit": 1,
+        "lanes": 1,
+        "duration_ms": 1000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 1500,
+        "end_ms": 17500,
+        "huge": false,
+        "zombies": {
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "parasolzombie",
+            1500,
+            2
+          ]
+        ],
+        "tier": 2,
+        "budget": 308,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 17000,
+        "end_ms": 33000,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            17714,
+            2
+          ]
+        ],
+        "tier": 3,
+        "budget": 349,
+        "tier_limit": 1,
+        "lanes": 3,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 33000,
+        "end_ms": 49000,
+        "huge": false,
+        "zombies": {
+          "parasolzombie": 1,
+          "browncoat": 1
+        },
+        "spawns": [
+          [
+            "parasolzombie",
+            37827,
+            2
+          ],
+          [
+            "browncoat",
+            47372,
+            4
+          ]
+        ],
+        "tier": 4,
+        "budget": 745,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 49000,
+        "end_ms": 65000,
+        "huge": false,
+        "zombies": {
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "parasolzombie",
+            59919,
+            1
+          ]
+        ],
+        "tier": 3,
+        "budget": 365,
+        "tier_limit": 1,
+        "lanes": 3,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 65000,
+        "end_ms": 81000,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1,
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            69163,
+            4
+          ],
+          [
+            "parasolzombie",
+            76463,
+            3
+          ]
+        ],
+        "tier": 4,
+        "budget": 761,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 81000,
+        "end_ms": 97000,
+        "huge": false,
+        "zombies": {
+          "conehead": 1,
+          "imp": 1
+        },
+        "spawns": [
+          [
+            "conehead",
+            82419,
+            3
+          ],
+          [
+            "imp",
+            90209,
+            3
+          ]
+        ],
+        "tier": 6,
+        "budget": 845,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 97000,
+        "end_ms": 117000,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "conehead": 1,
+          "browncoat": 1,
+          "parasolzombie": 1,
+          "imp": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            101207,
+            1
+          ],
+          [
+            "conehead",
+            103207,
+            0
+          ],
+          [
+            "browncoat",
+            107345,
+            1
+          ],
+          [
+            "parasolzombie",
+            109414,
+            2
+          ],
+          [
+            "imp",
+            113552,
+            3
+          ]
+        ],
+        "tier": 12,
+        "budget": 1360,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 20000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 117000,
+        "end_ms": 133000,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1,
+          "conehead": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            118419,
+            2
+          ],
+          [
+            "conehead",
+            119808,
+            3
+          ]
+        ],
+        "tier": 6,
+        "budget": 873,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 133000,
+        "end_ms": 145000,
+        "huge": false,
+        "zombies": {
+          "browncoat": 1,
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "browncoat",
+            133000,
+            0
+          ],
+          [
+            "parasolzombie",
+            139907,
+            0
+          ]
+        ],
+        "tier": 4,
+        "budget": 607,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 12000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      }
+    ],
+    "prespawned_zombies": {},
+    "zombies": {
+      "browncoat": 7,
+      "parasolzombie": 6,
+      "conehead": 3,
+      "imp": 2,
+      "flag": 1
+    },
+    "length_ms": 145000
+  }
+}

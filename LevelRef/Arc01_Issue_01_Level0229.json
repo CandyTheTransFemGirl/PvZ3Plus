@@ -1,0 +1,1298 @@
+{
+  "112": {
+    "trip": "MainAdventure",
+    "level_index": 111,
+    "day": 20784,
+    "difficulty_tier": 0,
+    "battle_id": 12429850,
+    "battle": "Arc01_Issue_01_Level0229",
+    "seed": 296322449,
+    "seeded": true,
+    "layout_id": 154,
+    "rating": 2528,
+    "level_tier": 0,
+    "waves": [
+      {
+        "kind": "dynamic",
+        "start_ms": 0,
+        "end_ms": 1000,
+        "huge": false,
+        "zombies": {
+          "volcanobrowncoat": 1
+        },
+        "spawns": [
+          [
+            "volcanobrowncoat",
+            423,
+            4
+          ]
+        ],
+        "tier": 1,
+        "budget": 300,
+        "tier_limit": 1,
+        "lanes": 1,
+        "duration_ms": 1000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 1500,
+        "end_ms": 17500,
+        "huge": false,
+        "zombies": {
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "imp",
+            10115,
+            4
+          ],
+          [
+            "imp",
+            12963,
+            1
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 17500,
+        "end_ms": 33500,
+        "huge": false,
+        "zombies": {
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "imp",
+            24266,
+            4
+          ],
+          [
+            "imp",
+            24893,
+            1
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 33500,
+        "end_ms": 49500,
+        "huge": false,
+        "zombies": {
+          "volcanobrowncoat": 1
+        },
+        "spawns": [
+          [
+            "volcanobrowncoat",
+            47872,
+            2
+          ]
+        ],
+        "tier": 3,
+        "budget": 368,
+        "tier_limit": 1,
+        "lanes": 3,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 49500,
+        "end_ms": 65500,
+        "huge": false,
+        "zombies": {
+          "imp": 5,
+          "volcanobrowncoat": 1
+        },
+        "spawns": [
+          [
+            "imp",
+            52989,
+            2
+          ],
+          [
+            "volcanobrowncoat",
+            53663,
+            3
+          ],
+          [
+            "imp",
+            56266,
+            3
+          ],
+          [
+            "imp",
+            56893,
+            2
+          ],
+          [
+            "imp",
+            63872,
+            3
+          ],
+          [
+            "imp",
+            65299,
+            4
+          ]
+        ],
+        "tier": 4,
+        "budget": 1126,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 65500,
+        "end_ms": 81500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "imp": 2,
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            65500,
+            4
+          ],
+          [
+            "imp",
+            67500,
+            2
+          ],
+          [
+            "stealthimp",
+            71914,
+            1
+          ],
+          [
+            "imp",
+            81293,
+            1
+          ]
+        ],
+        "tier": 13,
+        "budget": 1594,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 81500,
+        "end_ms": 97500,
+        "huge": false,
+        "zombies": {
+          "volcanobrowncoat": 1,
+          "volcanoconehead": 1,
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "volcanobrowncoat",
+            85663,
+            3
+          ],
+          [
+            "volcanoconehead",
+            86983,
+            4
+          ],
+          [
+            "imp",
+            89509,
+            1
+          ],
+          [
+            "imp",
+            97299,
+            1
+          ]
+        ],
+        "tier": 6,
+        "budget": 1246,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 97500,
+        "end_ms": 113500,
+        "huge": false,
+        "zombies": {
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "stealthimp",
+            99617,
+            1
+          ]
+        ],
+        "tier": 7,
+        "budget": 1246,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 113500,
+        "end_ms": 129500,
+        "huge": false,
+        "zombies": {
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "stealthimp",
+            126004,
+            2
+          ]
+        ],
+        "tier": 8,
+        "budget": 1246,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 129500,
+        "end_ms": 145500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "stealthimp": 1,
+          "nachonautimp": 1,
+          "imp": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            130259,
+            0
+          ],
+          [
+            "stealthimp",
+            132259,
+            1
+          ],
+          [
+            "nachonautimp",
+            136672,
+            0
+          ],
+          [
+            "imp",
+            145500,
+            1
+          ]
+        ],
+        "tier": 26,
+        "budget": 3885,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 145500,
+        "end_ms": 161500,
+        "huge": false,
+        "zombies": {
+          "volcanobrowncoat": 1,
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "volcanobrowncoat",
+            158004,
+            2
+          ],
+          [
+            "stealthimp",
+            161299,
+            3
+          ]
+        ],
+        "tier": 10,
+        "budget": 1475,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 161500,
+        "end_ms": 177500,
+        "huge": false,
+        "zombies": {
+          "imp": 2,
+          "volcanoconehead": 1,
+          "volcanobrowncoat": 2
+        },
+        "spawns": [
+          [
+            "imp",
+            161500,
+            3
+          ],
+          [
+            "volcanoconehead",
+            163617,
+            1
+          ],
+          [
+            "volcanobrowncoat",
+            170709,
+            2
+          ],
+          [
+            "volcanobrowncoat",
+            171292,
+            3
+          ],
+          [
+            "imp",
+            171862,
+            1
+          ]
+        ],
+        "tier": 11,
+        "budget": 1475,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 177500,
+        "end_ms": 193500,
+        "huge": false,
+        "zombies": {
+          "imp": 2,
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "imp",
+            184266,
+            1
+          ],
+          [
+            "stealthimp",
+            184893,
+            2
+          ],
+          [
+            "imp",
+            188963,
+            3
+          ]
+        ],
+        "tier": 12,
+        "budget": 1594,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 193500,
+        "end_ms": 209500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "stealthimp": 2,
+          "imp": 5,
+          "volcanoconehead": 1,
+          "nachonautimp": 1,
+          "volcanobuckethead": 1,
+          "volcanobrowncoat": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            194259,
+            4
+          ],
+          [
+            "stealthimp",
+            196259,
+            1
+          ],
+          [
+            "imp",
+            198466,
+            0
+          ],
+          [
+            "imp",
+            199017,
+            0
+          ],
+          [
+            "volcanoconehead",
+            200121,
+            0
+          ],
+          [
+            "imp",
+            200672,
+            1
+          ],
+          [
+            "nachonautimp",
+            201224,
+            2
+          ],
+          [
+            "volcanobuckethead",
+            201776,
+            4
+          ],
+          [
+            "imp",
+            202879,
+            4
+          ],
+          [
+            "imp",
+            205086,
+            0
+          ],
+          [
+            "stealthimp",
+            207845,
+            3
+          ],
+          [
+            "volcanobrowncoat",
+            208397,
+            0
+          ],
+          [
+            "volcanobrowncoat",
+            209500,
+            4
+          ]
+        ],
+        "tier": 39,
+        "budget": 7583,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 210500,
+        "end_ms": 226500,
+        "huge": false,
+        "zombies": {
+          "stealthimp": 1,
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "stealthimp",
+            210500,
+            0
+          ],
+          [
+            "imp",
+            212617,
+            3
+          ],
+          [
+            "imp",
+            213989,
+            0
+          ]
+        ],
+        "tier": 14,
+        "budget": 1594,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 226500,
+        "end_ms": 242500,
+        "huge": false,
+        "zombies": {
+          "volcanoconehead": 1,
+          "stealthimp": 1,
+          "volcanobrowncoat": 1,
+          "imp": 1
+        },
+        "spawns": [
+          [
+            "volcanoconehead",
+            228617,
+            2
+          ],
+          [
+            "stealthimp",
+            229989,
+            4
+          ],
+          [
+            "volcanobrowncoat",
+            233266,
+            4
+          ],
+          [
+            "imp",
+            242005,
+            1
+          ]
+        ],
+        "tier": 15,
+        "budget": 2253,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 242500,
+        "end_ms": 258500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "imp": 2,
+          "volcanoconehead": 2,
+          "volcanobrowncoat": 2,
+          "volcanobuckethead": 2,
+          "nachonautimp": 2,
+          "stealthimp": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            242500,
+            4
+          ],
+          [
+            "imp",
+            244500,
+            4
+          ],
+          [
+            "volcanoconehead",
+            245052,
+            0
+          ],
+          [
+            "volcanoconehead",
+            247259,
+            4
+          ],
+          [
+            "volcanobrowncoat",
+            247810,
+            4
+          ],
+          [
+            "imp",
+            249466,
+            0
+          ],
+          [
+            "volcanobrowncoat",
+            252224,
+            4
+          ],
+          [
+            "volcanobuckethead",
+            255534,
+            1
+          ],
+          [
+            "nachonautimp",
+            256086,
+            4
+          ],
+          [
+            "stealthimp",
+            256638,
+            1
+          ],
+          [
+            "volcanobuckethead",
+            257190,
+            1
+          ],
+          [
+            "nachonautimp",
+            258293,
+            0
+          ]
+        ],
+        "tier": 49,
+        "budget": 9871,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 268500,
+        "end_ms": 284500,
+        "huge": false,
+        "zombies": {
+          "volcanobuckethead": 1,
+          "volcanobrowncoat": 1,
+          "volcanoconehead": 2,
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "volcanobuckethead",
+            269214,
+            4
+          ],
+          [
+            "volcanobrowncoat",
+            272663,
+            4
+          ],
+          [
+            "volcanoconehead",
+            273327,
+            2
+          ],
+          [
+            "imp",
+            277115,
+            3
+          ],
+          [
+            "volcanoconehead",
+            278292,
+            2
+          ],
+          [
+            "imp",
+            284299,
+            2
+          ]
+        ],
+        "tier": 18,
+        "budget": 2613,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 284500,
+        "end_ms": 300500,
+        "huge": false,
+        "zombies": {
+          "imp": 1,
+          "volcanobuckethead": 1,
+          "stealthimp": 1,
+          "volcanoconehead": 1
+        },
+        "spawns": [
+          [
+            "imp",
+            287308,
+            3
+          ],
+          [
+            "volcanobuckethead",
+            288663,
+            3
+          ],
+          [
+            "stealthimp",
+            291266,
+            3
+          ],
+          [
+            "volcanoconehead",
+            299662,
+            3
+          ]
+        ],
+        "tier": 19,
+        "budget": 2713,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 300500,
+        "end_ms": 320500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "landscaper": 1,
+          "stealthimp": 2,
+          "volcanobuckethead": 3,
+          "imp": 1,
+          "nachonautimp": 3,
+          "volcanoconehead": 2,
+          "volcanobrowncoat": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            301259,
+            2
+          ],
+          [
+            "landscaper",
+            303259,
+            1
+          ],
+          [
+            "stealthimp",
+            303948,
+            4
+          ],
+          [
+            "volcanobuckethead",
+            306017,
+            4
+          ],
+          [
+            "imp",
+            306707,
+            4
+          ],
+          [
+            "volcanobuckethead",
+            307397,
+            3
+          ],
+          [
+            "nachonautimp",
+            308776,
+            4
+          ],
+          [
+            "volcanoconehead",
+            309466,
+            1
+          ],
+          [
+            "volcanoconehead",
+            310155,
+            2
+          ],
+          [
+            "nachonautimp",
+            312224,
+            1
+          ],
+          [
+            "volcanobuckethead",
+            312914,
+            4
+          ],
+          [
+            "nachonautimp",
+            317052,
+            4
+          ],
+          [
+            "volcanobrowncoat",
+            317741,
+            2
+          ],
+          [
+            "stealthimp",
+            320500,
+            4
+          ]
+        ],
+        "tier": 60,
+        "budget": 16586,
+        "tier_limit": 4,
+        "lanes": 5,
+        "duration_ms": 20000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      }
+    ],
+    "prespawned_zombies": {},
+    "zombies": {
+      "volcanobrowncoat": 14,
+      "imp": 32,
+      "flag": 5,
+      "stealthimp": 14,
+      "volcanoconehead": 11,
+      "nachonautimp": 7,
+      "volcanobuckethead": 8,
+      "landscaper": 1
+    },
+    "length_ms": 320500
+  }
+}

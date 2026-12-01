@@ -1,0 +1,1264 @@
+{
+  "194": {
+    "trip": "MainAdventure",
+    "level_index": 193,
+    "day": 20784,
+    "difficulty_tier": 0,
+    "battle_id": 581300904,
+    "battle": "Arc01_Issue_01_Level0388",
+    "seed": -59907909,
+    "seeded": true,
+    "layout_id": 48,
+    "rating": 4583,
+    "level_tier": 0,
+    "waves": [
+      {
+        "kind": "dynamic",
+        "start_ms": 0,
+        "end_ms": 1000,
+        "huge": false,
+        "zombies": {
+          "hiker": 1
+        },
+        "spawns": [
+          [
+            "hiker",
+            871,
+            0
+          ]
+        ],
+        "tier": 1,
+        "budget": 300,
+        "tier_limit": 1,
+        "lanes": 1,
+        "duration_ms": 1000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 1500,
+        "end_ms": 17500,
+        "huge": false,
+        "zombies": {
+          "hiker": 1
+        },
+        "spawns": [
+          [
+            "hiker",
+            8893,
+            4
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 17500,
+        "end_ms": 33500,
+        "huge": false,
+        "zombies": {
+          "hiker": 1
+        },
+        "spawns": [
+          [
+            "hiker",
+            19617,
+            0
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 33500,
+        "end_ms": 49500,
+        "huge": false,
+        "zombies": {
+          "hiker": 1
+        },
+        "spawns": [
+          [
+            "hiker",
+            39629,
+            3
+          ]
+        ],
+        "tier": 3,
+        "budget": 368,
+        "tier_limit": 1,
+        "lanes": 3,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 49500,
+        "end_ms": 65500,
+        "huge": false,
+        "zombies": {
+          "hiker": 4
+        },
+        "spawns": [
+          [
+            "hiker",
+            53663,
+            2
+          ],
+          [
+            "hiker",
+            54327,
+            0
+          ],
+          [
+            "hiker",
+            60963,
+            3
+          ],
+          [
+            "hiker",
+            64662,
+            3
+          ]
+        ],
+        "tier": 4,
+        "budget": 1148,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 65500,
+        "end_ms": 81500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "hiker": 4,
+          "hikerconehead": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            65707,
+            1
+          ],
+          [
+            "hiker",
+            67707,
+            3
+          ],
+          [
+            "hiker",
+            68259,
+            0
+          ],
+          [
+            "hiker",
+            72672,
+            1
+          ],
+          [
+            "hiker",
+            73224,
+            2
+          ],
+          [
+            "hikerconehead",
+            75983,
+            4
+          ]
+        ],
+        "tier": 13,
+        "budget": 1621,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 81500,
+        "end_ms": 97500,
+        "huge": false,
+        "zombies": {
+          "hikerconehead": 1,
+          "hiker": 2
+        },
+        "spawns": [
+          [
+            "hikerconehead",
+            84308,
+            3
+          ],
+          [
+            "hiker",
+            88893,
+            0
+          ],
+          [
+            "hiker",
+            90115,
+            2
+          ]
+        ],
+        "tier": 6,
+        "budget": 1267,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 97500,
+        "end_ms": 113500,
+        "huge": false,
+        "zombies": {
+          "hiker": 2,
+          "hikerconehead": 1
+        },
+        "spawns": [
+          [
+            "hiker",
+            102983,
+            0
+          ],
+          [
+            "hikerconehead",
+            112662,
+            1
+          ],
+          [
+            "hiker",
+            113500,
+            1
+          ]
+        ],
+        "tier": 7,
+        "budget": 1267,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 113500,
+        "end_ms": 129500,
+        "huge": false,
+        "zombies": {
+          "hiker": 2,
+          "hikerconehead": 1
+        },
+        "spawns": [
+          [
+            "hiker",
+            114919,
+            0
+          ],
+          [
+            "hiker",
+            120266,
+            0
+          ],
+          [
+            "hikerconehead",
+            120893,
+            3
+          ]
+        ],
+        "tier": 8,
+        "budget": 1267,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 129500,
+        "end_ms": 145500,
+        "huge": false,
+        "zombies": {
+          "hiker": 1,
+          "hikerconehead": 2
+        },
+        "spawns": [
+          [
+            "hiker",
+            131617,
+            2
+          ],
+          [
+            "hikerconehead",
+            134983,
+            0
+          ],
+          [
+            "hikerconehead",
+            143437,
+            3
+          ]
+        ],
+        "tier": 9,
+        "budget": 1502,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 145500,
+        "end_ms": 161500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "hikerbuckethead": 2,
+          "hiker": 2,
+          "hikerconehead": 1,
+          "acrobatimp": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            145707,
+            0
+          ],
+          [
+            "hikerbuckethead",
+            147707,
+            3
+          ],
+          [
+            "hiker",
+            151569,
+            3
+          ],
+          [
+            "hikerbuckethead",
+            152672,
+            0
+          ],
+          [
+            "hikerconehead",
+            153776,
+            3
+          ],
+          [
+            "acrobatimp",
+            159293,
+            3
+          ],
+          [
+            "hiker",
+            160948,
+            2
+          ],
+          [
+            "acrobatimp",
+            161500,
+            1
+          ]
+        ],
+        "tier": 29,
+        "budget": 4922,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 161500,
+        "end_ms": 177500,
+        "huge": false,
+        "zombies": {
+          "hikerconehead": 2,
+          "hiker": 1
+        },
+        "spawns": [
+          [
+            "hikerconehead",
+            164989,
+            4
+          ],
+          [
+            "hiker",
+            168266,
+            1
+          ],
+          [
+            "hikerconehead",
+            175872,
+            3
+          ]
+        ],
+        "tier": 11,
+        "budget": 1502,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 177500,
+        "end_ms": 193500,
+        "huge": false,
+        "zombies": {
+          "hikerconehead": 1,
+          "hiker": 4
+        },
+        "spawns": [
+          [
+            "hikerconehead",
+            178214,
+            4
+          ],
+          [
+            "hiker",
+            180989,
+            2
+          ],
+          [
+            "hiker",
+            182327,
+            2
+          ],
+          [
+            "hiker",
+            190979,
+            2
+          ],
+          [
+            "hiker",
+            193500,
+            1
+          ]
+        ],
+        "tier": 12,
+        "budget": 1621,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 193500,
+        "end_ms": 209500,
+        "huge": false,
+        "zombies": {
+          "hikerconehead": 1,
+          "hiker": 4
+        },
+        "spawns": [
+          [
+            "hikerconehead",
+            194919,
+            3
+          ],
+          [
+            "hiker",
+            195617,
+            4
+          ],
+          [
+            "hiker",
+            196308,
+            1
+          ],
+          [
+            "hiker",
+            198983,
+            1
+          ],
+          [
+            "hiker",
+            204963,
+            4
+          ]
+        ],
+        "tier": 13,
+        "budget": 1621,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 210500,
+        "end_ms": 234500,
+        "huge": false,
+        "zombies": {
+          "hiker": 5,
+          "hikerconehead": 2
+        },
+        "spawns": [
+          [
+            "hiker",
+            212629,
+            2
+          ],
+          [
+            "hiker",
+            219694,
+            4
+          ],
+          [
+            "hikerconehead",
+            222514,
+            3
+          ],
+          [
+            "hiker",
+            223422,
+            0
+          ],
+          [
+            "hiker",
+            231405,
+            3
+          ],
+          [
+            "hiker",
+            232058,
+            4
+          ],
+          [
+            "hikerconehead",
+            234500,
+            2
+          ]
+        ],
+        "tier": 14,
+        "budget": 2432,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 24000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 226500,
+        "end_ms": 242845,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "hikerconehead": 5,
+          "hikerbuckethead": 4,
+          "acrobatimp": 3,
+          "hiker": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            226500,
+            0
+          ],
+          [
+            "hikerconehead",
+            228500,
+            4
+          ],
+          [
+            "hikerconehead",
+            229052,
+            0
+          ],
+          [
+            "hikerbuckethead",
+            230707,
+            0
+          ],
+          [
+            "acrobatimp",
+            231811,
+            0
+          ],
+          [
+            "hikerconehead",
+            232362,
+            1
+          ],
+          [
+            "hikerbuckethead",
+            234569,
+            2
+          ],
+          [
+            "acrobatimp",
+            235121,
+            2
+          ],
+          [
+            "hiker",
+            235673,
+            2
+          ],
+          [
+            "hikerbuckethead",
+            236224,
+            3
+          ],
+          [
+            "hikerbuckethead",
+            237328,
+            3
+          ],
+          [
+            "hikerconehead",
+            238983,
+            3
+          ],
+          [
+            "hiker",
+            240086,
+            4
+          ],
+          [
+            "hikerconehead",
+            240638,
+            1
+          ],
+          [
+            "acrobatimp",
+            242845,
+            0
+          ]
+        ],
+        "tier": 45,
+        "budget": 9747,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 242500,
+        "end_ms": 258500,
+        "huge": false,
+        "zombies": {
+          "hikerconehead": 1,
+          "hiker": 4,
+          "hikerbuckethead": 1
+        },
+        "spawns": [
+          [
+            "hikerconehead",
+            243214,
+            2
+          ],
+          [
+            "hiker",
+            243919,
+            1
+          ],
+          [
+            "hikerbuckethead",
+            245308,
+            4
+          ],
+          [
+            "hiker",
+            246663,
+            0
+          ],
+          [
+            "hiker",
+            248629,
+            2
+          ],
+          [
+            "hiker",
+            255501,
+            3
+          ]
+        ],
+        "tier": 17,
+        "budget": 2415,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 268500,
+        "end_ms": 284500,
+        "huge": false,
+        "zombies": {
+          "hikerconehead": 1,
+          "hikerbuckethead": 2,
+          "hiker": 1
+        },
+        "spawns": [
+          [
+            "hikerconehead",
+            270617,
+            4
+          ],
+          [
+            "hikerbuckethead",
+            278292,
+            2
+          ],
+          [
+            "hiker",
+            281501,
+            3
+          ],
+          [
+            "hikerbuckethead",
+            284005,
+            4
+          ]
+        ],
+        "tier": 18,
+        "budget": 2658,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 284500,
+        "end_ms": 305120,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "hikerconehead": 5,
+          "zscoutleader": 1,
+          "landscaper": 1,
+          "hiker": 2,
+          "hikerbuckethead": 1,
+          "acrobatimp": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            284500,
+            0
+          ],
+          [
+            "hikerconehead",
+            286500,
+            1
+          ],
+          [
+            "zscoutleader",
+            287189,
+            3
+          ],
+          [
+            "landscaper",
+            288569,
+            0
+          ],
+          [
+            "hiker",
+            290638,
+            1
+          ],
+          [
+            "hikerbuckethead",
+            293396,
+            2
+          ],
+          [
+            "hikerconehead",
+            296155,
+            1
+          ],
+          [
+            "acrobatimp",
+            296844,
+            1
+          ],
+          [
+            "acrobatimp",
+            298913,
+            2
+          ],
+          [
+            "hikerconehead",
+            299603,
+            1
+          ],
+          [
+            "hiker",
+            300982,
+            2
+          ],
+          [
+            "hikerconehead",
+            302362,
+            0
+          ],
+          [
+            "hikerconehead",
+            305120,
+            1
+          ]
+        ],
+        "tier": 57,
+        "budget": 16186,
+        "tier_limit": 4,
+        "lanes": 5,
+        "duration_ms": 20000,
+        "featured": true,
+        "sure": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      }
+    ],
+    "prespawned_zombies": {},
+    "zombies": {
+      "hiker": 44,
+      "flag": 4,
+      "hikerconehead": 25,
+      "hikerbuckethead": 10,
+      "acrobatimp": 7,
+      "zscoutleader": 1,
+      "landscaper": 1
+    },
+    "length_ms": 305120
+  }
+}

@@ -1,0 +1,1376 @@
+{
+  "229": {
+    "trip": "MainAdventure",
+    "level_index": 228,
+    "day": 20784,
+    "difficulty_tier": 0,
+    "battle_id": 947943769,
+    "battle": "Arc01_Issue_01NEW_Level0229",
+    "seed": 1862406352,
+    "seeded": true,
+    "layout_id": 113,
+    "rating": 5722,
+    "level_tier": 0,
+    "waves": [
+      {
+        "kind": "dynamic",
+        "start_ms": 0,
+        "end_ms": 1000,
+        "huge": false,
+        "zombies": {
+          "imp": 1
+        },
+        "spawns": [
+          [
+            "imp",
+            45,
+            3
+          ]
+        ],
+        "tier": 1,
+        "budget": 300,
+        "tier_limit": 1,
+        "lanes": 1,
+        "duration_ms": 1000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 1500,
+        "end_ms": 17500,
+        "huge": false,
+        "zombies": {
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "imp",
+            8266,
+            4
+          ],
+          [
+            "imp",
+            16662,
+            3
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 17500,
+        "end_ms": 33500,
+        "huge": false,
+        "zombies": {
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "imp",
+            24266,
+            4
+          ],
+          [
+            "imp",
+            26709,
+            3
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 33500,
+        "end_ms": 49500,
+        "huge": false,
+        "zombies": {
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "imp",
+            42115,
+            4
+          ],
+          [
+            "imp",
+            49005,
+            4
+          ]
+        ],
+        "tier": 3,
+        "budget": 368,
+        "tier_limit": 1,
+        "lanes": 3,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 49500,
+        "end_ms": 65500,
+        "huge": false,
+        "zombies": {
+          "imp": 7
+        },
+        "spawns": [
+          [
+            "imp",
+            52308,
+            1
+          ],
+          [
+            "imp",
+            52989,
+            4
+          ],
+          [
+            "imp",
+            53663,
+            4
+          ],
+          [
+            "imp",
+            54327,
+            3
+          ],
+          [
+            "imp",
+            56266,
+            1
+          ],
+          [
+            "imp",
+            62501,
+            0
+          ],
+          [
+            "imp",
+            64662,
+            3
+          ]
+        ],
+        "tier": 4,
+        "budget": 1201,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 65500,
+        "end_ms": 81500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "chickenwrangler": 1,
+          "imp": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            70672,
+            1
+          ],
+          [
+            "chickenwrangler",
+            72672,
+            4
+          ],
+          [
+            "imp",
+            75983,
+            3
+          ]
+        ],
+        "tier": 13,
+        "budget": 2402,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 81500,
+        "end_ms": 97500,
+        "huge": false,
+        "zombies": {
+          "lineswinger": 1,
+          "imp": 3,
+          "lineswingerconehead": 1
+        },
+        "spawns": [
+          [
+            "lineswinger",
+            81500,
+            0
+          ],
+          [
+            "imp",
+            84308,
+            1
+          ],
+          [
+            "lineswingerconehead",
+            86983,
+            0
+          ],
+          [
+            "imp",
+            91292,
+            1
+          ],
+          [
+            "imp",
+            95872,
+            4
+          ]
+        ],
+        "tier": 6,
+        "budget": 1321,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 97500,
+        "end_ms": 113500,
+        "huge": false,
+        "zombies": {
+          "imp": 1,
+          "lineswinger": 2,
+          "lineswingerconehead": 1
+        },
+        "spawns": [
+          [
+            "imp",
+            98919,
+            3
+          ],
+          [
+            "lineswinger",
+            99617,
+            4
+          ],
+          [
+            "lineswingerconehead",
+            104893,
+            2
+          ],
+          [
+            "lineswinger",
+            112282,
+            1
+          ]
+        ],
+        "tier": 7,
+        "budget": 1321,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 113500,
+        "end_ms": 129500,
+        "huge": false,
+        "zombies": {
+          "lineswinger": 2,
+          "lineswingerconehead": 1,
+          "imp": 1
+        },
+        "spawns": [
+          [
+            "lineswinger",
+            117663,
+            4
+          ],
+          [
+            "lineswingerconehead",
+            118983,
+            0
+          ],
+          [
+            "lineswinger",
+            120893,
+            3
+          ],
+          [
+            "imp",
+            127872,
+            2
+          ]
+        ],
+        "tier": 8,
+        "budget": 1321,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 129500,
+        "end_ms": 145500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "lineswinger": 1,
+          "imp": 4,
+          "lineswingerbuckethead": 1,
+          "chickenwrangler": 1,
+          "lineswingerconehead": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            129707,
+            4
+          ],
+          [
+            "lineswinger",
+            131707,
+            4
+          ],
+          [
+            "imp",
+            133362,
+            0
+          ],
+          [
+            "imp",
+            134466,
+            4
+          ],
+          [
+            "imp",
+            135017,
+            4
+          ],
+          [
+            "lineswingerbuckethead",
+            136121,
+            2
+          ],
+          [
+            "chickenwrangler",
+            137776,
+            3
+          ],
+          [
+            "imp",
+            141086,
+            1
+          ],
+          [
+            "lineswingerconehead",
+            143845,
+            2
+          ]
+        ],
+        "tier": 26,
+        "budget": 4455,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 145500,
+        "end_ms": 161500,
+        "huge": false,
+        "zombies": {
+          "imp": 2,
+          "lineswingerconehead": 2,
+          "lineswinger": 1
+        },
+        "spawns": [
+          [
+            "imp",
+            145500,
+            4
+          ],
+          [
+            "imp",
+            152266,
+            3
+          ],
+          [
+            "lineswingerconehead",
+            154709,
+            4
+          ],
+          [
+            "lineswinger",
+            157491,
+            3
+          ],
+          [
+            "lineswingerconehead",
+            158501,
+            3
+          ]
+        ],
+        "tier": 10,
+        "budget": 1690,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 161500,
+        "end_ms": 177500,
+        "huge": false,
+        "zombies": {
+          "lineswinger": 2,
+          "imp": 3,
+          "lineswingerconehead": 1
+        },
+        "spawns": [
+          [
+            "lineswinger",
+            162919,
+            3
+          ],
+          [
+            "imp",
+            165663,
+            2
+          ],
+          [
+            "lineswingerconehead",
+            166327,
+            3
+          ],
+          [
+            "lineswinger",
+            170115,
+            1
+          ],
+          [
+            "imp",
+            171292,
+            4
+          ],
+          [
+            "imp",
+            175872,
+            2
+          ]
+        ],
+        "tier": 11,
+        "budget": 1690,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 177500,
+        "end_ms": 193500,
+        "huge": false,
+        "zombies": {
+          "chickenwrangler": 1,
+          "imp": 1
+        },
+        "spawns": [
+          [
+            "chickenwrangler",
+            180308,
+            1
+          ],
+          [
+            "imp",
+            193500,
+            1
+          ]
+        ],
+        "tier": 12,
+        "budget": 2402,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 193500,
+        "end_ms": 209500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "lineswinger": 1,
+          "imp": 3,
+          "lineswingerbuckethead": 2,
+          "lineswingerconehead": 3,
+          "chickenwrangler": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            194810,
+            3
+          ],
+          [
+            "lineswinger",
+            196810,
+            2
+          ],
+          [
+            "imp",
+            197914,
+            3
+          ],
+          [
+            "lineswingerbuckethead",
+            198466,
+            1
+          ],
+          [
+            "imp",
+            200672,
+            4
+          ],
+          [
+            "lineswingerconehead",
+            201224,
+            2
+          ],
+          [
+            "chickenwrangler",
+            203431,
+            1
+          ],
+          [
+            "lineswingerconehead",
+            203983,
+            0
+          ],
+          [
+            "lineswingerconehead",
+            205086,
+            4
+          ],
+          [
+            "imp",
+            207293,
+            2
+          ],
+          [
+            "lineswingerbuckethead",
+            208397,
+            3
+          ],
+          [
+            "chickenwrangler",
+            209500,
+            4
+          ]
+        ],
+        "tier": 39,
+        "budget": 8486,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 210500,
+        "end_ms": 226500,
+        "huge": false,
+        "zombies": {
+          "chickenwrangler": 1,
+          "imp": 1
+        },
+        "spawns": [
+          [
+            "chickenwrangler",
+            217893,
+            2
+          ],
+          [
+            "imp",
+            221419,
+            0
+          ]
+        ],
+        "tier": 14,
+        "budget": 2402,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 226500,
+        "end_ms": 242500,
+        "huge": false,
+        "zombies": {
+          "imp": 1,
+          "chickenwrangler": 1,
+          "lineswinger": 1
+        },
+        "spawns": [
+          [
+            "imp",
+            229308,
+            3
+          ],
+          [
+            "chickenwrangler",
+            231327,
+            0
+          ],
+          [
+            "lineswinger",
+            241282,
+            0
+          ]
+        ],
+        "tier": 15,
+        "budget": 2773,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 242500,
+        "end_ms": 259397,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "lineswingerbuckethead": 4,
+          "lineswingerconehead": 5,
+          "lineswinger": 2,
+          "imp": 8,
+          "chickenwrangler": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            242500,
+            4
+          ],
+          [
+            "lineswingerbuckethead",
+            244500,
+            1
+          ],
+          [
+            "lineswingerconehead",
+            245052,
+            0
+          ],
+          [
+            "lineswinger",
+            246156,
+            4
+          ],
+          [
+            "imp",
+            246707,
+            3
+          ],
+          [
+            "lineswinger",
+            247259,
+            0
+          ],
+          [
+            "lineswingerconehead",
+            248363,
+            2
+          ],
+          [
+            "lineswingerconehead",
+            248914,
+            4
+          ],
+          [
+            "lineswingerbuckethead",
+            249466,
+            0
+          ],
+          [
+            "lineswingerconehead",
+            250018,
+            3
+          ],
+          [
+            "imp",
+            250569,
+            1
+          ],
+          [
+            "chickenwrangler",
+            251121,
+            0
+          ],
+          [
+            "imp",
+            251673,
+            4
+          ],
+          [
+            "imp",
+            252225,
+            2
+          ],
+          [
+            "lineswingerconehead",
+            252776,
+            4
+          ],
+          [
+            "imp",
+            253328,
+            0
+          ],
+          [
+            "imp",
+            253880,
+            0
+          ],
+          [
+            "lineswingerbuckethead",
+            254431,
+            0
+          ],
+          [
+            "lineswingerbuckethead",
+            256638,
+            3
+          ],
+          [
+            "chickenwrangler",
+            257742,
+            0
+          ],
+          [
+            "imp",
+            258845,
+            2
+          ],
+          [
+            "imp",
+            259397,
+            2
+          ]
+        ],
+        "tier": 49,
+        "budget": 12115,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 268500,
+        "end_ms": 284500,
+        "huge": false,
+        "zombies": {
+          "chickenwrangler": 1,
+          "lineswingerconehead": 1,
+          "lineswingerbuckethead": 1
+        },
+        "spawns": [
+          [
+            "chickenwrangler",
+            270617,
+            3
+          ],
+          [
+            "lineswingerconehead",
+            275893,
+            4
+          ],
+          [
+            "lineswingerbuckethead",
+            284005,
+            2
+          ]
+        ],
+        "tier": 18,
+        "budget": 3605,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 284500,
+        "end_ms": 300500,
+        "huge": false,
+        "zombies": {
+          "chickenwrangler": 1,
+          "imp": 1,
+          "lineswingerconehead": 1,
+          "lineswinger": 1
+        },
+        "spawns": [
+          [
+            "chickenwrangler",
+            284500,
+            2
+          ],
+          [
+            "imp",
+            285919,
+            1
+          ],
+          [
+            "lineswingerconehead",
+            287989,
+            0
+          ],
+          [
+            "lineswinger",
+            291893,
+            3
+          ]
+        ],
+        "tier": 19,
+        "budget": 3188,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 300500,
+        "end_ms": 321810,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "gargantuar": 1,
+          "magmazombie": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            300500,
+            1
+          ],
+          [
+            "gargantuar",
+            302500,
+            0
+          ],
+          [
+            "magmazombie",
+            321810,
+            3
+          ]
+        ],
+        "tier": 60,
+        "budget": 19048,
+        "tier_limit": 4,
+        "lanes": 5,
+        "duration_ms": 20000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      }
+    ],
+    "prespawned_zombies": {},
+    "zombies": {
+      "imp": 44,
+      "flag": 5,
+      "chickenwrangler": 11,
+      "lineswinger": 14,
+      "lineswingerconehead": 17,
+      "lineswingerbuckethead": 8,
+      "gargantuar": 1,
+      "magmazombie": 1
+    },
+    "length_ms": 321810
+  }
+}

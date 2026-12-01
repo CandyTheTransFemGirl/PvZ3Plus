@@ -1,0 +1,1590 @@
+{
+  "260": {
+    "trip": "MainAdventure",
+    "level_index": 259,
+    "day": 20784,
+    "difficulty_tier": 0,
+    "battle_id": 1889956654,
+    "battle": "Arc01_Issue_01NEW_Level0260",
+    "seed": -2029276416,
+    "seeded": true,
+    "layout_id": 257,
+    "rating": 6750,
+    "level_tier": 0,
+    "waves": [
+      {
+        "kind": "dynamic",
+        "start_ms": 0,
+        "end_ms": 1000,
+        "huge": false,
+        "zombies": {
+          "imp": 1
+        },
+        "spawns": [
+          [
+            "imp",
+            948,
+            0
+          ]
+        ],
+        "tier": 1,
+        "budget": 300,
+        "tier_limit": 1,
+        "lanes": 1,
+        "duration_ms": 1000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 1500,
+        "end_ms": 17500,
+        "huge": false,
+        "zombies": {
+          "beachbrowncoat": 1
+        },
+        "spawns": [
+          [
+            "beachbrowncoat",
+            10115,
+            2
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 17500,
+        "end_ms": 33500,
+        "huge": false,
+        "zombies": {
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "imp",
+            28419,
+            0
+          ],
+          [
+            "imp",
+            28963,
+            2
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 33500,
+        "end_ms": 49500,
+        "huge": false,
+        "zombies": {
+          "beachbrowncoat": 1
+        },
+        "spawns": [
+          [
+            "beachbrowncoat",
+            38983,
+            2
+          ]
+        ],
+        "tier": 3,
+        "budget": 368,
+        "tier_limit": 1,
+        "lanes": 3,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 49500,
+        "end_ms": 65500,
+        "huge": false,
+        "zombies": {
+          "beachbrowncoat": 3,
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "beachbrowncoat",
+            54327,
+            2
+          ],
+          [
+            "beachbrowncoat",
+            55629,
+            4
+          ],
+          [
+            "imp",
+            62501,
+            1
+          ],
+          [
+            "imp",
+            63872,
+            1
+          ],
+          [
+            "beachbrowncoat",
+            65500,
+            4
+          ]
+        ],
+        "tier": 4,
+        "budget": 1212,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 65500,
+        "end_ms": 81500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "imp": 2,
+          "beachbrowncoat": 1,
+          "beachconehead": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            65500,
+            4
+          ],
+          [
+            "imp",
+            67500,
+            1
+          ],
+          [
+            "beachbrowncoat",
+            70810,
+            4
+          ],
+          [
+            "beachconehead",
+            77983,
+            0
+          ],
+          [
+            "beachconehead",
+            78534,
+            0
+          ],
+          [
+            "imp",
+            79638,
+            1
+          ]
+        ],
+        "tier": 13,
+        "budget": 1704,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 81500,
+        "end_ms": 97500,
+        "huge": false,
+        "zombies": {
+          "imp": 1,
+          "beachconehead": 1,
+          "beachbrowncoat": 2
+        },
+        "spawns": [
+          [
+            "imp",
+            82919,
+            3
+          ],
+          [
+            "beachconehead",
+            86983,
+            3
+          ],
+          [
+            "beachbrowncoat",
+            90115,
+            4
+          ],
+          [
+            "beachbrowncoat",
+            93491,
+            2
+          ]
+        ],
+        "tier": 6,
+        "budget": 1332,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 97500,
+        "end_ms": 113500,
+        "huge": false,
+        "zombies": {
+          "beachbrowncoat": 2,
+          "imp": 1,
+          "beachconehead": 1
+        },
+        "spawns": [
+          [
+            "beachbrowncoat",
+            100308,
+            4
+          ],
+          [
+            "imp",
+            100989,
+            2
+          ],
+          [
+            "beachbrowncoat",
+            104893,
+            2
+          ],
+          [
+            "beachconehead",
+            111872,
+            4
+          ]
+        ],
+        "tier": 7,
+        "budget": 1332,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 113500,
+        "end_ms": 129500,
+        "huge": false,
+        "zombies": {
+          "beachbrowncoat": 2,
+          "imp": 1,
+          "beachconehead": 1
+        },
+        "spawns": [
+          [
+            "beachbrowncoat",
+            113500,
+            2
+          ],
+          [
+            "beachbrowncoat",
+            123862,
+            2
+          ],
+          [
+            "imp",
+            127872,
+            4
+          ],
+          [
+            "beachconehead",
+            128282,
+            4
+          ]
+        ],
+        "tier": 8,
+        "budget": 1332,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 129500,
+        "end_ms": 145500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "imp": 4,
+          "beachbrowncoat": 4,
+          "beachconehead": 2,
+          "beachbuckethead": 2
+        },
+        "spawns": [
+          [
+            "flag",
+            129707,
+            4
+          ],
+          [
+            "imp",
+            131707,
+            1
+          ],
+          [
+            "beachbrowncoat",
+            132259,
+            3
+          ],
+          [
+            "beachconehead",
+            132810,
+            4
+          ],
+          [
+            "imp",
+            134466,
+            0
+          ],
+          [
+            "beachbrowncoat",
+            136121,
+            1
+          ],
+          [
+            "beachbuckethead",
+            137776,
+            4
+          ],
+          [
+            "imp",
+            138879,
+            1
+          ],
+          [
+            "beachbuckethead",
+            139431,
+            1
+          ],
+          [
+            "beachbrowncoat",
+            139983,
+            0
+          ],
+          [
+            "imp",
+            140534,
+            3
+          ],
+          [
+            "beachbrowncoat",
+            141086,
+            3
+          ],
+          [
+            "beachconehead",
+            144948,
+            2
+          ]
+        ],
+        "tier": 26,
+        "budget": 4494,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 145500,
+        "end_ms": 161500,
+        "huge": false,
+        "zombies": {
+          "imp": 3,
+          "beachconehead": 1,
+          "beachbrowncoat": 2
+        },
+        "spawns": [
+          [
+            "imp",
+            148308,
+            0
+          ],
+          [
+            "beachconehead",
+            148989,
+            0
+          ],
+          [
+            "imp",
+            149663,
+            3
+          ],
+          [
+            "imp",
+            151629,
+            4
+          ],
+          [
+            "beachbrowncoat",
+            152266,
+            1
+          ],
+          [
+            "beachbrowncoat",
+            155292,
+            3
+          ]
+        ],
+        "tier": 10,
+        "budget": 1584,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 161500,
+        "end_ms": 177500,
+        "huge": false,
+        "zombies": {
+          "beachconehead": 1,
+          "beachbrowncoat": 3,
+          "imp": 1
+        },
+        "spawns": [
+          [
+            "beachconehead",
+            164308,
+            2
+          ],
+          [
+            "beachbrowncoat",
+            166983,
+            3
+          ],
+          [
+            "beachbrowncoat",
+            175437,
+            3
+          ],
+          [
+            "beachbrowncoat",
+            176282,
+            1
+          ],
+          [
+            "imp",
+            177005,
+            1
+          ]
+        ],
+        "tier": 11,
+        "budget": 1584,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 177500,
+        "end_ms": 193500,
+        "huge": false,
+        "zombies": {
+          "beachconehead": 1,
+          "beachbrowncoat": 3,
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "beachconehead",
+            177500,
+            1
+          ],
+          [
+            "beachbrowncoat",
+            178919,
+            1
+          ],
+          [
+            "imp",
+            184893,
+            0
+          ],
+          [
+            "beachbrowncoat",
+            185509,
+            3
+          ],
+          [
+            "beachbrowncoat",
+            192282,
+            0
+          ],
+          [
+            "imp",
+            193005,
+            3
+          ]
+        ],
+        "tier": 12,
+        "budget": 1704,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 193500,
+        "end_ms": 209500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "beachbuckethead": 2,
+          "imp": 2,
+          "beachconehead": 2,
+          "beachbrowncoat": 3,
+          "volleyballzombie": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            193500,
+            1
+          ],
+          [
+            "beachbuckethead",
+            195500,
+            4
+          ],
+          [
+            "imp",
+            196051,
+            0
+          ],
+          [
+            "beachconehead",
+            197155,
+            3
+          ],
+          [
+            "beachbrowncoat",
+            197707,
+            2
+          ],
+          [
+            "beachbrowncoat",
+            198258,
+            2
+          ],
+          [
+            "beachbuckethead",
+            201017,
+            0
+          ],
+          [
+            "beachbrowncoat",
+            203224,
+            2
+          ],
+          [
+            "volleyballzombie",
+            203776,
+            4
+          ],
+          [
+            "beachconehead",
+            204327,
+            1
+          ],
+          [
+            "imp",
+            205982,
+            4
+          ]
+        ],
+        "tier": 39,
+        "budget": 9265,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 210500,
+        "end_ms": 226500,
+        "huge": false,
+        "zombies": {
+          "beachbrowncoat": 1,
+          "beachconehead": 2,
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "beachbrowncoat",
+            213989,
+            4
+          ],
+          [
+            "beachconehead",
+            214663,
+            3
+          ],
+          [
+            "beachconehead",
+            217266,
+            0
+          ],
+          [
+            "imp",
+            223501,
+            4
+          ],
+          [
+            "imp",
+            224437,
+            3
+          ]
+        ],
+        "tier": 14,
+        "budget": 1704,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 226500,
+        "end_ms": 242500,
+        "huge": false,
+        "zombies": {
+          "beachbrowncoat": 4,
+          "beachconehead": 2,
+          "imp": 2
+        },
+        "spawns": [
+          [
+            "beachbrowncoat",
+            228617,
+            0
+          ],
+          [
+            "beachconehead",
+            231327,
+            1
+          ],
+          [
+            "beachconehead",
+            233893,
+            2
+          ],
+          [
+            "beachbrowncoat",
+            235115,
+            0
+          ],
+          [
+            "imp",
+            236862,
+            4
+          ],
+          [
+            "imp",
+            237963,
+            4
+          ],
+          [
+            "beachbrowncoat",
+            241662,
+            2
+          ],
+          [
+            "beachbrowncoat",
+            242299,
+            1
+          ]
+        ],
+        "tier": 15,
+        "budget": 2544,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 242500,
+        "end_ms": 260500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "imp": 3,
+          "volleyballzombie": 1,
+          "beachbrowncoat": 4,
+          "beachbuckethead": 3,
+          "beachconehead": 6
+        },
+        "spawns": [
+          [
+            "flag",
+            242500,
+            4
+          ],
+          [
+            "imp",
+            244500,
+            4
+          ],
+          [
+            "volleyballzombie",
+            245052,
+            1
+          ],
+          [
+            "beachbrowncoat",
+            245603,
+            3
+          ],
+          [
+            "beachbuckethead",
+            246707,
+            1
+          ],
+          [
+            "beachbrowncoat",
+            247810,
+            1
+          ],
+          [
+            "beachconehead",
+            248914,
+            3
+          ],
+          [
+            "beachbuckethead",
+            249466,
+            2
+          ],
+          [
+            "beachconehead",
+            250017,
+            1
+          ],
+          [
+            "beachbuckethead",
+            252224,
+            1
+          ],
+          [
+            "beachbrowncoat",
+            252776,
+            4
+          ],
+          [
+            "imp",
+            254983,
+            4
+          ],
+          [
+            "beachconehead",
+            255534,
+            3
+          ],
+          [
+            "beachbrowncoat",
+            256086,
+            0
+          ],
+          [
+            "beachconehead",
+            258845,
+            4
+          ],
+          [
+            "beachconehead",
+            259397,
+            2
+          ],
+          [
+            "imp",
+            259948,
+            2
+          ],
+          [
+            "beachconehead",
+            260500,
+            2
+          ]
+        ],
+        "tier": 49,
+        "budget": 12634,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 268500,
+        "end_ms": 284500,
+        "huge": false,
+        "zombies": {
+          "imp": 3,
+          "beachbrowncoat": 2,
+          "beachbuckethead": 1,
+          "beachconehead": 2
+        },
+        "spawns": [
+          [
+            "imp",
+            269214,
+            3
+          ],
+          [
+            "imp",
+            269919,
+            1
+          ],
+          [
+            "beachbrowncoat",
+            273327,
+            2
+          ],
+          [
+            "beachbuckethead",
+            274629,
+            3
+          ],
+          [
+            "imp",
+            277115,
+            3
+          ],
+          [
+            "beachconehead",
+            277709,
+            0
+          ],
+          [
+            "beachconehead",
+            283282,
+            4
+          ],
+          [
+            "beachbrowncoat",
+            284500,
+            4
+          ]
+        ],
+        "tier": 18,
+        "budget": 2916,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 284500,
+        "end_ms": 300500,
+        "huge": false,
+        "zombies": {
+          "imp": 2,
+          "beachbrowncoat": 5,
+          "beachconehead": 1,
+          "beachbuckethead": 1
+        },
+        "spawns": [
+          [
+            "imp",
+            284500,
+            3
+          ],
+          [
+            "beachbrowncoat",
+            285214,
+            2
+          ],
+          [
+            "imp",
+            286617,
+            0
+          ],
+          [
+            "beachbrowncoat",
+            287989,
+            0
+          ],
+          [
+            "beachbrowncoat",
+            290629,
+            4
+          ],
+          [
+            "beachconehead",
+            293115,
+            3
+          ],
+          [
+            "beachbuckethead",
+            296491,
+            2
+          ],
+          [
+            "beachbrowncoat",
+            300299,
+            4
+          ],
+          [
+            "beachbrowncoat",
+            300500,
+            4
+          ]
+        ],
+        "tier": 19,
+        "budget": 3005,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 300500,
+        "end_ms": 320500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "gargantuar": 1,
+          "imp": 1,
+          "beachconehead": 1,
+          "slippingimp": 2,
+          "volleyballzombie": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            302638,
+            0
+          ],
+          [
+            "gargantuar",
+            304638,
+            0
+          ],
+          [
+            "imp",
+            305328,
+            0
+          ],
+          [
+            "beachconehead",
+            306707,
+            0
+          ],
+          [
+            "slippingimp",
+            313603,
+            1
+          ],
+          [
+            "slippingimp",
+            314293,
+            3
+          ],
+          [
+            "volleyballzombie",
+            318431,
+            0
+          ]
+        ],
+        "tier": 60,
+        "budget": 20885,
+        "tier_limit": 4,
+        "lanes": 5,
+        "duration_ms": 20000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      }
+    ],
+    "prespawned_zombies": {},
+    "zombies": {
+      "imp": 35,
+      "beachbrowncoat": 43,
+      "flag": 5,
+      "beachconehead": 26,
+      "beachbuckethead": 9,
+      "volleyballzombie": 3,
+      "gargantuar": 1,
+      "slippingimp": 2
+    },
+    "length_ms": 320500
+  }
+}

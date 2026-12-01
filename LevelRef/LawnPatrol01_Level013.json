@@ -1,0 +1,1205 @@
+{
+  "186": {
+    "trip": "MainAdventure",
+    "level_index": 185,
+    "day": 20784,
+    "difficulty_tier": 0,
+    "battle_id": 423757537,
+    "battle": "LawnPatrol01_Level013",
+    "seed": -1625991856,
+    "seeded": true,
+    "layout_id": 76,
+    "rating": 4639,
+    "level_tier": 0,
+    "waves": [
+      {
+        "kind": "dynamic",
+        "start_ms": 0,
+        "end_ms": 1000,
+        "huge": false,
+        "zombies": {
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "parasolzombie",
+            716,
+            4
+          ]
+        ],
+        "tier": 1,
+        "budget": 300,
+        "tier_limit": 1,
+        "lanes": 1,
+        "duration_ms": 1000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 1500,
+        "end_ms": 17500,
+        "huge": false,
+        "zombies": {
+          "volcanobrowncoat": 1
+        },
+        "spawns": [
+          [
+            "volcanobrowncoat",
+            6983,
+            2
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 17500,
+        "end_ms": 33500,
+        "huge": false,
+        "zombies": {
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "parasolzombie",
+            30979,
+            4
+          ]
+        ],
+        "tier": 2,
+        "budget": 336,
+        "tier_limit": 1,
+        "lanes": 2,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 33500,
+        "end_ms": 49500,
+        "huge": false,
+        "zombies": {
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "parasolzombie",
+            34214,
+            4
+          ]
+        ],
+        "tier": 3,
+        "budget": 368,
+        "tier_limit": 1,
+        "lanes": 3,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 49500,
+        "end_ms": 65500,
+        "huge": false,
+        "zombies": {
+          "volcanobrowncoat": 1,
+          "parasolzombie": 3
+        },
+        "spawns": [
+          [
+            "volcanobrowncoat",
+            49500,
+            4
+          ],
+          [
+            "parasolzombie",
+            52308,
+            3
+          ],
+          [
+            "parasolzombie",
+            58115,
+            2
+          ],
+          [
+            "parasolzombie",
+            63872,
+            3
+          ]
+        ],
+        "tier": 4,
+        "budget": 1169,
+        "tier_limit": 1,
+        "lanes": 4,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 65500,
+        "end_ms": 81500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "volcanoconehead": 1,
+          "parasolzombie": 3,
+          "volcanobrowncoat": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            65500,
+            4
+          ],
+          [
+            "volcanoconehead",
+            67500,
+            4
+          ],
+          [
+            "parasolzombie",
+            68052,
+            1
+          ],
+          [
+            "volcanobrowncoat",
+            69156,
+            4
+          ],
+          [
+            "parasolzombie",
+            75225,
+            1
+          ],
+          [
+            "parasolzombie",
+            76328,
+            4
+          ]
+        ],
+        "tier": 13,
+        "budget": 1649,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 81500,
+        "end_ms": 97500,
+        "huge": false,
+        "zombies": {
+          "parasolzombie": 1,
+          "volcanobrowncoat": 1,
+          "volcanoconehead": 1
+        },
+        "spawns": [
+          [
+            "parasolzombie",
+            84308,
+            4
+          ],
+          [
+            "volcanobrowncoat",
+            91292,
+            0
+          ],
+          [
+            "volcanoconehead",
+            94501,
+            4
+          ]
+        ],
+        "tier": 6,
+        "budget": 1289,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 97500,
+        "end_ms": 113500,
+        "huge": false,
+        "zombies": {
+          "volcanoconehead": 1,
+          "volcanobrowncoat": 1,
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "volcanoconehead",
+            98919,
+            0
+          ],
+          [
+            "volcanobrowncoat",
+            111437,
+            0
+          ],
+          [
+            "parasolzombie",
+            113500,
+            0
+          ]
+        ],
+        "tier": 7,
+        "budget": 1289,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 113500,
+        "end_ms": 129500,
+        "huge": false,
+        "zombies": {
+          "volcanoconehead": 1,
+          "volcanobrowncoat": 1,
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "volcanoconehead",
+            114919,
+            3
+          ],
+          [
+            "volcanobrowncoat",
+            118983,
+            4
+          ],
+          [
+            "parasolzombie",
+            129299,
+            0
+          ]
+        ],
+        "tier": 8,
+        "budget": 1289,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 129500,
+        "end_ms": 145500,
+        "huge": false,
+        "zombies": {
+          "parasolzombie": 2,
+          "volcanoconehead": 1,
+          "volcanobrowncoat": 1
+        },
+        "spawns": [
+          [
+            "parasolzombie",
+            129500,
+            0
+          ],
+          [
+            "parasolzombie",
+            131617,
+            4
+          ],
+          [
+            "volcanoconehead",
+            139862,
+            4
+          ],
+          [
+            "volcanobrowncoat",
+            142004,
+            2
+          ]
+        ],
+        "tier": 9,
+        "budget": 1529,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 145500,
+        "end_ms": 161500,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "digger": 1,
+          "deadlift": 1,
+          "volcanobrowncoat": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            150672,
+            2
+          ],
+          [
+            "digger",
+            152672,
+            0
+          ],
+          [
+            "deadlift",
+            155431,
+            0
+          ],
+          [
+            "volcanobrowncoat",
+            155983,
+            4
+          ]
+        ],
+        "tier": 29,
+        "budget": 5012,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 161500,
+        "end_ms": 177500,
+        "huge": false,
+        "zombies": {
+          "volcanoconehead": 1,
+          "volcanobrowncoat": 2,
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "volcanoconehead",
+            164989,
+            2
+          ],
+          [
+            "volcanobrowncoat",
+            167629,
+            4
+          ],
+          [
+            "volcanobrowncoat",
+            172963,
+            0
+          ],
+          [
+            "parasolzombie",
+            176282,
+            3
+          ]
+        ],
+        "tier": 11,
+        "budget": 1529,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 177500,
+        "end_ms": 193500,
+        "huge": false,
+        "zombies": {
+          "parasolzombie": 2,
+          "volcanoconehead": 1,
+          "volcanobrowncoat": 2
+        },
+        "spawns": [
+          [
+            "parasolzombie",
+            178214,
+            1
+          ],
+          [
+            "parasolzombie",
+            180308,
+            2
+          ],
+          [
+            "volcanoconehead",
+            180989,
+            0
+          ],
+          [
+            "volcanobrowncoat",
+            182983,
+            3
+          ],
+          [
+            "volcanobrowncoat",
+            189491,
+            3
+          ]
+        ],
+        "tier": 12,
+        "budget": 1649,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 193500,
+        "end_ms": 209500,
+        "huge": false,
+        "zombies": {
+          "volcanobrowncoat": 1,
+          "volcanoconehead": 2,
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "volcanobrowncoat",
+            196308,
+            1
+          ],
+          [
+            "volcanoconehead",
+            203862,
+            3
+          ],
+          [
+            "parasolzombie",
+            207437,
+            0
+          ],
+          [
+            "volcanoconehead",
+            209299,
+            2
+          ]
+        ],
+        "tier": 13,
+        "budget": 1649,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 210500,
+        "end_ms": 234500,
+        "huge": false,
+        "zombies": {
+          "volcanobrowncoat": 2,
+          "volcanoconehead": 3,
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "volcanobrowncoat",
+            217741,
+            2
+          ],
+          [
+            "volcanoconehead",
+            218725,
+            3
+          ],
+          [
+            "volcanoconehead",
+            219694,
+            2
+          ],
+          [
+            "volcanoconehead",
+            221589,
+            1
+          ],
+          [
+            "parasolzombie",
+            229257,
+            4
+          ],
+          [
+            "volcanobrowncoat",
+            233758,
+            1
+          ]
+        ],
+        "tier": 14,
+        "budget": 2474,
+        "tier_limit": 2,
+        "lanes": 5,
+        "duration_ms": 24000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 226500,
+        "end_ms": 243948,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "volcanobuckethead": 1,
+          "digger": 1,
+          "deadlift": 1,
+          "volcanobrowncoat": 1,
+          "parasolzombie": 2,
+          "volcanoconehead": 2,
+          "nachonautimp": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            226500,
+            2
+          ],
+          [
+            "volcanobuckethead",
+            228500,
+            1
+          ],
+          [
+            "digger",
+            229051,
+            1
+          ],
+          [
+            "deadlift",
+            231810,
+            3
+          ],
+          [
+            "volcanobrowncoat",
+            235672,
+            0
+          ],
+          [
+            "parasolzombie",
+            236224,
+            0
+          ],
+          [
+            "volcanoconehead",
+            237327,
+            2
+          ],
+          [
+            "volcanoconehead",
+            238431,
+            4
+          ],
+          [
+            "nachonautimp",
+            242293,
+            0
+          ],
+          [
+            "parasolzombie",
+            243948,
+            3
+          ]
+        ],
+        "tier": 45,
+        "budget": 9927,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 242500,
+        "end_ms": 258500,
+        "huge": false,
+        "zombies": {
+          "volcanobrowncoat": 3,
+          "volcanoconehead": 1,
+          "volcanobuckethead": 1,
+          "parasolzombie": 1
+        },
+        "spawns": [
+          [
+            "volcanobrowncoat",
+            243214,
+            4
+          ],
+          [
+            "volcanoconehead",
+            245308,
+            1
+          ],
+          [
+            "volcanobuckethead",
+            247327,
+            2
+          ],
+          [
+            "parasolzombie",
+            249266,
+            4
+          ],
+          [
+            "volcanobrowncoat",
+            249893,
+            0
+          ],
+          [
+            "volcanobrowncoat",
+            251115,
+            2
+          ]
+        ],
+        "tier": 17,
+        "budget": 2458,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 268500,
+        "end_ms": 284500,
+        "huge": false,
+        "zombies": {
+          "nachonautimp": 1
+        },
+        "spawns": [
+          [
+            "nachonautimp",
+            277115,
+            4
+          ]
+        ],
+        "tier": 18,
+        "budget": 2704,
+        "tier_limit": 3,
+        "lanes": 5,
+        "duration_ms": 16000,
+        "featured": false,
+        "sure": [
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      },
+      {
+        "kind": "dynamic",
+        "start_ms": 284500,
+        "end_ms": 305810,
+        "huge": true,
+        "zombies": {
+          "flag": 1,
+          "volcanoconehead": 5,
+          "nachonautimp": 2,
+          "volcanobrowncoat": 1,
+          "parasolzombie": 3,
+          "digger": 2,
+          "volcanobuckethead": 2,
+          "deadlift": 1
+        },
+        "spawns": [
+          [
+            "flag",
+            284500,
+            3
+          ],
+          [
+            "volcanoconehead",
+            286500,
+            4
+          ],
+          [
+            "nachonautimp",
+            288569,
+            3
+          ],
+          [
+            "volcanobrowncoat",
+            289258,
+            0
+          ],
+          [
+            "volcanoconehead",
+            289948,
+            0
+          ],
+          [
+            "volcanoconehead",
+            294086,
+            2
+          ],
+          [
+            "volcanoconehead",
+            295465,
+            2
+          ],
+          [
+            "parasolzombie",
+            296155,
+            1
+          ],
+          [
+            "parasolzombie",
+            296844,
+            0
+          ],
+          [
+            "digger",
+            297534,
+            0
+          ],
+          [
+            "digger",
+            300293,
+            0
+          ],
+          [
+            "volcanoconehead",
+            300982,
+            0
+          ],
+          [
+            "volcanobuckethead",
+            301672,
+            3
+          ],
+          [
+            "volcanobuckethead",
+            303051,
+            2
+          ],
+          [
+            "deadlift",
+            303741,
+            4
+          ],
+          [
+            "nachonautimp",
+            305120,
+            3
+          ],
+          [
+            "parasolzombie",
+            305810,
+            2
+          ]
+        ],
+        "tier": 57,
+        "budget": 16483,
+        "tier_limit": 4,
+        "lanes": 5,
+        "duration_ms": 20000,
+        "featured": true,
+        "sure": [
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "next_wave_health_pct": null
+      }
+    ],
+    "prespawned_zombies": {},
+    "zombies": {
+      "parasolzombie": 25,
+      "volcanobrowncoat": 20,
+      "flag": 4,
+      "volcanoconehead": 20,
+      "digger": 4,
+      "deadlift": 3,
+      "volcanobuckethead": 4,
+      "nachonautimp": 4
+    },
+    "length_ms": 305810
+  }
+}
