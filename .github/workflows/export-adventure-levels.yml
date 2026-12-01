@@ -1,0 +1,60 @@
+name: Export individual Adventure levels
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/export-adventure-levels.yml'
+      - 'reference/decoded/36.0.95/PvZ3PlusLevels.json'
+permissions:
+  contents: write
+concurrency:
+  group: adventure-level-export
+  cancel-in-progress: false
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Export all original records without losing duplicate IDs
+        run: |
+          python - <<'PY'
+          import json, re, collections, hashlib
+          from pathlib import Path
+          source=Path('reference/decoded/36.0.95/PvZ3PlusLevels.json')
+          raw=source.read_bytes()
+          levels=json.loads(raw)
+          assert isinstance(levels,dict) and levels
+          groups=collections.defaultdict(dict)
+          out=Path('LevelRef')
+          out.mkdir(exist_ok=True)
+          index={}
+          for key,record in levels.items():
+              assert isinstance(record,dict), key
+              battle=record['battle']
+              assert isinstance(battle,str) and re.fullmatch(r'[A-Za-z0-9_-]+',battle), (key,battle)
+              groups[battle][key]=record
+              index[key]={'battle':battle,'file':battle+'.json','level_index':record.get('level_index'),'trip':record.get('trip'),'layout_id':record.get('layout_id')}
+          restored={}
+          for battle,records in sorted(groups.items()):
+              target=out/(battle+'.json')
+              target.write_text(json.dumps(records,ensure_ascii=False,indent=2,allow_nan=False)+'\n',encoding='utf-8')
+              check=json.loads(target.read_text(encoding='utf-8'))
+              assert check==records, battle
+              assert not (restored.keys() & check.keys()), battle
+              restored.update(check)
+          assert restored==levels, 'Round-trip verification failed'
+          manifest={'source':str(source),'source_sha256':hashlib.sha256(raw).hexdigest(),'source_record_count':len(levels),'exported_record_count':len(restored),'unique_battle_ids':len(groups),'duplicate_id_groups':{k:list(v) for k,v in groups.items() if len(v)>1},'round_trip_verified':True,'records':index}
+          (out/'adventure-index.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+          print(f'Exported {len(restored)} of {len(levels)} records into {len(groups)} battle files; verified full round trip.')
+          PY
+      - name: Commit individual JSON files
+        run: |
+          git config user.name "PvZ3 Remastered Level Exporter"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add LevelRef/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Export complete Adventure records by battle ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
