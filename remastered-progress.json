@@ -1,15 +1,17 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 544,
-  "level": 0,
-  "stars": 0,
-  "wins": 0,
+  "revision": 545,
+  "level": 1,
+  "stars": 3,
+  "wins": 1,
   "losses": 0,
   "coins": 400,
-  "wild": 0,
+  "wild": 5,
   "potion": 0,
   "wanted": null,
-  "seeds": {},
+  "seeds": {
+    "wallnut": 25
+  },
   "records": {
     "cabbagepult": {
       "owned": false,
@@ -56,8 +58,8 @@
       "seen": false
     },
     "peanut": {
-      "owned": false,
-      "seen": false
+      "owned": true,
+      "seen": true
     },
     "repeater": {
       "owned": false,
@@ -80,8 +82,8 @@
       "seen": false
     },
     "tallnut": {
-      "owned": false,
-      "seen": false
+      "owned": true,
+      "seen": true
     },
     "twinsunflower": {
       "owned": false,
@@ -101,7 +103,7 @@
     },
     "browncoat": {
       "owned": false,
-      "seen": false
+      "seen": true
     },
     "buckethead": {
       "owned": false,
@@ -109,7 +111,7 @@
     },
     "conehead": {
       "owned": false,
-      "seen": false
+      "seen": true
     },
     "esgargot": {
       "owned": false,
@@ -117,7 +119,7 @@
     },
     "flag": {
       "owned": false,
-      "seen": false
+      "seen": true
     },
     "pigeon": {
       "owned": false,
@@ -214,7 +216,8 @@
   },
   "history": [
     "Upgraded Sunflower and Peashooter to level 2 for 600 coins and 50 Meteorite Shards.",
-    "Unlocked Wall-nut using 25 Wild Seeds."
+    "Unlocked Wall-nut using 25 Wild Seeds.",
+    "T1 Adventure Tutorial: simulated victory, 3 stars, 4 zombies defeated, no plants lost. Earned 5 Wild Seeds, 25 Wall-nut seeds (duplicate), Tall-nut and Peanut. Earlier invalid attempts excluded."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -26280,7 +26283,9 @@
   "plantLevels": {
     "peashooter": 2,
     "sunflower": 2,
-    "wallnut": 1
+    "wallnut": 1,
+    "tallnut": 1,
+    "peanut": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
