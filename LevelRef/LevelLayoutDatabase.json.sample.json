@@ -1,0 +1,118 @@
+{
+  "LevelLayouts": [
+    {
+      "Name": "Board_BarrenSoilEasy_01",
+      "PreSpawnedUnits": [
+        {
+          "PreSpawnedUnit": {
+            "Row": "<nested>",
+            "Column": "<nested>",
+            "UnitLookupKey": "<nested>"
+          }
+        },
+        {
+          "PreSpawnedUnit": {
+            "Row": "<nested>",
+            "Column": "<nested>",
+            "UnitLookupKey": "<nested>"
+          }
+        }
+      ],
+      "Tags": [
+        "Board_0UnplantableLanes",
+        "Board_FullyPlantable"
+      ],
+      "CreationTimestamp": 1751453402
+    },
+    {
+      "Name": "Board_BarrenSoilEasy_02",
+      "PreSpawnedUnits": [
+        {
+          "PreSpawnedUnit": {
+            "Row": "<nested>",
+            "Column": "<nested>",
+            "UnitLookupKey": "<nested>"
+          }
+        },
+        {
+          "PreSpawnedUnit": {
+            "Row": "<nested>",
+            "Column": "<nested>",
+            "UnitLookupKey": "<nested>"
+          }
+        }
+      ],
+      "Tags": [
+        "Board_0UnplantableLanes",
+        "Board_FullyPlantable"
+      ],
+      "CreationTimestamp": 1751453564,
+      "Id": 1
+    }
+  ],
+  "Tags": [
+    "BarrenSoil_Bottom",
+    "BarrenSoil_Easy"
+  ],
+  "UnitLayouts": [
+    {
+      "Name": "Unit_DarkEasy_GravesEasy_BarrenEasy_1",
+      "PreSpawnedUnits": [
+        {
+          "PreSpawnedUnit": {
+            "Row": "<nested>",
+            "Column": "<nested>",
+            "UnitLookupKey": "<nested>"
+          }
+        },
+        {
+          "PreSpawnedUnit": {
+            "Row": "<nested>",
+            "Column": "<nested>",
+            "UnitLookupKey": "<nested>"
+          }
+        }
+      ],
+      "Tags": [
+        "Gravestones_Easy"
+      ],
+      "CreationTimestamp": 1765365309
+    },
+    {
+      "Name": "Unit_DarkEasy_GravesEasy_BarrenEasy_2",
+      "PreSpawnedUnits": [
+        {
+          "PreSpawnedUnit": {
+            "Row": "<nested>",
+            "Column": "<nested>",
+            "UnitLookupKey": "<nested>"
+          }
+        },
+        {
+          "PreSpawnedUnit": {
+            "Row": "<nested>",
+            "Column": "<nested>",
+            "UnitLookupKey": "<nested>"
+          }
+        }
+      ],
+      "Tags": [
+        "Gravestones_Easy"
+      ],
+      "CreationTimestamp": 1765365352
+    }
+  ],
+  "UnitLayoutTags": [
+    "Gravestones_Easy",
+    "SunProducer_4OrLess"
+  ],
+  "SchemaBase": {
+    "ProtoFileVersion": "00e109332ea7d596a3a932023cc0f2d7",
+    "Id": "401acba008dd9f75d1866af6d5358d25",
+    "Name": "LevelLayoutDatabase"
+  },
+  "LayoutGenerationConfig": {
+    "SunProducerPreSpawnActionDelayMinMs": 4000,
+    "SunProducerPreSpawnActionDelayMaxMs": 14000
+  }
+}
