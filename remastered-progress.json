@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 546,
+  "revision": 547,
   "level": 1,
   "stars": 3,
   "wins": 1,
@@ -7034,6 +7034,33 @@
             "createdAt": "2026-12-01T03:50:38.983Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATAMINE_LIVE_CANDY_1796097038983_L1QX8715GHT"
+          },
+          {
+            "id": "data-push-dca670360b979c50942da544fc47c725f7348660",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: ZombieCard_Background_PreCombat_EE.png, almanacentryunlock_puffpult_EE.png, common_dropDown_EE.png, common_dropDown_up_EE.png, icon_Gear_EE.png, icon_compost_EE.png, icon_dust_EE.png, icon_mulch_EE.png, icon_qxp_EE.png, merge_tier_1_EE.png, merge_tier_2_EE.png, merge_tier_3_EE.png, merge_tier_4_EE.png, rewards_plantCardBackground_EE.png. Checking what changed.",
+            "createdAt": "2026-12-01T03:50:52.774Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_DCA670360B979C50942DA544FC47C725F7348660"
+          },
+          {
+            "id": "data-push-aab4d09e17632dc8576fd8da9be851a0a7edad55",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-12-01T03:50:52.775Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_AAB4D09E17632DC8576FD8DA9BE851A0A7EDAD55"
+          },
+          {
+            "id": "data-push-eb738277e3430fa97a847586bdd77110cc2f08e7",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: remastered-progress.json. Checking what changed.",
+            "createdAt": "2026-12-01T03:50:52.775Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_EB738277E3430FA97A847586BDD77110CC2F08E7"
           }
         ],
         "typing": [],
@@ -7266,9 +7293,77 @@
             "e16dddb7133ec7f823a99a5ba983f595b6ff44b6",
             "d93660a92423703d58594af2b3c9bc0c73a3330f",
             "e92271781bdafc816e646477690806d34f009fc0",
-            "af0b5f214bce16381cb61d442a214614dc1e6904"
+            "af0b5f214bce16381cb61d442a214614dc1e6904",
+            "dca670360b979c50942da544fc47c725f7348660",
+            "aab4d09e17632dc8576fd8da9be851a0a7edad55",
+            "eb738277e3430fa97a847586bdd77110cc2f08e7",
+            "f093024a8b3aaf13635465e8a70130ad20b61d00",
+            "d16df7a9f5e8ea0668c2735bbb67c5b00f19c793",
+            "c8d4cd24dfc759d559d103d9509ee921827689d8"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "dca670360b979c50942da544fc47c725f7348660",
+              "at": "2026-12-01T03:14:22Z",
+              "files": [
+                "ZombieCard_Background_PreCombat_EE.png",
+                "almanacentryunlock_puffpult_EE.png",
+                "common_dropDown_EE.png",
+                "common_dropDown_up_EE.png",
+                "icon_Gear_EE.png",
+                "icon_compost_EE.png",
+                "icon_dust_EE.png",
+                "icon_mulch_EE.png",
+                "icon_qxp_EE.png",
+                "merge_tier_1_EE.png",
+                "merge_tier_2_EE.png",
+                "merge_tier_3_EE.png",
+                "merge_tier_4_EE.png",
+                "rewards_plantCardBackground_EE.png"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "aab4d09e17632dc8576fd8da9be851a0a7edad55",
+              "at": "2026-12-01T03:22:52Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "eb738277e3430fa97a847586bdd77110cc2f08e7",
+              "at": "2026-12-01T03:28:30Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "f093024a8b3aaf13635465e8a70130ad20b61d00",
+              "at": "2026-12-01T03:29:10Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "d16df7a9f5e8ea0668c2735bbb67c5b00f19c793",
+              "at": "2026-12-01T03:49:35Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "c8d4cd24dfc759d559d103d9509ee921827689d8",
+              "at": "2026-12-01T03:49:52Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            }
+          ]
         },
         "activeInvestigation": {
           "id": "datamine-live-candy-1796097038983-l1qx8715ght",
