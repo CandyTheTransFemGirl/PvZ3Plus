@@ -1,0 +1,54 @@
+name: Export complete combat reference
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/export-complete-combat.yml'
+permissions:
+  contents: write
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Export lossless records
+        run: |
+          python - <<'PY'
+          import json,pathlib
+          src=pathlib.Path('reference/decoded/36.0.95')
+          out=pathlib.Path('reference/combat-complete')
+          out.mkdir(parents=True,exist_ok=True)
+          manifest={}
+          def write(path,obj):
+              path.parent.mkdir(parents=True,exist_ok=True)
+              path.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n')
+          for name in ['CombatDatabase','AlmanacConfig','PerksAndHazardsConfig','BoardMechanicsDatabase','WaveDatabase','LevelLayoutDatabase','LevelGenerationConfig','LevelTypeDatabase','LevelTeamSelectionFilterConfig','BiomeConfig']:
+              data=json.loads((src/(name+'.json')).read_text())
+              manifest[name]={}
+              for key,val in data.items():
+                  root=out/name/key
+                  if isinstance(val,list):
+                      index=[]
+                      for i,record in enumerate(val):
+                          path=root/(str(i)+'.json')
+                          write(path,record)
+                          entry={'index':i,'path':str(path.relative_to(out))}
+                          if isinstance(record,dict):
+                              entry.update({k:record[k] for k in ['Id','Name','Alias','LookupKey','PrefabName','SourceUnitId'] if k in record})
+                          index.append(entry)
+                      write(root/'index.json',index)
+                      manifest[name][key]=len(val)
+                      assert len(index)==len(val)
+                  else:
+                      write(root/'value.json',val)
+                      manifest[name][key]=type(val).__name__
+          write(out/'manifest.json',manifest)
+          print(json.dumps(manifest,indent=2))
+          PY
+      - name: Commit reference
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reference/combat-complete
+          git diff --cached --quiet || git commit -m "Export complete decoded combat and battle records"
+          git push
