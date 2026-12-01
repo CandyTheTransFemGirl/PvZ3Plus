@@ -1,0 +1,109 @@
+{
+  "BoardMechanicsDatabase.json": {
+    "rootKeys": [
+      "SchemaBase",
+      "Mechanics"
+    ],
+    "matchedKeys": [],
+    "records": 0
+  },
+  "PerksAndHazardsConfig.json": {
+    "rootKeys": [
+      "SchemaBase",
+      "HybridCombatModifiers",
+      "CombatModifiers",
+      "PerksAndHazardsParameters"
+    ],
+    "matchedKeys": [
+      "HybridCombatModifiers",
+      "CombatModifiers",
+      "CombatModifierId",
+      "ModifierEffects",
+      "CombatModifierBaseStat",
+      "CombatModifierAbility",
+      "CombatModifierStatBlock",
+      "CombatModifierSpawnUnit",
+      "CombatModifierLevel",
+      "LevelDelta",
+      "ScaledValue"
+    ],
+    "records": 2
+  },
+  "CombatDatabase.json": {
+    "rootKeys": [
+      "SchemaBase",
+      "Units",
+      "Resources",
+      "TargetPatterns",
+      "Abilities",
+      "GlobalParameters",
+      "ScoringDefinition",
+      "StatTagging",
+      "BossConfig",
+      "DamageTypes",
+      "ThreatVectors",
+      "CascadeDatabase",
+      "LaneSelectionTags",
+      "UnitMergeDatabase",
+      "EntityTags",
+      "StateInteractionConfig"
+    ],
+    "matchedKeys": [
+      "ScalableSpeedInCGpS",
+      "IsScaled",
+      "ScaledValue",
+      "MinimumPoolUnlockLevel",
+      "InitialStatModifiers",
+      "WeakAgainstModifierOverride",
+      "StrongAgainstModifierOverride",
+      "ScalableInitialCooldownInMs",
+      "ScalableIntervalInMs",
+      "ScalableDelayBetweenActionsInMs",
+      "PercentModifierPerBounce",
+      "ScaledBy",
+      "Modifiers",
+      "PercentMilleMultiplier",
+      "Modifier",
+      "ValueModifier",
+      "PrimaryAbilityModifier",
+      "ZombieScoreByLevelPercentModifier",
+      "ColumnMultipliers",
+      "Multiplier",
+      "NumberOfPlantLevels",
+      "UpgradeScore",
+      "PercentScoreModifier",
+      "EndOfLevel",
+      "QuickWinPercentModifier",
+      "PercentScoreModifierPerZombie",
+      "PercentMilleScoreModifierPerZombie",
+      "CounterScoreMultiplierPercentMille",
+      "DamagePointsLevelMultiplierPercentForCounterBonus",
+      "Multipliers",
+      "MultiplierPercent",
+      "PercentModifierOverride",
+      "StrongAgainstPercentModifier",
+      "WeakAgainstPercentModifier"
+    ],
+    "records": 14
+  },
+  "AlmanacConfig.json": {
+    "rootKeys": [
+      "AlmanacEntries",
+      "Plants",
+      "Zombies",
+      "Tags"
+    ],
+    "matchedKeys": [
+      "Levels",
+      "CombatModifierStacks",
+      "CombatModifierId",
+      "HarvestMeterRewardMultiplier",
+      "Scale",
+      "PlantLevelMilestonesConfig",
+      "PlantLevelMilestoneElements",
+      "MilestoneLevel",
+      "SeedlingScale"
+    ],
+    "records": 13
+  }
+}

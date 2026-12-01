@@ -1,0 +1,1523 @@
+{
+  "ScalableSpeedInCGpS": {
+    "count": 92,
+    "examples": [
+      {
+        "path": [
+          "Units",
+          0,
+          "MovementType",
+          "Linear",
+          "ScalableSpeedInCGpS"
+        ],
+        "value": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "MovementSpeed"
+            }
+          }
+        }
+      },
+      {
+        "path": [
+          "Units",
+          3,
+          "MovementType",
+          "Linear",
+          "ScalableSpeedInCGpS"
+        ],
+        "value": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "MovementSpeed"
+            }
+          }
+        }
+      },
+      {
+        "path": [
+          "Units",
+          6,
+          "MovementType",
+          "Linear",
+          "ScalableSpeedInCGpS"
+        ],
+        "value": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "MovementSpeed"
+            }
+          }
+        }
+      }
+    ]
+  },
+  "IsScaled": {
+    "count": 867,
+    "examples": [
+      {
+        "path": [
+          "Units",
+          0,
+          "MovementType",
+          "Linear",
+          "ScalableSpeedInCGpS",
+          "IsScaled"
+        ],
+        "value": true
+      },
+      {
+        "path": [
+          "Units",
+          3,
+          "MovementType",
+          "Linear",
+          "ScalableSpeedInCGpS",
+          "IsScaled"
+        ],
+        "value": true
+      },
+      {
+        "path": [
+          "Units",
+          3,
+          "Attributes",
+          0,
+          "Armor",
+          "ArmorValue",
+          "IsScaled"
+        ],
+        "value": true
+      }
+    ]
+  },
+  "ScaledValue": {
+    "count": 11979,
+    "examples": [
+      {
+        "path": [
+          "Units",
+          0,
+          "MovementType",
+          "Linear",
+          "ScalableSpeedInCGpS",
+          "ScaledValue"
+        ],
+        "value": {
+          "BaseStat": {
+            "ValueKey": "MovementSpeed"
+          }
+        }
+      },
+      {
+        "path": [
+          "Units",
+          3,
+          "MovementType",
+          "Linear",
+          "ScalableSpeedInCGpS",
+          "ScaledValue"
+        ],
+        "value": {
+          "BaseStat": {
+            "ValueKey": "MovementSpeed"
+          }
+        }
+      },
+      {
+        "path": [
+          "Units",
+          3,
+          "Attributes",
+          0,
+          "Armor",
+          "ArmorValue",
+          "ScaledValue"
+        ],
+        "value": {
+          "BaseStat": {
+            "ValueKey": "ArmorValue"
+          }
+        }
+      }
+    ]
+  },
+  "MinimumPoolUnlockLevel": {
+    "count": 23,
+    "examples": [
+      {
+        "path": [
+          "Units",
+          4,
+          "UnitProperties",
+          "Zombie",
+          "MinimumPoolUnlockLevel"
+        ],
+        "value": 45
+      },
+      {
+        "path": [
+          "Units",
+          27,
+          "UnitProperties",
+          "Zombie",
+          "MinimumPoolUnlockLevel"
+        ],
+        "value": 25
+      },
+      {
+        "path": [
+          "Units",
+          39,
+          "UnitProperties",
+          "Zombie",
+          "MinimumPoolUnlockLevel"
+        ],
+        "value": 45
+      }
+    ]
+  },
+  "InitialStatModifiers": {
+    "count": 90,
+    "examples": [
+      {
+        "path": [
+          "Units",
+          6,
+          "Attributes",
+          2,
+          "InitialStatModifiers"
+        ],
+        "value": {
+          "Data": {
+            "Stat": {
+              "number": 74,
+              "name": "SlimedStat"
+            },
+            "Value": {
+              "Base": 1,
+              "ScaledValue": {}
+            },
+            "ReplaceSelf": true
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      },
+      {
+        "path": [
+          "Units",
+          9,
+          "Attributes",
+          1,
+          "InitialStatModifiers"
+        ],
+        "value": {
+          "Data": {
+            "Stat": {
+              "number": 76,
+              "name": "WetStat"
+            },
+            "Value": {
+              "Base": 1,
+              "ScaledValue": {}
+            },
+            "ReplaceSelf": true
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      },
+      {
+        "path": [
+          "Units",
+          12,
+          "Attributes",
+          0,
+          "InitialStatModifiers"
+        ],
+        "value": {
+          "Data": {
+            "Stat": {
+              "number": 22,
+              "name": "FlyingStat"
+            },
+            "Value": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          },
+          "Duration": {
+            "Permanent": {}
+          }
+        }
+      }
+    ]
+  },
+  "WeakAgainstModifierOverride": {
+    "count": 5,
+    "examples": [
+      {
+        "path": [
+          "Units",
+          61,
+          "WeakAgainstModifierOverride"
+        ],
+        "value": 100
+      },
+      {
+        "path": [
+          "Units",
+          143,
+          "WeakAgainstModifierOverride"
+        ],
+        "value": 100
+      },
+      {
+        "path": [
+          "Units",
+          319,
+          "WeakAgainstModifierOverride"
+        ],
+        "value": 100
+      }
+    ]
+  },
+  "StrongAgainstModifierOverride": {
+    "count": 7,
+    "examples": [
+      {
+        "path": [
+          "Units",
+          104,
+          "StrongAgainstModifierOverride"
+        ],
+        "value": 325
+      },
+      {
+        "path": [
+          "Units",
+          107,
+          "StrongAgainstModifierOverride"
+        ],
+        "value": 325
+      },
+      {
+        "path": [
+          "Units",
+          136,
+          "StrongAgainstModifierOverride"
+        ],
+        "value": 325
+      }
+    ]
+  },
+  "ScalableInitialCooldownInMs": {
+    "count": 690,
+    "examples": [
+      {
+        "path": [
+          "Abilities",
+          0,
+          "Cooldown",
+          "ScalableInitialCooldownInMs"
+        ],
+        "value": {
+          "ScaledValue": {}
+        }
+      },
+      {
+        "path": [
+          "Abilities",
+          1,
+          "Cooldown",
+          "ScalableInitialCooldownInMs"
+        ],
+        "value": {
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "Damage"
+            }
+          }
+        }
+      },
+      {
+        "path": [
+          "Abilities",
+          2,
+          "Cooldown",
+          "ScalableInitialCooldownInMs"
+        ],
+        "value": {
+          "ScaledValue": {}
+        }
+      }
+    ]
+  },
+  "ScalableIntervalInMs": {
+    "count": 1129,
+    "examples": [
+      {
+        "path": [
+          "Abilities",
+          0,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "ActionCycle",
+          "ScalableIntervalInMs"
+        ],
+        "value": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "AttackSpeed"
+            }
+          }
+        }
+      },
+      {
+        "path": [
+          "Abilities",
+          1,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "ActionCycle",
+          "ScalableIntervalInMs"
+        ],
+        "value": {
+          "ScaledValue": {}
+        }
+      },
+      {
+        "path": [
+          "Abilities",
+          1,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          1,
+          "ActionCycle",
+          "ScalableIntervalInMs"
+        ],
+        "value": {
+          "ScaledValue": {}
+        }
+      }
+    ]
+  },
+  "ScalableDelayBetweenActionsInMs": {
+    "count": 1129,
+    "examples": [
+      {
+        "path": [
+          "Abilities",
+          0,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "ActionCycle",
+          "ScalableDelayBetweenActionsInMs"
+        ],
+        "value": {
+          "ScaledValue": {}
+        }
+      },
+      {
+        "path": [
+          "Abilities",
+          1,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "ActionCycle",
+          "ScalableDelayBetweenActionsInMs"
+        ],
+        "value": {
+          "ScaledValue": {}
+        }
+      },
+      {
+        "path": [
+          "Abilities",
+          1,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          1,
+          "ActionCycle",
+          "ScalableDelayBetweenActionsInMs"
+        ],
+        "value": {
+          "ScaledValue": {}
+        }
+      }
+    ]
+  },
+  "PercentModifierPerBounce": {
+    "count": 9,
+    "examples": [
+      {
+        "path": [
+          "Abilities",
+          1,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "ActionType",
+          "Chain",
+          "PercentModifierPerBounce"
+        ],
+        "value": [
+          {
+            "Id": 1,
+            "Name": "TinglingPult_FallOff1",
+            "Terms": [
+              {
+                "Polynomial": {}
+              }
+            ]
+          },
+          {
+            "Id": 2,
+            "Name": "TinglingPult_FallOff2",
+            "Terms": [
+              {
+                "Polynomial": {
+                  "Coefficient": -50.0
+                }
+              }
+            ]
+          },
+          {
+            "Id": 3,
+            "Name": "TinglingPult_FallOff3",
+            "Terms": [
+              {
+                "Polynomial": {
+                  "Coefficient": -50.0
+                }
+              }
+            ]
+          },
+          {
+            "Id": 4,
+            "Name": "TinglingPult_FallOff4",
+            "Terms": [
+              {
+                "Polynomial": {
+                  "Coefficient": -50.0
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "Abilities",
+          96,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "ActionType",
+          "Chain",
+          "PercentModifierPerBounce"
+        ],
+        "value": [
+          {
+            "Id": 1,
+            "Name": "ShockerFallOff1",
+            "Terms": [
+              {
+                "Polynomial": {
+                  "Coefficient": -100.0
+                }
+              }
+            ]
+          },
+          {
+            "Id": 2,
+            "Name": "ShockerFallOff2",
+            "Terms": [
+              {
+                "Polynomial": {
+                  "Coefficient": -33.3
+                }
+              }
+            ]
+          },
+          {
+            "Id": 3,
+            "Name": "ShockerFallOff3",
+            "Terms": [
+              {
+                "Polynomial": {
+                  "Coefficient": -66.6
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "path": [
+          "Abilities",
+          137,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "ActionType",
+          "Chain",
+          "PercentModifierPerBounce"
+        ],
+        "value": [
+          {
+            "Id": 1,
+            "Name": "ElectricPeashooter_ChainDamageFallOff1",
+            "Terms": [
+              {
+                "Polynomial": {}
+              }
+            ]
+          },
+          {
+            "Id": 2,
+            "Name": "ElectricPeashooter_ChainDamageFallOff2",
+            "Terms": [
+              {
+                "Polynomial": {
+                  "Coefficient": -63.0
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "ScaledBy": {
+    "count": 438,
+    "examples": [
+      {
+        "path": [
+          "Abilities",
+          1,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "Actions",
+          0,
+          "Effects",
+          0,
+          "Effect",
+          "Attack",
+          "DamageOverride",
+          "ScaledValue",
+          "BaseStat",
+          "ScaledBy"
+        ],
+        "value": {
+          "number": 1,
+          "name": "UnitLevel"
+        }
+      },
+      {
+        "path": [
+          "Abilities",
+          6,
+          "Cooldown",
+          "ScalableInitialCooldownInMs",
+          "ScaledValue",
+          "BaseStat",
+          "ScaledBy"
+        ],
+        "value": {
+          "number": 1,
+          "name": "UnitLevel"
+        }
+      },
+      {
+        "path": [
+          "Abilities",
+          7,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          2,
+          "ActionCycle",
+          "ScalableIntervalInMs",
+          "ScaledValue",
+          "BaseStat",
+          "ScaledBy"
+        ],
+        "value": {
+          "number": 1,
+          "name": "UnitLevel"
+        }
+      }
+    ]
+  },
+  "Modifiers": {
+    "count": 101,
+    "examples": [
+      {
+        "path": [
+          "Abilities",
+          5,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "Actions",
+          0,
+          "Effects",
+          0,
+          "Effect",
+          "ModifyUnitStats",
+          "Modifiers"
+        ],
+        "value": [
+          {
+            "Stat": {
+              "number": 42,
+              "name": "CorrosionDotStat"
+            },
+            "Value": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "AcidicDamage"
+                }
+              }
+            }
+          }
+        ]
+      },
+      {
+        "path": [
+          "Abilities",
+          9,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "Actions",
+          0,
+          "Effects",
+          0,
+          "Effect",
+          "ModifyUnitStats",
+          "Modifiers"
+        ],
+        "value": [
+          {
+            "Stat": {
+              "number": 9,
+              "name": "StunStat"
+            },
+            "Value": {
+              "Base": 1,
+              "ScaledValue": {}
+            }
+          }
+        ]
+      },
+      {
+        "path": [
+          "Abilities",
+          38,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "Actions",
+          0,
+          "Effects",
+          0,
+          "Effect",
+          "ModifyUnitStats",
+          "Modifiers"
+        ],
+        "value": [
+          {
+            "Stat": {
+              "number": 1,
+              "name": "HealthStat"
+            },
+            "ValueType": {
+              "number": 1,
+              "name": "PercentValueType"
+            },
+            "Value": {
+              "Base": 15,
+              "ScaledValue": {}
+            },
+            "StackId": 1
+          },
+          {
+            "Stat": {
+              "number": 6,
+              "name": "MaxHealthStat"
+            },
+            "Value": {
+              "Base": 15,
+              "ScaledValue": {}
+            },
+            "StackId": 1
+          },
+          {
+            "Stat": {
+              "number": 2,
+              "name": "DamageStat"
+            },
+            "Value": {
+              "Base": 15,
+              "ScaledValue": {}
+            },
+            "StackId": 1
+          }
+        ]
+      }
+    ]
+  },
+  "PercentMilleMultiplier": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "Abilities",
+          71,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "Actions",
+          0,
+          "Effects",
+          0,
+          "Effect",
+          "Attack",
+          "DamageOverride",
+          "PercentMilleMultiplier"
+        ],
+        "value": 1000
+      }
+    ]
+  },
+  "Modifier": {
+    "count": 7,
+    "examples": [
+      {
+        "path": [
+          "Abilities",
+          71,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "Actions",
+          0,
+          "Effects",
+          1,
+          "Effect",
+          "ModifyValuePercent",
+          "Modifier"
+        ],
+        "value": {
+          "Base": 100,
+          "ScaledValue": {}
+        }
+      },
+      {
+        "path": [
+          "Abilities",
+          117,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "Actions",
+          0,
+          "Effects",
+          1,
+          "Effect",
+          "ModifyValuePercent",
+          "Modifier"
+        ],
+        "value": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "Damage Increase"
+            }
+          }
+        }
+      },
+      {
+        "path": [
+          "Abilities",
+          373,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "Actions",
+          0,
+          "Effects",
+          1,
+          "Effect",
+          "ModifyValuePercent",
+          "Modifier"
+        ],
+        "value": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "PF_DamageBoost",
+              "ScaledBy": {
+                "number": 3,
+                "name": "PlantFoodLevel"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "ValueModifier": {
+    "count": 7,
+    "examples": [
+      {
+        "path": [
+          "Abilities",
+          136,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "Actions",
+          0,
+          "Effects",
+          0,
+          "Effect",
+          "ModifySun",
+          "ValueModifier"
+        ],
+        "value": 1
+      },
+      {
+        "path": [
+          "Abilities",
+          232,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "Actions",
+          0,
+          "Effects",
+          0,
+          "Effect",
+          "ModifySun",
+          "ValueModifier"
+        ],
+        "value": 1
+      },
+      {
+        "path": [
+          "Abilities",
+          415,
+          "TimelineGroups",
+          0,
+          "Timelines",
+          0,
+          "Actions",
+          0,
+          "Effects",
+          0,
+          "Effect",
+          "ModifySun",
+          "ValueModifier"
+        ],
+        "value": 1
+      }
+    ]
+  },
+  "PrimaryAbilityModifier": {
+    "count": 2,
+    "examples": [
+      {
+        "path": [
+          "Abilities",
+          411,
+          "TargetDefinition",
+          "TargetingStrategy",
+          "PrimaryAbilityModifier"
+        ],
+        "value": {
+          "AdditionalForwardDistanceInCentrids": {
+            "IsScaled": true,
+            "ScaledValue": {
+              "BaseStat": {
+                "ValueKey": "MagneticAdditionalRangeStat"
+              }
+            }
+          },
+          "AdditionalBackwardDistanceInCentrids": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      {
+        "path": [
+          "Abilities",
+          495,
+          "TargetDefinition",
+          "TargetingStrategy",
+          "PrimaryAbilityModifier"
+        ],
+        "value": {
+          "AdditionalForwardDistanceInCentrids": {
+            "IsScaled": true,
+            "ScaledValue": {
+              "BaseStat": {
+                "ValueKey": "rogue_MagneticAdditionalRangeStat"
+              }
+            }
+          },
+          "AdditionalBackwardDistanceInCentrids": {
+            "ScaledValue": {}
+          }
+        }
+      }
+    ]
+  },
+  "ZombieScoreByLevelPercentModifier": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "GlobalParameters",
+          "ZombieScoreByLevelPercentModifier"
+        ],
+        "value": 30
+      }
+    ]
+  },
+  "ColumnMultipliers": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "GlobalParameters",
+          "Cascade",
+          "ColumnMultipliers"
+        ],
+        "value": [
+          {
+            "Multiplier": 1.0
+          },
+          {
+            "Column": 1,
+            "Multiplier": 1.0
+          },
+          {
+            "Column": 2,
+            "Multiplier": 1.0
+          },
+          {
+            "Column": 3,
+            "Multiplier": 1.0
+          },
+          {
+            "Column": 4,
+            "Multiplier": 1.0
+          },
+          {
+            "Column": 5,
+            "Multiplier": 1.0
+          },
+          {
+            "Column": 6,
+            "Multiplier": 1.0
+          },
+          {
+            "Column": 7,
+            "Multiplier": 1.0
+          },
+          {
+            "Column": 8,
+            "Multiplier": 1.0
+          },
+          {
+            "Column": 9,
+            "Multiplier": 1.0
+          }
+        ]
+      }
+    ]
+  },
+  "Multiplier": {
+    "count": 10,
+    "examples": [
+      {
+        "path": [
+          "GlobalParameters",
+          "Cascade",
+          "ColumnMultipliers",
+          0,
+          "Multiplier"
+        ],
+        "value": 1.0
+      },
+      {
+        "path": [
+          "GlobalParameters",
+          "Cascade",
+          "ColumnMultipliers",
+          1,
+          "Multiplier"
+        ],
+        "value": 1.0
+      },
+      {
+        "path": [
+          "GlobalParameters",
+          "Cascade",
+          "ColumnMultipliers",
+          2,
+          "Multiplier"
+        ],
+        "value": 1.0
+      }
+    ]
+  },
+  "NumberOfPlantLevels": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "GlobalParameters",
+          "NumberOfPlantLevels"
+        ],
+        "value": 20
+      }
+    ]
+  },
+  "UpgradeScore": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "GlobalParameters",
+          "PlantScore",
+          "UpgradeScore"
+        ],
+        "value": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          15,
+          17,
+          19,
+          21,
+          23,
+          25,
+          27,
+          29,
+          31,
+          33,
+          35,
+          37,
+          39,
+          41,
+          5,
+          10,
+          15,
+          20,
+          25,
+          30,
+          35,
+          40,
+          45,
+          50,
+          55,
+          60,
+          65,
+          70,
+          75,
+          80,
+          85,
+          90,
+          95,
+          100
+        ]
+      }
+    ]
+  },
+  "PercentScoreModifier": {
+    "count": 6,
+    "examples": [
+      {
+        "path": [
+          "ScoringDefinition",
+          "Symmetry",
+          "PercentScoreModifier"
+        ],
+        "value": 33
+      },
+      {
+        "path": [
+          "ScoringDefinition",
+          "EveryLoadoutUnitUsed",
+          "PercentScoreModifier"
+        ],
+        "value": 13
+      },
+      {
+        "path": [
+          "ScoringDefinition",
+          "PlantInEveryColumn",
+          "PercentScoreModifier"
+        ],
+        "value": 100
+      }
+    ]
+  },
+  "EndOfLevel": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "ScoringDefinition",
+          "EndOfLevel"
+        ],
+        "value": {
+          "QuickWinTimeInMs": 270000,
+          "QuickWinPercentModifier": 5
+        }
+      }
+    ]
+  },
+  "QuickWinPercentModifier": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "ScoringDefinition",
+          "EndOfLevel",
+          "QuickWinPercentModifier"
+        ],
+        "value": 5
+      }
+    ]
+  },
+  "PercentScoreModifierPerZombie": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "ScoringDefinition",
+          "ZombiesKilledInLane",
+          "PercentScoreModifierPerZombie"
+        ],
+        "value": 2
+      }
+    ]
+  },
+  "PercentMilleScoreModifierPerZombie": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "ScoringDefinition",
+          "ElementalBonus",
+          "PercentMilleScoreModifierPerZombie"
+        ],
+        "value": 1000
+      }
+    ]
+  },
+  "CounterScoreMultiplierPercentMille": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "ScoringDefinition",
+          "EnduranceBonus",
+          "CounterScoreMultiplierPercentMille"
+        ],
+        "value": 500
+      }
+    ]
+  },
+  "DamagePointsLevelMultiplierPercentForCounterBonus": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "ScoringDefinition",
+          "EnduranceBonus",
+          "DamagePointsLevelMultiplierPercentForCounterBonus"
+        ],
+        "value": 130
+      }
+    ]
+  },
+  "Multipliers": {
+    "count": 2,
+    "examples": [
+      {
+        "path": [
+          "ScoringDefinition",
+          "ScoringConfigs",
+          0,
+          "ColumnScoring",
+          "Multipliers"
+        ],
+        "value": [
+          {
+            "MultiplierPercent": 1
+          },
+          {
+            "Column": 1,
+            "MultiplierPercent": 8
+          },
+          {
+            "Column": 2,
+            "MultiplierPercent": 16
+          },
+          {
+            "Column": 3,
+            "MultiplierPercent": 24
+          },
+          {
+            "Column": 4,
+            "MultiplierPercent": 32
+          },
+          {
+            "Column": 5,
+            "MultiplierPercent": 40
+          },
+          {
+            "Column": 6,
+            "MultiplierPercent": 48
+          },
+          {
+            "Column": 7,
+            "MultiplierPercent": 56
+          },
+          {
+            "Column": 8,
+            "MultiplierPercent": 65
+          },
+          {
+            "Column": 9,
+            "MultiplierPercent": 76
+          },
+          {
+            "Column": 10,
+            "MultiplierPercent": 84
+          },
+          {
+            "Column": 11,
+            "MultiplierPercent": 92
+          },
+          {
+            "Column": 12,
+            "MultiplierPercent": 100
+          },
+          {
+            "Column": 13,
+            "MultiplierPercent": 100
+          }
+        ]
+      },
+      {
+        "path": [
+          "ScoringDefinition",
+          "ScoringConfigs",
+          1,
+          "ColumnScoring",
+          "Multipliers"
+        ],
+        "value": [
+          {
+            "MultiplierPercent": 1
+          },
+          {
+            "Column": 1,
+            "MultiplierPercent": 8
+          },
+          {
+            "Column": 2,
+            "MultiplierPercent": 16
+          },
+          {
+            "Column": 3,
+            "MultiplierPercent": 24
+          },
+          {
+            "Column": 4,
+            "MultiplierPercent": 32
+          },
+          {
+            "Column": 5,
+            "MultiplierPercent": 40
+          },
+          {
+            "Column": 6,
+            "MultiplierPercent": 48
+          },
+          {
+            "Column": 7,
+            "MultiplierPercent": 56
+          },
+          {
+            "Column": 8,
+            "MultiplierPercent": 65
+          },
+          {
+            "Column": 9,
+            "MultiplierPercent": 76
+          },
+          {
+            "Column": 10,
+            "MultiplierPercent": 84
+          },
+          {
+            "Column": 11,
+            "MultiplierPercent": 92
+          },
+          {
+            "Column": 12,
+            "MultiplierPercent": 100
+          },
+          {
+            "Column": 13,
+            "MultiplierPercent": 100
+          }
+        ]
+      }
+    ]
+  },
+  "MultiplierPercent": {
+    "count": 28,
+    "examples": [
+      {
+        "path": [
+          "ScoringDefinition",
+          "ScoringConfigs",
+          0,
+          "ColumnScoring",
+          "Multipliers",
+          0,
+          "MultiplierPercent"
+        ],
+        "value": 1
+      },
+      {
+        "path": [
+          "ScoringDefinition",
+          "ScoringConfigs",
+          0,
+          "ColumnScoring",
+          "Multipliers",
+          1,
+          "MultiplierPercent"
+        ],
+        "value": 8
+      },
+      {
+        "path": [
+          "ScoringDefinition",
+          "ScoringConfigs",
+          0,
+          "ColumnScoring",
+          "Multipliers",
+          2,
+          "MultiplierPercent"
+        ],
+        "value": 16
+      }
+    ]
+  },
+  "PercentModifierOverride": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "DamageTypes",
+          "DamageTypes",
+          13,
+          "DamageTypeMatchups",
+          0,
+          "PercentModifierOverride"
+        ],
+        "value": 300
+      }
+    ]
+  },
+  "StrongAgainstPercentModifier": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "DamageTypes",
+          "StrongAgainstPercentModifier"
+        ],
+        "value": 400
+      }
+    ]
+  },
+  "WeakAgainstPercentModifier": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "DamageTypes",
+          "WeakAgainstPercentModifier"
+        ],
+        "value": 50
+      }
+    ]
+  }
+}

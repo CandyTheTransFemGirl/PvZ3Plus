@@ -1,0 +1,670 @@
+{
+  "HybridCombatModifiers": {
+    "count": 1,
+    "examples": [
+      {
+        "path": [
+          "HybridCombatModifiers"
+        ],
+        "value": [
+          {
+            "Id": 74376889,
+            "Name": "annoying_imps",
+            "ModType": {
+              "number": 1,
+              "name": "Hazard"
+            },
+            "UnitsEffected": {
+              "UnitsEffectedIds": {
+                "UnitIds": [
+                  2009201310,
+                  2009201568
+                ]
+              }
+            },
+            "CombatModifiers": [
+              {
+                "CombatModifierId": 1387655097,
+                "NumStacks": 2
+              },
+              {
+                "CombatModifierId": 1984627424,
+                "NumStacks": 2
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "CombatModifiers": {
+    "count": 2,
+    "examples": [
+      {
+        "path": [
+          "HybridCombatModifiers",
+          0,
+          "CombatModifiers"
+        ],
+        "value": [
+          {
+            "CombatModifierId": 1387655097,
+            "NumStacks": 2
+          },
+          {
+            "CombatModifierId": 1984627424,
+            "NumStacks": 2
+          }
+        ]
+      },
+      {
+        "path": [
+          "CombatModifiers"
+        ],
+        "value": "<class 'list'>"
+      }
+    ]
+  },
+  "CombatModifierId": {
+    "count": 2,
+    "examples": [
+      {
+        "path": [
+          "HybridCombatModifiers",
+          0,
+          "CombatModifiers",
+          0,
+          "CombatModifierId"
+        ],
+        "value": 1387655097
+      },
+      {
+        "path": [
+          "HybridCombatModifiers",
+          0,
+          "CombatModifiers",
+          1,
+          "CombatModifierId"
+        ],
+        "value": 1984627424
+      }
+    ]
+  },
+  "ModifierEffects": {
+    "count": 5149,
+    "examples": [
+      {
+        "path": [
+          "CombatModifiers",
+          0,
+          "Tiers",
+          0,
+          "Groups",
+          0,
+          "ModifierEffects"
+        ],
+        "value": [
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_Cooldown",
+              "Value": 10000
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_Damage",
+              "Value": 80
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_Target_Count",
+              "Value": 1
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_ChillSpeedReduction",
+              "Value": -10
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_ChillSpeedDuration",
+              "Value": 2500
+            }
+          },
+          {
+            "CombatModifierAbility": {
+              "AbilityId": 1898851410,
+              "BehaviorType": {
+                "number": 1,
+                "name": "SecondaryAbilityType"
+              },
+              "AnimationType": {
+                "number": 40,
+                "name": "PassiveAbility"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          0,
+          "Tiers",
+          1,
+          "Groups",
+          0,
+          "ModifierEffects"
+        ],
+        "value": [
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_Cooldown",
+              "Value": 10000
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_Damage",
+              "Value": 80
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_Target_Count",
+              "Value": 1
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_ChillSpeedReduction",
+              "Value": -10
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_ChillSpeedDuration",
+              "Value": 2500
+            }
+          },
+          {
+            "CombatModifierAbility": {
+              "AbilityId": 1898851410,
+              "BehaviorType": {
+                "number": 1,
+                "name": "SecondaryAbilityType"
+              },
+              "AnimationType": {
+                "number": 40,
+                "name": "PassiveAbility"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          0,
+          "Tiers",
+          2,
+          "Groups",
+          0,
+          "ModifierEffects"
+        ],
+        "value": [
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_Cooldown",
+              "Value": 10000
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_Damage",
+              "Value": 80
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_Target_Count",
+              "Value": 1
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_ChillSpeedReduction",
+              "Value": -10
+            }
+          },
+          {
+            "CombatModifierBaseStat": {
+              "Stat": "Chiller_Perk_ChillSpeedDuration",
+              "Value": 2500
+            }
+          },
+          {
+            "CombatModifierAbility": {
+              "AbilityId": 1898851410,
+              "BehaviorType": {
+                "number": 1,
+                "name": "SecondaryAbilityType"
+              },
+              "AnimationType": {
+                "number": 40,
+                "name": "PassiveAbility"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "CombatModifierBaseStat": {
+    "count": 531,
+    "examples": [
+      {
+        "path": [
+          "CombatModifiers",
+          0,
+          "Tiers",
+          0,
+          "Groups",
+          0,
+          "ModifierEffects",
+          0,
+          "CombatModifierBaseStat"
+        ],
+        "value": {
+          "Stat": "Chiller_Perk_Cooldown",
+          "Value": 10000
+        }
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          0,
+          "Tiers",
+          0,
+          "Groups",
+          0,
+          "ModifierEffects",
+          1,
+          "CombatModifierBaseStat"
+        ],
+        "value": {
+          "Stat": "Chiller_Perk_Damage",
+          "Value": 80
+        }
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          0,
+          "Tiers",
+          0,
+          "Groups",
+          0,
+          "ModifierEffects",
+          2,
+          "CombatModifierBaseStat"
+        ],
+        "value": {
+          "Stat": "Chiller_Perk_Target_Count",
+          "Value": 1
+        }
+      }
+    ]
+  },
+  "CombatModifierAbility": {
+    "count": 267,
+    "examples": [
+      {
+        "path": [
+          "CombatModifiers",
+          0,
+          "Tiers",
+          0,
+          "Groups",
+          0,
+          "ModifierEffects",
+          5,
+          "CombatModifierAbility"
+        ],
+        "value": {
+          "AbilityId": 1898851410,
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          0,
+          "Tiers",
+          1,
+          "Groups",
+          0,
+          "ModifierEffects",
+          5,
+          "CombatModifierAbility"
+        ],
+        "value": {
+          "AbilityId": 1898851410,
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          0,
+          "Tiers",
+          2,
+          "Groups",
+          0,
+          "ModifierEffects",
+          5,
+          "CombatModifierAbility"
+        ],
+        "value": {
+          "AbilityId": 1898851410,
+          "BehaviorType": {
+            "number": 1,
+            "name": "SecondaryAbilityType"
+          },
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      }
+    ]
+  },
+  "CombatModifierStatBlock": {
+    "count": 14337,
+    "examples": [
+      {
+        "path": [
+          "CombatModifiers",
+          2,
+          "Tiers",
+          0,
+          "Groups",
+          0,
+          "ModifierEffects",
+          0,
+          "CombatModifierStatBlock"
+        ],
+        "value": {
+          "Stat": {
+            "number": 6,
+            "name": "MaxHealthStat"
+          },
+          "ValueType": {
+            "number": 1,
+            "name": "PercentStatBlockValueType"
+          },
+          "Value": 10
+        }
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          2,
+          "Tiers",
+          0,
+          "Groups",
+          0,
+          "ModifierEffects",
+          1,
+          "CombatModifierStatBlock"
+        ],
+        "value": {
+          "Stat": {
+            "number": 1,
+            "name": "HealthStat"
+          },
+          "ValueType": {
+            "number": 1,
+            "name": "PercentStatBlockValueType"
+          },
+          "Value": 10
+        }
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          2,
+          "Tiers",
+          1,
+          "Groups",
+          0,
+          "ModifierEffects",
+          0,
+          "CombatModifierStatBlock"
+        ],
+        "value": {
+          "Stat": {
+            "number": 6,
+            "name": "MaxHealthStat"
+          },
+          "ValueType": {
+            "number": 1,
+            "name": "PercentStatBlockValueType"
+          },
+          "Value": 20
+        }
+      }
+    ]
+  },
+  "CombatModifierSpawnUnit": {
+    "count": 4,
+    "examples": [
+      {
+        "path": [
+          "CombatModifiers",
+          33,
+          "Tiers",
+          4,
+          "Groups",
+          2,
+          "ModifierEffects",
+          3,
+          "CombatModifierSpawnUnit"
+        ],
+        "value": {
+          "LookupKey": "rogue_spawner_garg_med"
+        }
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          33,
+          "Tiers",
+          9,
+          "Groups",
+          2,
+          "ModifierEffects",
+          3,
+          "CombatModifierSpawnUnit"
+        ],
+        "value": {
+          "LookupKey": "rogue_spawner_garg_med"
+        }
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          43,
+          "Tiers",
+          0,
+          "Groups",
+          0,
+          "ModifierEffects",
+          0,
+          "CombatModifierSpawnUnit"
+        ],
+        "value": {
+          "LookupKey": "rogue_spwnr_lightning2"
+        }
+      }
+    ]
+  },
+  "CombatModifierLevel": {
+    "count": 5,
+    "examples": [
+      {
+        "path": [
+          "CombatModifiers",
+          36,
+          "Tiers",
+          0,
+          "Groups",
+          0,
+          "ModifierEffects",
+          0,
+          "CombatModifierLevel"
+        ],
+        "value": {
+          "LevelDelta": 1
+        }
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          36,
+          "Tiers",
+          1,
+          "Groups",
+          0,
+          "ModifierEffects",
+          0,
+          "CombatModifierLevel"
+        ],
+        "value": {
+          "LevelDelta": 2
+        }
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          36,
+          "Tiers",
+          2,
+          "Groups",
+          0,
+          "ModifierEffects",
+          0,
+          "CombatModifierLevel"
+        ],
+        "value": {
+          "LevelDelta": 3
+        }
+      }
+    ]
+  },
+  "LevelDelta": {
+    "count": 5,
+    "examples": [
+      {
+        "path": [
+          "CombatModifiers",
+          36,
+          "Tiers",
+          0,
+          "Groups",
+          0,
+          "ModifierEffects",
+          0,
+          "CombatModifierLevel",
+          "LevelDelta"
+        ],
+        "value": 1
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          36,
+          "Tiers",
+          1,
+          "Groups",
+          0,
+          "ModifierEffects",
+          0,
+          "CombatModifierLevel",
+          "LevelDelta"
+        ],
+        "value": 2
+      },
+      {
+        "path": [
+          "CombatModifiers",
+          36,
+          "Tiers",
+          2,
+          "Groups",
+          0,
+          "ModifierEffects",
+          0,
+          "CombatModifierLevel",
+          "LevelDelta"
+        ],
+        "value": 3
+      }
+    ]
+  },
+  "ScaledValue": {
+    "count": 8,
+    "examples": [
+      {
+        "path": [
+          "PerksAndHazardsParameters",
+          "BouncingConfig",
+          "BounceTargetDefinition",
+          "MinMaxTargets",
+          "Min",
+          "ScaledValue"
+        ],
+        "value": {}
+      },
+      {
+        "path": [
+          "PerksAndHazardsParameters",
+          "BouncingConfig",
+          "BounceTargetDefinition",
+          "MinMaxTargets",
+          "Max",
+          "ScaledValue"
+        ],
+        "value": {}
+      },
+      {
+        "path": [
+          "PerksAndHazardsParameters",
+          "BouncingConfig",
+          "BounceFallbackTargetDefinition",
+          "MinMaxTargets",
+          "Min",
+          "ScaledValue"
+        ],
+        "value": {}
+      }
+    ]
+  }
+}
