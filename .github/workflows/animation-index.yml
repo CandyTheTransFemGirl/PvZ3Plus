@@ -45,6 +45,8 @@ jobs:
           for p in sorted(Path('animations').iterdir())+sorted(Path('assets').rglob('*')):
               if not p.is_file() or p.suffix.lower()!='.gif': continue
               s=p.stem.lower().strip()
+              # Almanac export names may include a descriptive animation state.
+              s=re.split(r'\s*\(almanac\)\s*', s, maxsplit=1)[0] if '(almanac)' in s else s
               # Strip copy counters and export suffixes.
               s=re.sub(r'\s*\(\d+\)\s*$', '', s).strip()
               s=re.sub(r'\((?:plant|zombie|almanac|\d+)\)', '', s).strip()
