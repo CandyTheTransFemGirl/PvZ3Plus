@@ -1,11 +1,11 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 552,
+  "revision": 553,
   "level": 1,
   "stars": 3,
   "wins": 1,
   "losses": 0,
-  "coins": 400,
+  "coins": 100,
   "wild": 5,
   "potion": 0,
   "wanted": null,
@@ -217,7 +217,8 @@
   "history": [
     "Upgraded Sunflower and Peashooter to level 2 for 600 coins and 50 Meteorite Shards.",
     "Unlocked Wall-nut using 25 Wild Seeds.",
-    "T1 Adventure Tutorial: simulated victory, 3 stars, 4 zombies defeated, no plants lost. Earned 5 Wild Seeds, 25 Wall-nut seeds (duplicate), Tall-nut and Peanut. Earlier invalid attempts excluded."
+    "T1 Adventure Tutorial: simulated victory, 3 stars, 4 zombies defeated, no plants lost. Earned 5 Wild Seeds, 25 Wall-nut seeds (duplicate), Tall-nut and Peanut. Earlier invalid attempts excluded.",
+    "Upgraded Wall-nut to level 2 for 300 coins and 25 Meteorite Shards."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -26187,7 +26188,7 @@
     "customContent": false,
     "statsSource": "reference/decoded/36.0.95/unit-stats.json"
   },
-  "meteorShards": 50,
+  "meteorShards": 25,
   "meteorChunks": 35,
   "upgradeCosts": {
     "1": {
@@ -26362,7 +26363,7 @@
   "plantLevels": {
     "peashooter": 2,
     "sunflower": 2,
-    "wallnut": 1,
+    "wallnut": 2,
     "tallnut": 1,
     "peanut": 1
   },
