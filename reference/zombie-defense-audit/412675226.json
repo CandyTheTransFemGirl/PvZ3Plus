@@ -1,0 +1,625 @@
+{
+  "key": "lifeguardgarg",
+  "name": "Lifeguard Garg",
+  "id": 412675226,
+  "almanac": true,
+  "damageTypeId": 1346784345,
+  "damageType": "slimed",
+  "multipliers": {
+    "plant_cold": 0.5,
+    "plant_electric": 1,
+    "plant_acidic": 4.0,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 74,
+            "name": "SlimedStat"
+          },
+          "Value": {
+            "Base": 1,
+            "ScaledValue": {}
+          },
+          "ReplaceSelf": true
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    }
+  ],
+  "tags": [
+    1382142219,
+    826244634
+  ],
+  "stats": {
+    "Health": {
+      "Values": [
+        5772
+      ]
+    },
+    "Armor": {
+      "Values": [
+        0
+      ]
+    },
+    "ArmorValue": {
+      "Values": [
+        0
+      ]
+    }
+  },
+  "abilityIds": [
+    172951925,
+    394780753,
+    965549238,
+    1552167787
+  ],
+  "abilityNames": [
+    "Zombie_LifeguardGarg_ThrowBuoy_1",
+    "Zombie_LifeguardGarg_ThrowBuoy_2",
+    "Zombie_LifeguardGarg_Attack ",
+    "Zombie_LifeguardGarg_ThrowBuoy_3"
+  ],
+  "abilities": [
+    {
+      "Id": 172951925,
+      "Name": "Zombie_LifeguardGarg_ThrowBuoy_1",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "Priority": {
+          "number": 2,
+          "name": "TargetPrioritizeRandom"
+        },
+        "TargetCriteria": [
+          {
+            "StatComparison": {
+              "StatType": {
+                "number": 9,
+                "name": "StunStat"
+              },
+              "StatValue": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "TargetPattern": {
+            "TargetPatternId": 1817525409
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "Base": 5000,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 5000,
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 151095863,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "HealthThreshold": {
+              "HealthPercent": {
+                "Base": 75,
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "LobberProjectile": {
+                  "FlightTimeInMs": 1100,
+                  "MaxHeightInCentiGrids": 200,
+                  "OnlyHitsTarget": true,
+                  "HomingStrengthInCentigridsPerSec": 600,
+                  "CanFireAcrossLanes": true
+                }
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 750,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ModifyUnitStats": {
+                          "Modifiers": [
+                            {
+                              "Stat": {
+                                "number": 9,
+                                "name": "StunStat"
+                              },
+                              "Value": {
+                                "Base": 1,
+                                "ScaledValue": {}
+                              }
+                            }
+                          ],
+                          "Duration": {
+                            "Timed": {
+                              "TimeInMs": {
+                                "Base": 5000,
+                                "ScaledValue": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 394780753,
+      "Name": "Zombie_LifeguardGarg_ThrowBuoy_2",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "Priority": {
+          "number": 2,
+          "name": "TargetPrioritizeRandom"
+        },
+        "TargetCriteria": [
+          {
+            "StatComparison": {
+              "StatType": {
+                "number": 9,
+                "name": "StunStat"
+              },
+              "StatValue": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "TargetPattern": {
+            "TargetPatternId": 1817525409
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "Base": 5000,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 5000,
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 151095863,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "HealthThreshold": {
+              "HealthPercent": {
+                "Base": 50,
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "LobberProjectile": {
+                  "FlightTimeInMs": 1100,
+                  "MaxHeightInCentiGrids": 200,
+                  "OnlyHitsTarget": true,
+                  "HomingStrengthInCentigridsPerSec": 600,
+                  "CanFireAcrossLanes": true
+                }
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 750,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ModifyUnitStats": {
+                          "Modifiers": [
+                            {
+                              "Stat": {
+                                "number": 9,
+                                "name": "StunStat"
+                              },
+                              "Value": {
+                                "Base": 1,
+                                "ScaledValue": {}
+                              }
+                            }
+                          ],
+                          "Duration": {
+                            "Timed": {
+                              "TimeInMs": {
+                                "Base": 5000,
+                                "ScaledValue": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 965549238,
+      "Name": "Zombie_LifeguardGarg_Attack ",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 80
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "Tags": [
+          5,
+          33
+        ]
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 151095863,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 1500,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "Base": 2600,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed",
+                      "ScaledBy": {
+                        "number": 1,
+                        "name": "UnitLevel"
+                      }
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 1552167787,
+      "Name": "Zombie_LifeguardGarg_ThrowBuoy_3",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "Priority": {
+          "number": 2,
+          "name": "TargetPrioritizeRandom"
+        },
+        "TargetCriteria": [
+          {
+            "StatComparison": {
+              "StatType": {
+                "number": 9,
+                "name": "StunStat"
+              },
+              "StatValue": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "TargetPattern": {
+            "TargetPatternId": 1817525409
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "Base": 5000,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 5000,
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 151095863,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "HealthThreshold": {
+              "HealthPercent": {
+                "Base": 25,
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "LobberProjectile": {
+                  "FlightTimeInMs": 1100,
+                  "MaxHeightInCentiGrids": 200,
+                  "OnlyHitsTarget": true,
+                  "HomingStrengthInCentigridsPerSec": 600,
+                  "CanFireAcrossLanes": true
+                }
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 750,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ModifyUnitStats": {
+                          "Modifiers": [
+                            {
+                              "Stat": {
+                                "number": 9,
+                                "name": "StunStat"
+                              },
+                              "Value": {
+                                "Base": 1,
+                                "ScaledValue": {}
+                              }
+                            }
+                          ],
+                          "Duration": {
+                            "Timed": {
+                              "TimeInMs": {
+                                "Base": 5000,
+                                "ScaledValue": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ],
+      "PlayAnimationWhileStunned": true
+    }
+  ]
+}

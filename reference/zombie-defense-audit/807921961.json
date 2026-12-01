@@ -1,0 +1,671 @@
+{
+  "key": "counterpunchobstacle",
+  "name": "Counter-Punch_MeleeObstacle",
+  "id": 807921961,
+  "almanac": false,
+  "damageTypeId": 4,
+  "damageType": "cold",
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 15,
+            "name": "FreezeResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 16,
+            "name": "ChillResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 14,
+            "name": "StunResistanceStat"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "InitialStatModifiers": {
+        "Data": {
+          "Stat": {
+            "number": 24,
+            "name": "FlatDamageResistance"
+          },
+          "Value": {
+            "Base": 100,
+            "ScaledValue": {}
+          }
+        },
+        "Duration": {
+          "Permanent": {}
+        }
+      }
+    },
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          15
+        ]
+      }
+    }
+  ],
+  "tags": [
+    27
+  ],
+  "stats": {
+    "Health": {
+      "Values": [
+        999999
+      ]
+    }
+  },
+  "abilityIds": [
+    60912527,
+    964105569,
+    1630681230,
+    1812588400
+  ],
+  "abilityNames": [
+    "Obstacle_Counter-Punch_Cooldown",
+    "Obstacle_SelfDestruct_OnDetach",
+    "Obstacle_Counter-Punch_MeleeTriggerForward",
+    "Obstacle_Counter-Punch_MeleeTriggerBackward"
+  ],
+  "abilities": [
+    {
+      "Id": 60912527,
+      "Name": "Obstacle_Counter-Punch_Cooldown",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "Base": 1250,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 1250,
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "Base": 1250,
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 807921961,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {}
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 964105569,
+      "Name": "Obstacle_SelfDestruct_OnDetach",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 762805918,
+      "TriggerData": {
+        "Trigger": {
+          "number": 8,
+          "name": "OnDetached"
+        },
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "DestroySelf": {}
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 1630681230,
+      "Name": "Obstacle_Counter-Punch_MeleeTriggerForward",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 5,
+          "name": "Plants"
+        },
+        "MaxTargets": 1,
+        "TargetCriteria": [
+          {
+            "Tags": {
+              "Tags": [
+                15
+              ],
+              "MustHaveTags": true
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "TargetPattern": {
+            "TargetPatternId": 1199122579
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 807921961,
+      "TriggerData": {
+        "Trigger": {
+          "number": 3,
+          "name": "OnTakeDamage"
+        },
+        "TriggerConstraints": [
+          {
+            "AttackerTags": {
+              "Tags": [
+                15
+              ],
+              "DoesHaveTags": true
+            }
+          },
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "AddTag": {
+                          "Tag": 1489469889
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ManualActivateAbility": {
+                          "AbilityGroupId": 255572358
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 6,
+                  "name": "Zombies"
+                },
+                "MaxTargets": 1,
+                "TargetCriteria": [
+                  {
+                    "SpecificUnit": {
+                      "UnitId": 454564648
+                    }
+                  }
+                ],
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1812588400,
+      "Name": "Obstacle_Counter-Punch_MeleeTriggerBackward",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 5,
+          "name": "Plants"
+        },
+        "MaxTargets": 1,
+        "TargetCriteria": [
+          {
+            "Tags": {
+              "Tags": [
+                15
+              ],
+              "MustHaveTags": true
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "TargetPattern": {
+            "TargetPatternId": 1199122579
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 807921961,
+      "TriggerData": {
+        "Trigger": {
+          "number": 3,
+          "name": "OnTakeDamage"
+        },
+        "TriggerConstraints": [
+          {
+            "AttackerTags": {
+              "Tags": [
+                15
+              ],
+              "DoesHaveTags": true
+            }
+          },
+          {
+            "MustNotHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "AddTag": {
+                          "Tag": 1134883545
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ManualActivateAbility": {
+                          "AbilityGroupId": 1909436647
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 6,
+                  "name": "Zombies"
+                },
+                "MaxTargets": 1,
+                "TargetCriteria": [
+                  {
+                    "SpecificUnit": {
+                      "UnitId": 454564648
+                    }
+                  }
+                ],
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    }
+  ]
+}

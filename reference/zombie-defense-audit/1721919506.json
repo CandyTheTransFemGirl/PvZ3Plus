@@ -1,0 +1,215 @@
+{
+  "key": "buzzboxspawner",
+  "name": "Zombomination #2: Buzz Box Spawner",
+  "id": 1721919506,
+  "almanac": true,
+  "damageTypeId": null,
+  "damageType": null,
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [],
+  "tags": [],
+  "stats": {
+    "Health": {
+      "Values": [
+        40404
+      ]
+    },
+    "Armor": {
+      "Values": [
+        0
+      ]
+    },
+    "ArmorValue": {
+      "Values": [
+        0
+      ]
+    }
+  },
+  "abilityIds": [
+    1623679539
+  ],
+  "abilityNames": [
+    "Zombie_BuzzBoxSpawner_OnSpawn"
+  ],
+  "abilities": [
+    {
+      "Id": 1623679539,
+      "Name": "Zombie_BuzzBoxSpawner_OnSpawn",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 8,
+          "name": "BoardLocation"
+        },
+        "MaxTargets": 1,
+        "Priority": {
+          "number": 5,
+          "name": "TargetPrioritizeAny"
+        },
+        "TargetingStrategy": {
+          "BoardLocation": {
+            "TargetPatternId": 1355081284,
+            "ColumnLocality": {
+              "number": 1,
+              "name": "TargetRelativeToBoardOrigin"
+            },
+            "FallbackBehaviour": {
+              "number": 1,
+              "name": "FallbackPickFromTargetArea"
+            }
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1721919506,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 881915032,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "DestroySelf": {}
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    }
+  ]
+}

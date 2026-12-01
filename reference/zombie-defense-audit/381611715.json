@@ -1,0 +1,421 @@
+{
+  "key": "screendoorzombie",
+  "name": "Screen Door Zombie",
+  "id": 381611715,
+  "almanac": true,
+  "damageTypeId": 1690919164,
+  "damageType": "dry",
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "ObstaclePusher": {
+        "ObstacleId": 762805918,
+        "DistanceXFromUnitInCg": 20,
+        "StayAttachedWhenBounced": true
+      }
+    },
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          1686077238
+        ]
+      }
+    }
+  ],
+  "tags": [
+    2134440448
+  ],
+  "stats": {
+    "Health": {
+      "Values": [
+        200
+      ]
+    },
+    "Armor": {
+      "Values": [
+        5387
+      ]
+    },
+    "ArmorValue": {
+      "Values": [
+        5387
+      ]
+    }
+  },
+  "abilityIds": [
+    1,
+    1449743154,
+    2123260460
+  ],
+  "abilityNames": [
+    "Zombie_Default_Attack",
+    "Zombie_Default_Attack_ScreenDoor",
+    "Zombie_Default_PusherDrop"
+  ],
+  "abilities": [
+    {
+      "Id": 1,
+      "Name": "Zombie_Default_Attack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 50,
+                "BackwardDistanceInCentrids": 50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 400,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 6,
+                            "name": "Bite"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 1449743154,
+      "Name": "Zombie_Default_Attack_ScreenDoor",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 50,
+                "BackwardDistanceInCentrids": 50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 400,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 6,
+                            "name": "Bite"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 2123260460,
+      "Name": "Zombie_Default_PusherDrop",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2009201393,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "TimeSinceObstacleDetached": {
+              "TimeInMs": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Transform": {
+                          "TransformationId": 1,
+                          "OnlyChangeAnimationState": true
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "RemoveTargetingImmunity": {
+                          "Tag": 1686077238
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ChangeState": {
+                          "StateId": 1
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "RemoveTag": {
+                          "Tag": 2134440448
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    }
+  ]
+}

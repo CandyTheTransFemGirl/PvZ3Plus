@@ -1,0 +1,172 @@
+{
+  "key": "gargantuarftue",
+  "name": "Gargantuar (FTUE)",
+  "id": 512111005,
+  "almanac": false,
+  "damageTypeId": null,
+  "damageType": null,
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [],
+  "tags": [],
+  "stats": {
+    "Health": {
+      "Values": [
+        3300
+      ]
+    }
+  },
+  "abilityIds": [
+    1452617675
+  ],
+  "abilityNames": [
+    "Zombie_Gargantuar_Attack"
+  ],
+  "abilities": [
+    {
+      "Id": 1452617675,
+      "Name": "Zombie_Gargantuar_Attack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 75
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "Tags": [
+          5,
+          33
+        ]
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 151095863,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 1700,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed",
+                      "ScaledBy": {
+                        "number": 1,
+                        "name": "UnitLevel"
+                      }
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 2,
+                  "name": "Enemies"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "Lane": {
+                    "Lanes": [
+                      {
+                        "ForwardDistanceInCentrids": 100
+                      }
+                    ]
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                },
+                "Tags": [
+                  5,
+                  33
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

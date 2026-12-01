@@ -1,0 +1,276 @@
+{
+  "key": "parasolafterdeath",
+  "name": "Parasol_AfterDeath_Unit ",
+  "id": 1315099740,
+  "almanac": false,
+  "damageTypeId": null,
+  "damageType": null,
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "tags": [],
+  "stats": {
+    "Health": {
+      "Values": [
+        2800
+      ]
+    }
+  },
+  "abilityIds": [
+    1883803944
+  ],
+  "abilityNames": [
+    "Zombie_Parasol_RemoveTags_OnDestroy"
+  ],
+  "abilities": [
+    {
+      "Id": 1883803944,
+      "Name": "Zombie_Parasol_RemoveTags_OnDestroy",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1764924642,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 300,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "RemoveTag": {
+                          "Tag": 826077481
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 7,
+                  "name": "PlantsAndZombies"
+                },
+                "MaxTargets": 9999,
+                "TargetingStrategy": {
+                  "TargetPattern": {
+                    "TargetPatternId": 1
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "RemoveTag": {
+                          "Tag": 826077481
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 10,
+                  "name": "FactionlessUnits"
+                },
+                "MaxTargets": 9999,
+                "TargetingStrategy": {
+                  "TargetPattern": {
+                    "TargetPatternId": 1
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "RemoveTag": {
+                          "Tag": 826077481
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 8,
+                  "name": "BoardLocation"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "BoardLocation": {
+                    "TargetPatternId": 1
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "DestroySelf": {}
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    }
+  ]
+}

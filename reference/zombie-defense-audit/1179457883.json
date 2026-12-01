@@ -1,0 +1,219 @@
+{
+  "key": "chickenwranglerondeath",
+  "name": "Chicken Wrangler OnDeath Spawner",
+  "id": 1179457883,
+  "almanac": false,
+  "damageTypeId": null,
+  "damageType": null,
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1969569547
+        ]
+      }
+    }
+  ],
+  "tags": [],
+  "stats": {
+    "Health": {
+      "Values": [
+        70
+      ]
+    },
+    "Armor": {
+      "Values": [
+        0
+      ]
+    }
+  },
+  "abilityIds": [
+    1942704448
+  ],
+  "abilityNames": [
+    "Zombie_ChickenWranglerSpawner_OnDeath"
+  ],
+  "abilities": [
+    {
+      "Id": 1942704448,
+      "Name": "Zombie_ChickenWranglerSpawner_OnDeath",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2009201332,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 200,
+                "DelayBetweenActionsInMs": 100,
+                "AdditionalActionsPerCycle": {
+                  "Base": 14,
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "Base": 100,
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2009201331,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "DelayBetweenSpawns": 100,
+                          "HasRandomSpawnOffset": true,
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 500,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "Base": 100,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 8,
+                  "name": "BoardLocation"
+                },
+                "MaxTargets": 1,
+                "Priority": {
+                  "number": 5,
+                  "name": "TargetPrioritizeAny"
+                },
+                "TargetingStrategy": {
+                  "BoardLocation": {
+                    "TargetPatternId": 840457828,
+                    "ShiftOutOfRowBoundsLocatonsIn": true,
+                    "ShiftOutOfColumnBoundsLocationsIn": true
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "DestroySelf": {}
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    }
+  ]
+}

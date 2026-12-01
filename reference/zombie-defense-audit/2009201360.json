@@ -1,0 +1,422 @@
+{
+  "key": "parasolzombie",
+  "name": "Parasol Zombie",
+  "id": 2009201360,
+  "almanac": true,
+  "damageTypeId": 1690919164,
+  "damageType": "dry",
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "ObstaclePusher": {
+        "ObstacleId": 1867160660,
+        "StayAttachedWhenBounced": true
+      }
+    },
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          2100706593
+        ]
+      }
+    }
+  ],
+  "tags": [
+    1419574793,
+    310534797
+  ],
+  "stats": {
+    "Health": {
+      "Values": [
+        266
+      ]
+    },
+    "Armor": {
+      "Values": [
+        2693
+      ]
+    },
+    "ArmorValue": {
+      "Values": [
+        4053
+      ]
+    }
+  },
+  "abilityIds": [
+    1,
+    747557699,
+    1948849023
+  ],
+  "abilityNames": [
+    "Zombie_Default_Attack",
+    "Zombie_ParasolZombie_PusherDrop",
+    "Zombie_ParasolZombie_Manual"
+  ],
+  "abilities": [
+    {
+      "Id": 1,
+      "Name": "Zombie_Default_Attack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 50,
+                "BackwardDistanceInCentrids": 50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 400,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 6,
+                            "name": "Bite"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 747557699,
+      "Name": "Zombie_ParasolZombie_PusherDrop",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2009201360,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "TimeSinceObstacleDetached": {
+              "TimeInMs": {
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "RemoveTargetingImmunity": {
+                          "Tag": 2100706593
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "RemoveTag": {
+                          "Tag": 310534797
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Transform": {
+                          "TransformationId": 1,
+                          "OnlyChangeAnimationState": true
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1948849023,
+      "Name": "Zombie_ParasolZombie_Manual",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2009201360,
+      "TriggerData": {
+        "Trigger": {
+          "number": 9,
+          "name": "OnManualActivate"
+        },
+        "TriggerConstraints": [
+          {
+            "ManualActivateAbilityGroup": {
+              "AbilityGroupId": 1702578871
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "IsImmuneToEnemiesWhileActive": true,
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ModifyUnitStats": {
+                          "Modifiers": [
+                            {
+                              "Stat": {
+                                "number": 2,
+                                "name": "DamageStat"
+                              },
+                              "ValueType": {
+                                "number": 1,
+                                "name": "PercentValueType"
+                              },
+                              "Value": {
+                                "Base": 500,
+                                "ScaledValue": {}
+                              }
+                            }
+                          ],
+                          "Duration": {
+                            "Permanent": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "RemoveTargetIfKilled": true,
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ]
+    }
+  ]
+}

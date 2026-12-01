@@ -1,0 +1,721 @@
+{
+  "key": "goalie",
+  "name": "Goalie Zombie",
+  "id": 2009201359,
+  "almanac": true,
+  "damageTypeId": 1690919164,
+  "damageType": "dry",
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [],
+  "tags": [],
+  "stats": {
+    "Health": {
+      "Values": [
+        2026
+      ]
+    },
+    "ArmorValue": {
+      "Values": [
+        0
+      ]
+    }
+  },
+  "abilityIds": [
+    1,
+    1201208484,
+    1331020458,
+    2123260418
+  ],
+  "abilityNames": [
+    "Zombie_Default_Attack",
+    "Zombie_Goalie_ThrowBack",
+    "Zombie_Goalie_Consume",
+    "Zombie_Goalie_Dive"
+  ],
+  "abilities": [
+    {
+      "Id": 1,
+      "Name": "Zombie_Default_Attack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 50,
+                "BackwardDistanceInCentrids": 50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 400,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 6,
+                            "name": "Bite"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 1201208484,
+      "Name": "Zombie_Goalie_ThrowBack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 1200
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "Tags": [
+          33
+        ]
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2009201359,
+      "TriggerData": {
+        "Trigger": {
+          "number": 7,
+          "name": "OnProjectileCollidedAndConsumed"
+        },
+        "TriggerConstraints": [
+          {
+            "AttackerTags": {
+              "Tags": [
+                1686077238
+              ],
+              "DoesHaveTags": true
+            }
+          },
+          {
+            "AttackerTags": {
+              "Tags": [
+                48754256
+              ]
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "LinearProjectile": {
+                  "SpeedInCentigridsPerSec": 800,
+                  "MaxTravelDistanceXInCentigrids": 1200,
+                  "SpawnOffsetInCentigrids": {
+                    "X": -75,
+                    "Y": 50,
+                    "Z": 25
+                  },
+                  "PassThroughTargets": {
+                    "ScaledValue": {}
+                  },
+                  "AdditionalPassThroughTargets": {
+                    "ScaledValue": {}
+                  },
+                  "HorizontalOffset": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "VerticalOffset": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "OrientTowardsTarget": true,
+                  "UseConsumedProjectile": true
+                }
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 600,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "Base": 400,
+                  "ScaledValue": {}
+                },
+                "IsUnaffectedByAttackSpeed": true,
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DeathPresentationTag": "Default",
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 2,
+                            "name": "Organic"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1331020458,
+      "Name": "Zombie_Goalie_Consume",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2009201359,
+      "TriggerData": {
+        "Trigger": {
+          "number": 7,
+          "name": "OnProjectileCollidedAndConsumed"
+        },
+        "TriggerConstraints": [
+          {
+            "AttackerTags": {
+              "Tags": [
+                1686077238
+              ],
+              "DoesHaveTags": true
+            }
+          },
+          {
+            "AttackerTags": {
+              "Tags": [
+                48754256
+              ]
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "LinearProjectile": {
+                  "SpeedInCentigridsPerSec": 1,
+                  "MaxTravelDistanceXInCentigrids": 1,
+                  "SpawnOffsetInCentigrids": {
+                    "Y": 19999
+                  },
+                  "PassThroughTargets": {
+                    "ScaledValue": {}
+                  },
+                  "AdditionalPassThroughTargets": {
+                    "ScaledValue": {}
+                  },
+                  "HorizontalOffset": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "VerticalOffset": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "OrientTowardsTarget": true,
+                  "UseConsumedProjectile": true
+                }
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Destroy": {
+                          "ShouldGenerateScore": true
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 2123260418,
+      "Name": "Zombie_Goalie_Dive",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "IsScaled": true,
+            "ScaledValue": {
+              "BaseStat": {
+                "ValueKey": "DiveCooldown"
+              }
+            }
+          },
+          "Max": {
+            "IsScaled": true,
+            "ScaledValue": {
+              "BaseStat": {
+                "ValueKey": "DiveCooldown"
+              }
+            }
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "DiveCooldown"
+            }
+          }
+        }
+      },
+      "SourceUnitId": 2009201359,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Constraints": [
+            {
+              "SharedTimelineProcChance": {
+                "Range": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "Base": 49,
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "SelfNotInLane": {}
+            }
+          ],
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 600,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "Base": 2000,
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ModifyUnitStats": {
+                          "Modifiers": [
+                            {
+                              "Stat": {
+                                "number": 2,
+                                "name": "DamageStat"
+                              },
+                              "Value": {
+                                "Base": 50,
+                                "ScaledValue": {}
+                              }
+                            },
+                            {
+                              "Stat": {
+                                "number": 17,
+                                "name": "KnockbackResistanceStat"
+                              },
+                              "Value": {
+                                "Base": 100,
+                                "ScaledValue": {}
+                              }
+                            }
+                          ],
+                          "Duration": {
+                            "Timed": {
+                              "TimeInMs": {
+                                "Base": 2000,
+                                "ScaledValue": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "PushAwayFromLane": {
+                          "MovementType": {
+                            "number": 2,
+                            "name": "Below"
+                          },
+                          "FailIfCantMoveToLane": true
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 51,
+            "name": "SpecialAbility2"
+          }
+        },
+        {
+          "Constraints": [
+            {
+              "SharedTimelineProcChance": {
+                "Range": {
+                  "Min": {
+                    "Base": 50,
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "Base": 99,
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "SelfNotInLane": {
+                "Lane": 4
+              }
+            }
+          ],
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 600,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "Base": 2000,
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ModifyUnitStats": {
+                          "Modifiers": [
+                            {
+                              "Stat": {
+                                "number": 2,
+                                "name": "DamageStat"
+                              },
+                              "Value": {
+                                "Base": 50,
+                                "ScaledValue": {}
+                              }
+                            },
+                            {
+                              "Stat": {
+                                "number": 17,
+                                "name": "KnockbackResistanceStat"
+                              },
+                              "Value": {
+                                "Base": 100,
+                                "ScaledValue": {}
+                              }
+                            }
+                          ],
+                          "Duration": {
+                            "Timed": {
+                              "TimeInMs": {
+                                "Base": 2000,
+                                "ScaledValue": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "PushAwayFromLane": {
+                          "MovementType": {
+                            "number": 1,
+                            "name": "Above"
+                          },
+                          "FailIfCantMoveToLane": true
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 51,
+            "name": "SpecialAbility2"
+          }
+        }
+      ],
+      "HasRandomDelayBeforeStarting": true
+    }
+  ]
+}

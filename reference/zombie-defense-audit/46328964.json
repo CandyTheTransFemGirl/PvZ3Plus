@@ -1,0 +1,3142 @@
+{
+  "key": "esgargotftuec",
+  "name": "Zombomination #1: Es-Garg-ot (FTUEC)",
+  "id": 46328964,
+  "almanac": false,
+  "damageTypeId": 18,
+  "damageType": "dud_obstacle",
+  "multipliers": {
+    "plant_cold": 0.5,
+    "plant_electric": 0.5,
+    "plant_acidic": 0.5,
+    "plant_fire": 1,
+    "plant_neutral": 0.5,
+    "plant_explosive": 3.0,
+    "plant_sonic": 0.5
+  },
+  "attributes": [
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          906630489
+        ]
+      }
+    },
+    {
+      "RandomlySelectsAbilities": {}
+    }
+  ],
+  "tags": [
+    5,
+    1114859139,
+    1467741446,
+    2026762140,
+    1382142219,
+    1953139110
+  ],
+  "stats": {
+    "Health": {
+      "Values": [
+        11000
+      ]
+    },
+    "Armor": {
+      "Values": [
+        0
+      ]
+    },
+    "ArmorValue": {
+      "Values": [
+        0
+      ]
+    }
+  },
+  "abilityIds": [
+    283753068,
+    475191560,
+    658647749,
+    894266944,
+    946272185,
+    1142857729,
+    1169018890,
+    1251130822,
+    1414578822,
+    1496761528,
+    1534434094,
+    1544507315,
+    1581461357,
+    1614786979,
+    1847527167,
+    1898883476,
+    1902841556,
+    2110372475
+  ],
+  "abilityNames": [
+    "Zombie_Es-Garg-ot_LaneChangeSouth#3",
+    "Zombie_Es-Garg-ot_SlimeSpeedBoost",
+    "Zombie_Es-Garg-ot_LaneChangeNorth#1",
+    "Zombie_Es-Garg-ot_Attack",
+    "Zombie_Es-Garg-ot_SlimeTrail",
+    "Zombie_Es-Garg-ot_LaneChangeNorth#2",
+    "Zombie_Es-Garg-ot_LaneChangeNorth#3",
+    "Zombie_Es-Garg-ot_LaneChangeSouth#1",
+    "Zombie_Es-Garg-ot_DestroyPlants",
+    "Zombie_EsGargot_Died",
+    "Zombie_Es-Garg-ot_HealthThreshold#2",
+    "Zombie_Es-Garg-ot_RevRoll",
+    "Zombie_Es-Garg-ot_LaneChange",
+    "Zombie_Es-Garg-ot_HealthThreshold#1",
+    "Zombie_Es-Garg-ot_HealthThreshold#3",
+    "Zombie_Es-Garg-ot_LaneChangeSouth#2",
+    "Zombie_Es-Garg-ot_SpeedyEntry",
+    "Zombie_Es-Garg-ot_SneezeAttack"
+  ],
+  "abilities": [
+    {
+      "Id": 283753068,
+      "Name": "Zombie_Es-Garg-ot_LaneChangeSouth#3",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "SelfNotInLane": {}
+          },
+          {
+            "SelfNotInLane": {
+              "Lane": 1
+            }
+          },
+          {
+            "SelfNotInLane": {
+              "Lane": 2
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 2000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ShiftPosition": {
+                          "MovementType": {
+                            "number": 1,
+                            "name": "Down"
+                          },
+                          "DisplacementInCentigrids": {
+                            "Base": 300,
+                            "ScaledValue": {}
+                          },
+                          "TimeInMs": {
+                            "Base": 3000,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 3050,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "MovementSpeed"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 54,
+            "name": "SpecialAbility5"
+          }
+        }
+      ],
+      "PlayAnimationWhileStunned": true
+    },
+    {
+      "Id": 475191560,
+      "Name": "Zombie_Es-Garg-ot_SlimeSpeedBoost",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "HasCharges": true,
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "OnSpawnMovementSpeed"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 1000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "MovementSpeed"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 658647749,
+      "Name": "Zombie_Es-Garg-ot_LaneChangeNorth#1",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "SelfNotInLane": {
+              "Lane": 4
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 2000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ShiftPosition": {
+                          "DisplacementInCentigrids": {
+                            "Base": 100,
+                            "ScaledValue": {}
+                          },
+                          "TimeInMs": {
+                            "Base": 1000,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 1050,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "MovementSpeed"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 53,
+            "name": "SpecialAbility4"
+          }
+        }
+      ],
+      "PlayAnimationWhileStunned": true
+    },
+    {
+      "Id": 894266944,
+      "Name": "Zombie_Es-Garg-ot_Attack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 100
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "Base": 4000,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 4000,
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "Base": 1,
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 3400,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DeathPresentationTag": "Default",
+                          "DamageOverride": {
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "Armor"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 2,
+                  "name": "Enemies"
+                },
+                "MaxTargets": 2,
+                "TargetingStrategy": {
+                  "Lane": {
+                    "Lanes": [
+                      {
+                        "ForwardDistanceInCentrids": 125
+                      }
+                    ]
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 946272185,
+      "Name": "Zombie_Es-Garg-ot_SlimeTrail",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 8,
+          "name": "BoardLocation"
+        },
+        "MaxTargets": 6,
+        "TargetCriteria": [
+          {
+            "Tags": {
+              "Tags": [
+                143621115,
+                486904071
+              ]
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "BoardLocation": {
+            "TargetPatternId": 663087185
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Health"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2103018257,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1142857729,
+      "Name": "Zombie_Es-Garg-ot_LaneChangeNorth#2",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "SelfNotInLane": {
+              "Lane": 4
+            }
+          },
+          {
+            "SelfNotInLane": {
+              "Lane": 3
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 2000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ShiftPosition": {
+                          "DisplacementInCentigrids": {
+                            "Base": 200,
+                            "ScaledValue": {}
+                          },
+                          "TimeInMs": {
+                            "Base": 2000,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 2050,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "MovementSpeed"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 53,
+            "name": "SpecialAbility4"
+          }
+        }
+      ],
+      "PlayAnimationWhileStunned": true
+    },
+    {
+      "Id": 1169018890,
+      "Name": "Zombie_Es-Garg-ot_LaneChangeNorth#3",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "SelfNotInLane": {
+              "Lane": 4
+            }
+          },
+          {
+            "SelfNotInLane": {
+              "Lane": 3
+            }
+          },
+          {
+            "SelfNotInLane": {
+              "Lane": 2
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 2000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ShiftPosition": {
+                          "DisplacementInCentigrids": {
+                            "Base": 300,
+                            "ScaledValue": {}
+                          },
+                          "TimeInMs": {
+                            "Base": 3000,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 3050,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "MovementSpeed"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 53,
+            "name": "SpecialAbility4"
+          }
+        }
+      ],
+      "PlayAnimationWhileStunned": true
+    },
+    {
+      "Id": 1251130822,
+      "Name": "Zombie_Es-Garg-ot_LaneChangeSouth#1",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "SelfNotInLane": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 2000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ShiftPosition": {
+                          "MovementType": {
+                            "number": 1,
+                            "name": "Down"
+                          },
+                          "DisplacementInCentigrids": {
+                            "Base": 100,
+                            "ScaledValue": {}
+                          },
+                          "TimeInMs": {
+                            "Base": 1000,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 1050,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "MovementSpeed"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 54,
+            "name": "SpecialAbility5"
+          }
+        }
+      ],
+      "PlayAnimationWhileStunned": true
+    },
+    {
+      "Id": 1414578822,
+      "Name": "Zombie_Es-Garg-ot_DestroyPlants",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 5,
+          "name": "Plants"
+        },
+        "MaxTargets": 999,
+        "Priority": {
+          "number": 5,
+          "name": "TargetPrioritizeAny"
+        },
+        "TargetingStrategy": {
+          "TargetPattern": {
+            "TargetPatternId": 2087340539
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "Tags": [
+          5,
+          1467741446
+        ],
+        "IgnoreAfterSpawnTargetableDelay": true
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Armor"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Destroy": {
+                          "DeathPresentationTag": "Default"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1496761528,
+      "Name": "Zombie_EsGargot_Died",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 8,
+          "name": "BoardLocation"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "BoardLocation": {
+            "TargetPatternId": 622609493
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "IgnoreAfterSpawnTargetableDelay": true
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        },
+        "IgnoreCooldownReduction": true
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 5,
+          "name": "OnDeath"
+        },
+        "TriggerConstraints": [
+          {
+            "SelfDied": {}
+          }
+        ],
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "IsImmuneToEnemiesWhileActive": true,
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Armor"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 1349721248,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "ScaledValue": {}
+                            }
+                          },
+                          "SpawnAtExactXPosition": true,
+                          "PlacementOffsetX": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "DestroySelf": {}
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                },
+                "IgnoreAfterSpawnTargetableDelay": true
+              }
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ],
+      "IgnoreEnemyImmunity": true,
+      "PlayAnimationWhileStunned": true
+    },
+    {
+      "Id": 1534434094,
+      "Name": "Zombie_Es-Garg-ot_HealthThreshold#2",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetCriteria": [
+          {
+            "SpecificUnit": {
+              "UnitId": 1169201263
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "HealthThreshold": {
+              "HealthPercent": {
+                "Base": 50,
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 2000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Armor"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {}
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ],
+      "PlayAnimationWhileStunned": true
+    },
+    {
+      "Id": 1544507315,
+      "Name": "Zombie_Es-Garg-ot_RevRoll",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 3,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 300
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "Base": 3,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 6,
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "Base": 19000,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 25000,
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "Base": 5000,
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "DistanceFromHouse": {
+              "DistanceFromHouseInCentigrids": 450,
+              "Comparison": {
+                "number": 1,
+                "name": "ComparisonGreaterOrEqual"
+              }
+            }
+          },
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 4000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Health"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ShiftPosition": {
+                          "MovementType": {
+                            "number": 2,
+                            "name": "Left"
+                          },
+                          "DisplacementInCentigrids": {
+                            "Base": 300,
+                            "ScaledValue": {}
+                          },
+                          "TimeInMs": {
+                            "Base": 500,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Health"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Destroy": {
+                          "DeathPresentationTag": "Default"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 2,
+                  "name": "Enemies"
+                },
+                "MaxTargets": 999,
+                "Priority": {
+                  "number": 5,
+                  "name": "TargetPrioritizeAny"
+                },
+                "TargetingStrategy": {
+                  "TargetPattern": {
+                    "TargetPatternId": 2087340539
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                },
+                "Tags": [
+                  5,
+                  1467741446
+                ],
+                "IgnoreAfterSpawnTargetableDelay": true
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "Base": 2000,
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Bounce": {
+                          "DisplacementInCentigrids": {
+                            "Base": 300,
+                            "ScaledValue": {}
+                          },
+                          "TimeInMs": {
+                            "Base": 800,
+                            "ScaledValue": {}
+                          },
+                          "MaxHeightInCentigrids": 250,
+                          "KeepPlayingUnitAnimation": true
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ],
+          "AnimationType": {
+            "number": 52,
+            "name": "SpecialAbility3"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1581461357,
+      "Name": "Zombie_Es-Garg-ot_LaneChange",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "Base": 36000,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 36000,
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "Base": 1,
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "Base": 36000,
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 2
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ],
+      "PlayAnimationWhileStunned": true
+    },
+    {
+      "Id": 1614786979,
+      "Name": "Zombie_Es-Garg-ot_HealthThreshold#1",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetCriteria": [
+          {
+            "SpecificUnit": {
+              "UnitId": 1169201263
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "HealthThreshold": {
+              "HealthPercent": {
+                "Base": 75,
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 2000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Armor"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {}
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ],
+      "PlayAnimationWhileStunned": true
+    },
+    {
+      "Id": 1847527167,
+      "Name": "Zombie_Es-Garg-ot_HealthThreshold#3",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetCriteria": [
+          {
+            "SpecificUnit": {
+              "UnitId": 1169201263
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "HealthThreshold": {
+              "HealthPercent": {
+                "Base": 25,
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 2000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Armor"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {}
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ],
+      "PlayAnimationWhileStunned": true
+    },
+    {
+      "Id": 1898883476,
+      "Name": "Zombie_Es-Garg-ot_LaneChangeSouth#2",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "SelfNotInLane": {}
+          },
+          {
+            "SelfNotInLane": {
+              "Lane": 1
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 2000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ShiftPosition": {
+                          "MovementType": {
+                            "number": 1,
+                            "name": "Down"
+                          },
+                          "DisplacementInCentigrids": {
+                            "Base": 200,
+                            "ScaledValue": {}
+                          },
+                          "TimeInMs": {
+                            "Base": 2000,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 2050,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "MovementSpeed"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 54,
+            "name": "SpecialAbility5"
+          }
+        }
+      ],
+      "PlayAnimationWhileStunned": true
+    },
+    {
+      "Id": 1902841556,
+      "Name": "Zombie_Es-Garg-ot_SpeedyEntry",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "DistanceFromHouse": {
+              "DistanceFromHouseInCentigrids": 1200,
+              "Comparison": {
+                "number": 2,
+                "name": "ComparisonLessThanOrEqual"
+              }
+            }
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "MovementSpeed"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 2110372475,
+      "Name": "Zombie_Es-Garg-ot_SneezeAttack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 8,
+          "name": "BoardLocation"
+        },
+        "MaxTargets": 2,
+        "TargetCriteria": [
+          {
+            "Tags": {
+              "Tags": [
+                2135224659
+              ]
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "BoardLocation": {
+            "TargetPatternId": 1515769083
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "Base": 1,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 5,
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "Base": 30000,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 30000,
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "Base": 5000,
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1169201263,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "DistanceFromHouse": {
+              "DistanceFromHouseInCentigrids": 250,
+              "Comparison": {
+                "number": 1,
+                "name": "ComparisonGreaterOrEqual"
+              }
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 4000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Health"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2103018257,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 8,
+                  "name": "BoardLocation"
+                },
+                "MaxTargets": 2,
+                "IsLockedToTargets": true,
+                "TargetCriteria": [
+                  {
+                    "Tags": {
+                      "Tags": [
+                        143621115
+                      ]
+                    }
+                  }
+                ],
+                "TargetingStrategy": {
+                  "BoardLocation": {
+                    "TargetPatternId": 585681031
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 200,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Health"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2103018257,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 8,
+                  "name": "BoardLocation"
+                },
+                "MaxTargets": 2,
+                "IsLockedToTargets": true,
+                "TargetCriteria": [
+                  {
+                    "Tags": {
+                      "Tags": [
+                        143621115
+                      ]
+                    }
+                  }
+                ],
+                "TargetingStrategy": {
+                  "BoardLocation": {
+                    "TargetPatternId": 1489497095
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 200,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Health"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2103018257,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 8,
+                  "name": "BoardLocation"
+                },
+                "MaxTargets": 2,
+                "IsLockedToTargets": true,
+                "TargetCriteria": [
+                  {
+                    "Tags": {
+                      "Tags": [
+                        143621115
+                      ]
+                    }
+                  }
+                ],
+                "TargetingStrategy": {
+                  "BoardLocation": {
+                    "TargetPatternId": 53797009
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 200,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Health"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2103018257,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 8,
+                  "name": "BoardLocation"
+                },
+                "MaxTargets": 2,
+                "IsLockedToTargets": true,
+                "TargetCriteria": [
+                  {
+                    "Tags": {
+                      "Tags": [
+                        143621115
+                      ]
+                    }
+                  }
+                ],
+                "TargetingStrategy": {
+                  "BoardLocation": {
+                    "TargetPatternId": 2024026921
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 200,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Health"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2103018257,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 8,
+                  "name": "BoardLocation"
+                },
+                "MaxTargets": 2,
+                "IsLockedToTargets": true,
+                "TargetCriteria": [
+                  {
+                    "Tags": {
+                      "Tags": [
+                        143621115
+                      ]
+                    }
+                  }
+                ],
+                "TargetingStrategy": {
+                  "BoardLocation": {
+                    "TargetPatternId": 908370313
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 200,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Health"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2103018257,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 8,
+                  "name": "BoardLocation"
+                },
+                "MaxTargets": 2,
+                "IsLockedToTargets": true,
+                "TargetCriteria": [
+                  {
+                    "Tags": {
+                      "Tags": [
+                        143621115
+                      ]
+                    }
+                  }
+                ],
+                "TargetingStrategy": {
+                  "BoardLocation": {
+                    "TargetPatternId": 752079928
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ],
+          "AnimationType": {
+            "number": 51,
+            "name": "SpecialAbility2"
+          }
+        }
+      ]
+    }
+  ]
+}

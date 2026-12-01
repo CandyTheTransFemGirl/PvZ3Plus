@@ -1,0 +1,785 @@
+{
+  "key": "counterpunch",
+  "name": "Counter-Punch Zombie",
+  "id": 454564648,
+  "almanac": true,
+  "damageTypeId": 1690919164,
+  "damageType": "dry",
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "ObstaclePusher": {
+        "ObstacleId": 807921961,
+        "StayAttachedWhenBounced": true
+      }
+    },
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          15
+        ]
+      }
+    }
+  ],
+  "tags": [],
+  "stats": {
+    "Health": {
+      "Values": [
+        2342
+      ]
+    },
+    "Armor": {
+      "Values": [
+        0
+      ]
+    }
+  },
+  "abilityIds": [
+    863122744,
+    1679489721,
+    1769288680,
+    1810433922,
+    2027169061
+  ],
+  "abilityNames": [
+    "Zombie_CounterPunch_StartAttacking",
+    "Zombie_Counter-Punch_ManualActivateBackward",
+    "Zombie_CounterPunch_StopAttacking",
+    "Zombie_CounterPunch_Attack",
+    "Zombie_Counter-Punch_ManualActivateForward"
+  ],
+  "abilities": [
+    {
+      "Id": 863122744,
+      "Name": "Zombie_CounterPunch_StartAttacking",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 50,
+                "BackwardDistanceInCentrids": 50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 454564648,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 500,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Damage"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ],
+          "AnimationType": {
+            "number": 52,
+            "name": "SpecialAbility3"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1679489721,
+      "Name": "Zombie_Counter-Punch_ManualActivateBackward",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetCriteria": [
+          {
+            "Tags": {
+              "Tags": [
+                1134883545
+              ],
+              "MustHaveTags": true
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 454564648,
+      "TriggerData": {
+        "Trigger": {
+          "number": 9,
+          "name": "OnManualActivate"
+        },
+        "TriggerConstraints": [
+          {
+            "ManualActivateAbilityGroup": {
+              "AbilityGroupId": 1909436647
+            }
+          },
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 600,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "Base": 2200,
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DeathPresentationTag": "Default",
+                          "DamageOverride": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "Damage"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 1,
+                            "name": "Melee"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 2,
+                  "name": "Enemies"
+                },
+                "MaxTargets": 3,
+                "TargetingStrategy": {
+                  "Lane": {
+                    "Lanes": [
+                      {
+                        "BackwardDistanceInCentrids": 300
+                      }
+                    ]
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                },
+                "Tags": [
+                  5
+                ]
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "RemoveTag": {
+                          "Tag": 1134883545
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 51,
+            "name": "SpecialAbility2"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1769288680,
+      "Name": "Zombie_CounterPunch_StopAttacking",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 50,
+                "BackwardDistanceInCentrids": 50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 454564648,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustNotHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 500,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "Damage"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {}
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ],
+          "AnimationType": {
+            "number": 53,
+            "name": "SpecialAbility4"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1810433922,
+      "Name": "Zombie_CounterPunch_Attack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 50,
+                "BackwardDistanceInCentrids": 50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 454564648,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 400,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 6,
+                            "name": "Bite"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 2027169061,
+      "Name": "Zombie_Counter-Punch_ManualActivateForward",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetCriteria": [
+          {
+            "Tags": {
+              "Tags": [
+                1489469889
+              ],
+              "MustHaveTags": true
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 454564648,
+      "TriggerData": {
+        "Trigger": {
+          "number": 9,
+          "name": "OnManualActivate"
+        },
+        "TriggerConstraints": [
+          {
+            "ManualActivateAbilityGroup": {
+              "AbilityGroupId": 255572358
+            }
+          },
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 600,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "Base": 2200,
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DeathPresentationTag": "Default",
+                          "DamageOverride": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "Damage"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 1,
+                            "name": "Melee"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 2,
+                  "name": "Enemies"
+                },
+                "MaxTargets": 3,
+                "TargetingStrategy": {
+                  "Lane": {
+                    "Lanes": [
+                      {
+                        "ForwardDistanceInCentrids": 300
+                      }
+                    ]
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                },
+                "Tags": [
+                  5
+                ]
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "RemoveTag": {
+                          "Tag": 1489469889
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ]
+    }
+  ]
+}

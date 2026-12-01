@@ -1,0 +1,335 @@
+{
+  "key": "balloonaticbomb",
+  "name": "Balloonatic Bomb",
+  "id": 214520067,
+  "almanac": false,
+  "damageTypeId": 1485690251,
+  "damageType": "cheesed",
+  "multipliers": {
+    "plant_cold": 4.0,
+    "plant_electric": 0.5,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "tags": [
+    1,
+    1487905435,
+    -2007542801
+  ],
+  "stats": {
+    "Health": {
+      "Values": [
+        999999999
+      ]
+    }
+  },
+  "abilityIds": [
+    2136858176
+  ],
+  "abilityNames": [
+    "Balloonatic_Bomb_Explosion"
+  ],
+  "abilities": [
+    {
+      "Id": 2136858176,
+      "Name": "Balloonatic_Bomb_Explosion",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "TargetPattern": {
+            "TargetPatternId": 1
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "Base": 200,
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 214520067,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "IsImmuneToEnemiesWhileActive": true,
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 2,
+                            "name": "Organic"
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "MarkHitByAbilityInstance": {}
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ModifyUnitStats": {
+                          "Modifiers": [
+                            {
+                              "Stat": {
+                                "number": 2,
+                                "name": "DamageStat"
+                              },
+                              "ValueType": {
+                                "number": 1,
+                                "name": "PercentValueType"
+                              },
+                              "Value": {
+                                "Base": -50,
+                                "ScaledValue": {}
+                              }
+                            }
+                          ],
+                          "Duration": {
+                            "Permanent": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "Priority": {
+                  "number": 5,
+                  "name": "TargetPrioritizeAny"
+                },
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 100,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "Damage"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 9,
+                            "name": "Fire"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 2,
+                  "name": "Enemies"
+                },
+                "MaxTargets": 5,
+                "Priority": {
+                  "number": 2,
+                  "name": "TargetPrioritizeRandom"
+                },
+                "TargetingStrategy": {
+                  "TargetPattern": {
+                    "TargetPatternId": 3
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "DestroySelf": {}
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

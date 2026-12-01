@@ -1,0 +1,783 @@
+{
+  "key": "batterzombie",
+  "name": "Batter Zombie ",
+  "id": 105590079,
+  "almanac": true,
+  "damageTypeId": 1690919164,
+  "damageType": "dry",
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [],
+  "tags": [
+    598260106
+  ],
+  "stats": {
+    "Health": {
+      "Values": [
+        2693
+      ]
+    },
+    "Armor": {
+      "Values": [
+        0
+      ]
+    },
+    "ArmorValue": {
+      "Values": [
+        0
+      ]
+    }
+  },
+  "abilityIds": [
+    632860337,
+    1156701181,
+    1247537406,
+    1844157000
+  ],
+  "abilityNames": [
+    "Zombie_Batter_ConsumeAnimation",
+    "Zombie_Batter_Default_Attack",
+    "Zombie_Batter_Special_Attack",
+    "Zombie_Batter_Consume"
+  ],
+  "abilities": [
+    {
+      "Id": 632860337,
+      "Name": "Zombie_Batter_ConsumeAnimation",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 1200
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "Tags": [
+          33
+        ]
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 105590079,
+      "TriggerData": {
+        "Trigger": {
+          "number": 7,
+          "name": "OnProjectileCollidedAndConsumed"
+        },
+        "TriggerConstraints": [
+          {
+            "AttackerTags": {
+              "Tags": [
+                2100706593
+              ],
+              "DoesHaveTags": true
+            }
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 4,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 800,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Constraints": [
+                    {
+                      "ChargesLeft": {
+                        "ChargeCount": {
+                          "Base": 3,
+                          "ScaledValue": {}
+                        }
+                      }
+                    }
+                  ],
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Transform": {
+                          "TransformationId": 1
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "Constraints": [
+                    {
+                      "ChargesLeft": {
+                        "ChargeCount": {
+                          "Base": 2,
+                          "ScaledValue": {}
+                        }
+                      }
+                    }
+                  ],
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Transform": {
+                          "TransformationId": 2
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "Constraints": [
+                    {
+                      "ChargesLeft": {
+                        "ChargeCount": {
+                          "Base": 1,
+                          "ScaledValue": {}
+                        }
+                      }
+                    }
+                  ],
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Transform": {
+                          "TransformationId": 3
+                        }
+                      }
+                    }
+                  ]
+                },
+                {
+                  "Constraints": [
+                    {
+                      "ChargesLeft": {
+                        "ChargeCount": {
+                          "ScaledValue": {}
+                        },
+                        "Comparison": {
+                          "number": 2,
+                          "name": "ComparisonLessThanOrEqual"
+                        }
+                      }
+                    }
+                  ],
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "RestoreCharges": {
+                          "AbilityId": 1247537406,
+                          "HasOverrideChargeAmount": true,
+                          "OverrideChargeAmount": {
+                            "Base": 1,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 400,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "Base": 600,
+                  "ScaledValue": {}
+                },
+                "IsUnaffectedByAttackSpeed": true,
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {}
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1156701181,
+      "Name": "Zombie_Batter_Default_Attack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 50,
+                "BackwardDistanceInCentrids": 50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 105590079,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 400,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 5,
+                            "name": "Wood"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 1247537406,
+      "Name": "Zombie_Batter_Special_Attack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "Priority": {
+          "number": 4,
+          "name": "TargetPrioritizeClosestToHouse"
+        },
+        "TargetCriteria": [
+          {
+            "Tags": {
+              "Tags": [
+                116065437
+              ]
+            }
+          },
+          {
+            "Tags": {
+              "Tags": [
+                2100706593,
+                1120990114
+              ],
+              "MustHaveTags": true
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 1200
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "Tags": [
+          1073628375
+        ]
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 105590079,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          },
+          {
+            "DistanceFromHouse": {
+              "DistanceFromHouseInCentigrids": 1100,
+              "Comparison": {
+                "number": 2,
+                "name": "ComparisonLessThanOrEqual"
+              }
+            }
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "LobberProjectile": {
+                  "FlightTimeInMs": 1500,
+                  "MaxHeightInCentiGrids": 400
+                }
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 400,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Constraints": [
+                    {
+                      "PerTargetTags": {
+                        "Tags": [
+                          2068432715
+                        ],
+                        "EvaluationType": {
+                          "number": 2,
+                          "name": "MustNotHaveAnyOf"
+                        }
+                      }
+                    }
+                  ],
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "ShouldOverrideDamageStat": true,
+                          "DamageOverride": {
+                            "Base": 9999999,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "Damage"
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 1400,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Constraints": [
+                    {
+                      "PerTargetTags": {
+                        "Tags": [
+                          2068432715
+                        ]
+                      }
+                    }
+                  ],
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ManualActivateAbility": {
+                          "AbilityGroupId": 1390192948
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Transform": {}
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "RestoreCharges": {
+                          "AbilityId": 632860337,
+                          "HasOverrideChargeAmount": true,
+                          "OverrideChargeAmount": {
+                            "Base": 4,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 1,
+                  "name": "Self"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "AllUnits": {}
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          ],
+          "AnimationType": {
+            "number": 51,
+            "name": "SpecialAbility2"
+          }
+        }
+      ],
+      "HasRandomDelayBeforeStarting": true
+    },
+    {
+      "Id": 1844157000,
+      "Name": "Zombie_Batter_Consume",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 105590079,
+      "TriggerData": {
+        "Trigger": {
+          "number": 7,
+          "name": "OnProjectileCollidedAndConsumed"
+        },
+        "TriggerConstraints": [
+          {
+            "AttackerTags": {
+              "Tags": [
+                2100706593
+              ],
+              "DoesHaveTags": true
+            }
+          }
+        ],
+        "NumCharges": {
+          "Base": 4,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "LinearProjectile": {
+                  "SpeedInCentigridsPerSec": 1,
+                  "MaxTravelDistanceXInCentigrids": 1,
+                  "SpawnOffsetInCentigrids": {
+                    "Y": 19999
+                  },
+                  "PassThroughTargets": {
+                    "ScaledValue": {}
+                  },
+                  "AdditionalPassThroughTargets": {
+                    "ScaledValue": {}
+                  },
+                  "HorizontalOffset": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "VerticalOffset": {
+                    "Min": {
+                      "ScaledValue": {}
+                    },
+                    "Max": {
+                      "ScaledValue": {}
+                    }
+                  },
+                  "OrientTowardsTarget": true,
+                  "UseConsumedProjectile": true
+                }
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Destroy": {
+                          "ShouldGenerateScore": true
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    }
+  ]
+}

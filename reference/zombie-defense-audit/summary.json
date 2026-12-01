@@ -1,0 +1,5177 @@
+{
+  "zombieUnitCount": 132,
+  "almanacCount": 57,
+  "almanacAliases": [
+    "acrobatimp",
+    "backupdancer",
+    "balloonatic",
+    "balloonzombie",
+    "batterzombie",
+    "beachbrowncoat",
+    "beachbuckethead",
+    "beachconehead",
+    "bowlingzombie",
+    "browncoat",
+    "buckethead",
+    "buzzboxspawner",
+    "canoezombie",
+    "chickenwrangler",
+    "conehead",
+    "counterpunch",
+    "deadlift",
+    "digger",
+    "disco",
+    "duckytubebuckethead",
+    "duckytubeconehead",
+    "duckytubezombie",
+    "esgargot",
+    "flag",
+    "gargantuar",
+    "goalie",
+    "hiker",
+    "hikerbuckethead",
+    "hikerconehead",
+    "imp",
+    "landscaper",
+    "lifeguardgarg",
+    "lineswinger",
+    "lineswingerbuckethead",
+    "lineswingerconehead",
+    "lumberjack",
+    "magmazombie",
+    "nachonautimp",
+    "parasolzombie",
+    "pigeon",
+    "pigeonfeeder",
+    "polevaulter",
+    "screendoorzombie",
+    "shocktopus",
+    "slippingimp",
+    "stealthimp",
+    "trouthouse",
+    "volcanobrowncoat",
+    "volcanobuckethead",
+    "volcanoconehead",
+    "volcanogarg",
+    "volcanologist",
+    "volleyballzombie",
+    "zombee",
+    "zombiechicken",
+    "zscoutimpflag",
+    "zscoutleader"
+  ],
+  "unmatchedAlmanacAliases": [],
+  "units": [
+    {
+      "key": "browncoat",
+      "name": "Browncoat",
+      "id": 1,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "buckethead",
+      "name": "Buckethead",
+      "id": 1004383570,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "trickspawnesgargotobstacle",
+      "name": "Trick - Spawn Esgargot Obstacle",
+      "id": 1008614764,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "volleyballzombie",
+      "name": "Volleyball Zombie",
+      "id": 1031485316,
+      "almanac": true,
+      "damageTypeId": 1346784345,
+      "damageType": "slimed",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 1,
+        "plant_acidic": 4.0,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "ObstaclePusher": {
+            "ObstacleId": 925920945,
+            "StayAttachedWhenBounced": true
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              2100706593
+            ]
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 74,
+                "name": "SlimedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "hikerbuckethead",
+      "name": "Hiker Buckethead (Campground Buckethead)",
+      "id": 1051668114,
+      "almanac": true,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "batterzombie",
+      "name": "Batter Zombie ",
+      "id": 105590079,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "balloonzombiesoaked",
+      "name": "Balloon Zombie (Soaked)",
+      "id": 106207409,
+      "almanac": false,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 22,
+                "name": "FlyingStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "hazmatzombieaoedamage",
+      "name": "Hazmat Zombie_AOE_Special",
+      "id": 1075541735,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "polevaulter",
+      "name": "Pole Vaulter",
+      "id": 1082185787,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "disco",
+      "name": "Disco Zombie",
+      "id": 110194431,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "UnitFormation": {
+            "UnitId": 1799191663,
+            "NumUnits": {
+              "Base": 4,
+              "ScaledValue": {}
+            },
+            "DistanceXFromUnitInCg": 100,
+            "DistanceZFromUnitInCg": 100,
+            "OnlySpawnFormationFromAbility": true,
+            "PreserveLinkOnMovingAbilities": true,
+            "FormationPattern": {
+              "Cross": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "impftue2c",
+      "name": "Imp (FTUE_Level2C)",
+      "id": 1127332986,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 100,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "tugboatwithoctopus",
+      "name": "Tugboat with Octopus",
+      "id": 1165498528,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "esgargot",
+      "name": "Zombomination #1: Es-Garg-ot",
+      "id": 1169201263,
+      "almanac": true,
+      "damageTypeId": 18,
+      "damageType": "dud_obstacle",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 0.5,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 0.5,
+        "plant_explosive": 3.0,
+        "plant_sonic": 0.5
+      },
+      "attributes": [
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              906630489
+            ]
+          }
+        },
+        {
+          "RandomlySelectsAbilities": {}
+        }
+      ]
+    },
+    {
+      "key": "screendoorftue",
+      "name": "Screen Door (FTUE)",
+      "id": 1172168190,
+      "almanac": false,
+      "damageTypeId": 18,
+      "damageType": "dud_obstacle",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 0.5,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 0.5,
+        "plant_explosive": 3.0,
+        "plant_sonic": 0.5
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 14,
+                "name": "StunResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 15,
+                "name": "FreezeResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 16,
+                "name": "ChillResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1073927805,
+              29,
+              2100706593,
+              481234946,
+              2082141164
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "chickenwranglerondeath",
+      "name": "Chicken Wrangler OnDeath Spawner",
+      "id": 1179457883,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "zscoutimpnet",
+      "name": "Z-Scout Imp (Net)",
+      "id": 1236438306,
+      "almanac": false,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "volcanobuckethead",
+      "name": "Volcano Buckethead",
+      "id": 1240201458,
+      "almanac": true,
+      "damageTypeId": 1485690251,
+      "damageType": "cheesed",
+      "multipliers": {
+        "plant_cold": 4.0,
+        "plant_electric": 0.5,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 75,
+                "name": "ParchedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "trickmergebreak",
+      "name": "Trick - Merge Break",
+      "id": 125105170,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "nachonautimp",
+      "name": "Nacho-Naut Imp",
+      "id": 1307275676,
+      "almanac": true,
+      "damageTypeId": 1485690251,
+      "damageType": "cheesed",
+      "multipliers": {
+        "plant_cold": 4.0,
+        "plant_electric": 0.5,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 22,
+                "name": "FlyingStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 75,
+                "name": "ParchedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "parasolafterdeath",
+      "name": "Parasol_AfterDeath_Unit ",
+      "id": 1315099740,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "screendoorftuelevel3",
+      "name": "Screen Door (FTUE_Level3)",
+      "id": 131727901,
+      "almanac": false,
+      "damageTypeId": 18,
+      "damageType": "dud_obstacle",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 0.5,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 0.5,
+        "plant_explosive": 3.0,
+        "plant_sonic": 0.5
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 14,
+                "name": "StunResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 15,
+                "name": "FreezeResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 16,
+                "name": "ChillResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1073927805,
+              29,
+              2100706593,
+              481234946,
+              2082141164
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "browncoatftue",
+      "name": "Browncoat (FTUE)",
+      "id": 1329605305,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "esgargotdeathunit",
+      "name": "Zombomination #1: Es-Garg-ot Death Unit",
+      "id": 1349721248,
+      "almanac": false,
+      "damageTypeId": 16,
+      "damageType": "zombie_rock",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "rogue_invisible_browncoat",
+      "name": "rogue_invisible_browncoat",
+      "id": 1354418796,
+      "almanac": false,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "canoe",
+      "name": "Canoe",
+      "id": 1377412033,
+      "almanac": false,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1073927805,
+              29,
+              2100706593
+            ]
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 16,
+                "name": "ChillResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 15,
+                "name": "FreezeResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 14,
+                "name": "StunResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "polevaulter_ftue",
+      "name": "Pole Vaulter  (FTUE)",
+      "id": 142597359,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "pigeonfeeder",
+      "name": "Pigeon Feeder",
+      "id": 143264755,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "browncoatspeed",
+      "name": "Browncoat (Es-Garg-ot Speed)",
+      "id": 1452574796,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "esgargotftuea",
+      "name": "Zombomination #1: Es-Garg-ot (FTUEA)",
+      "id": 1466132241,
+      "almanac": false,
+      "damageTypeId": 18,
+      "damageType": "dud_obstacle",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 0.5,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 0.5,
+        "plant_explosive": 3.0,
+        "plant_sonic": 0.5
+      },
+      "attributes": [
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              906630489
+            ]
+          }
+        },
+        {
+          "RandomlySelectsAbilities": {}
+        }
+      ]
+    },
+    {
+      "key": "slippingimp",
+      "name": "Slipping Imp",
+      "id": 1471718644,
+      "almanac": true,
+      "damageTypeId": 1346784345,
+      "damageType": "slimed",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 1,
+        "plant_acidic": 4.0,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 1000,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 74,
+                "name": "SlimedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "volcanogarg",
+      "name": "Volcano Garg (Fon-Doom)",
+      "id": 1476941278,
+      "almanac": true,
+      "damageTypeId": 1485690251,
+      "damageType": "cheesed",
+      "multipliers": {
+        "plant_cold": 4.0,
+        "plant_electric": 0.5,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 75,
+                "name": "ParchedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "trouthousetoilet",
+      "name": "Zombomination #4: Trouthouse Toilet",
+      "id": 1499553753,
+      "almanac": false,
+      "damageTypeId": 18,
+      "damageType": "dud_obstacle",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 0.5,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 0.5,
+        "plant_explosive": 3.0,
+        "plant_sonic": 0.5
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 19,
+                "name": "StatusEffectResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 41,
+                "name": "KinematicMovementImmunityStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1073927805
+            ]
+          }
+        },
+        {
+          "ChangeCellTags": {
+            "AddTags": [
+              1967187366
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gargantuar",
+      "name": "Gargantuar",
+      "id": 151095863,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "trickspawnlawnrolla",
+      "name": "Trick - Spawn Lawn Roll A",
+      "id": 1523219925,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "zscoutimpflag2",
+      "name": "Z-Scout Imp #2",
+      "id": 1538739632,
+      "almanac": false,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 100,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "UnitFormation": {
+            "UnitId": 620390511,
+            "NumUnits": {
+              "Base": 5,
+              "ScaledValue": {}
+            },
+            "DistanceXFromUnitInCg": 75,
+            "FormationUnitsShouldGenerateScore": true,
+            "FormationPattern": {
+              "Horizontal": {}
+            },
+            "SyncForcedMovementOnFollowers": true
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "lineswinger",
+      "name": "Swinging Browncoat",
+      "id": 1547942212,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              2104739275
+            ]
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "lightningstrikeunit",
+      "name": "Lightning Strike New Unit",
+      "id": 1562304330,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547,
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "hiker",
+      "name": "Hiker (Campground Browncoat)",
+      "id": 1587925375,
+      "almanac": true,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "conehead",
+      "name": "Conehead",
+      "id": 1642571084,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "slimedgooobstacle",
+      "name": "Slimed Goo",
+      "id": 1665471142,
+      "almanac": false,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 14,
+                "name": "StunResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 15,
+                "name": "FreezeResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 16,
+                "name": "ChillResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1073927805,
+              29
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "hikerconehead",
+      "name": "Hiker Conehead (Campground Conehead)",
+      "id": 1672422021,
+      "almanac": true,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "shocktopus",
+      "name": "Zombomination #3: Shocktopus",
+      "id": 171409088,
+      "almanac": true,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              0
+            ]
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 15,
+                "name": "FreezeResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 16,
+                "name": "ChillResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "buzzboxspawner",
+      "name": "Zombomination #2: Buzz Box Spawner",
+      "id": 1721919506,
+      "almanac": true,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "zscoutimpflag3",
+      "name": "Z-Scout Imp #3",
+      "id": 175666242,
+      "almanac": false,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 100,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "UnitFormation": {
+            "UnitId": 620390511,
+            "NumUnits": {
+              "Base": 6,
+              "ScaledValue": {}
+            },
+            "DistanceXFromUnitInCg": 75,
+            "FormationUnitsShouldGenerateScore": true,
+            "FormationPattern": {
+              "Horizontal": {}
+            },
+            "SyncForcedMovementOnFollowers": true
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "slimedrum",
+      "name": "Slime Drum",
+      "id": 1765926843,
+      "almanac": false,
+      "damageTypeId": 1346784345,
+      "damageType": "slimed",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 1,
+        "plant_acidic": 4.0,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "backupdancer",
+      "name": "Backup Dancer",
+      "id": 1799191663,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 1000,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "canoezombie",
+      "name": "Canoe Zombie",
+      "id": 180400005,
+      "almanac": true,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "ObstaclePusher": {
+            "ObstacleId": 1377412033,
+            "DistanceXFromUnitInCg": 20,
+            "StayAttachedWhenBounced": true
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1686077238,
+              906630489,
+              15
+            ]
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "impftue2",
+      "name": "Imp (FTUE_Level2)",
+      "id": 1808616454,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 100,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "tricktutorialtagzombies",
+      "name": "Trick - Tutorial Tag Zombies",
+      "id": 1845854940,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "balloonatic",
+      "name": "Balloonatic",
+      "id": 1857597809,
+      "almanac": true,
+      "damageTypeId": 1485690251,
+      "damageType": "cheesed",
+      "multipliers": {
+        "plant_cold": 4.0,
+        "plant_electric": 0.5,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 22,
+                "name": "FlyingStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 75,
+                "name": "ParchedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "parasol",
+      "name": "Parasol",
+      "id": 1867160660,
+      "almanac": false,
+      "damageTypeId": 18,
+      "damageType": "dud_obstacle",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 0.5,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 0.5,
+        "plant_explosive": 3.0,
+        "plant_sonic": 0.5
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 14,
+                "name": "StunResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 15,
+                "name": "FreezeResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 16,
+                "name": "ChillResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1686077238,
+              906630489
+            ]
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              2100706593
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "balloonzombieftuec_tutorial",
+      "name": "Balloon Zombie (FTUEC_Tutorial)",
+      "id": 1872840248,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 22,
+                "name": "FlyingStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "cheesecooled",
+      "name": "Cheese (Cooled)",
+      "id": 1896380617,
+      "almanac": false,
+      "damageTypeId": 4,
+      "damageType": "cold",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 19,
+                "name": "StatusEffectResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 41,
+                "name": "KinematicMovementImmunityStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1073927805
+            ]
+          }
+        },
+        {
+          "ChangeCellTags": {
+            "AddTags": [
+              1967187366
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "digger",
+      "name": "Digger Zombie ",
+      "id": 1986437353,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1257970868,
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "imp",
+      "name": "Imp",
+      "id": 2009201310,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 100,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "zombiechicken",
+      "name": "Zombie Chicken",
+      "id": 2009201331,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "chickenwrangler",
+      "name": "Chicken Wrangler",
+      "id": 2009201332,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "balloonzombie",
+      "name": "Balloon Zombie",
+      "id": 2009201351,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 22,
+                "name": "FlyingStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "goalie",
+      "name": "Goalie Zombie",
+      "id": 2009201359,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "parasolzombie",
+      "name": "Parasol Zombie",
+      "id": 2009201360,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "ObstaclePusher": {
+            "ObstacleId": 1867160660,
+            "StayAttachedWhenBounced": true
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              2100706593
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "stealthimp",
+      "name": "Stealth Imp",
+      "id": 2009201361,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gravestone",
+      "name": "Gravestone",
+      "id": 2009201377,
+      "almanac": false,
+      "damageTypeId": 18,
+      "damageType": "dud_obstacle",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 0.5,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 0.5,
+        "plant_explosive": 3.0,
+        "plant_sonic": 0.5
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 19,
+                "name": "StatusEffectResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 41,
+                "name": "KinematicMovementImmunityStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1073927805
+            ]
+          }
+        },
+        {
+          "ChangeCellTags": {
+            "AddTags": [
+              1967187366
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "deadlift",
+      "name": "Deadlift Zombie",
+      "id": 2009201394,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "targetdummy",
+      "name": "TargetDummy",
+      "id": 2009201464,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              30
+            ]
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              29,
+              1073927805
+            ]
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 19,
+                "name": "StatusEffectResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "trickwatersurge",
+      "name": "Trick - Water Surge",
+      "id": 2009201540,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        },
+        {}
+      ]
+    },
+    {
+      "key": "tricklightningstorma",
+      "name": "Trick - Lightning Storm A (Old)",
+      "id": 2009201545,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "tricklightningstormb",
+      "name": "Trick - Lightning Storm B (Old)",
+      "id": 2009201550,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "tricklightningstormc",
+      "name": "Trick - Lightning Storm C (Old)",
+      "id": 2009201551,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "tricklightningstormab",
+      "name": "Trick - Lightning Storm AB (Old)",
+      "id": 2009201552,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "tricklightningstormac",
+      "name": "Trick - Lightning Storm AC (Old)",
+      "id": 2009201553,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "tricklightningstormbc",
+      "name": "Trick - Lightning Storm BC (Old)",
+      "id": 2009201554,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "tricklightningstormall",
+      "name": "Trick - Lightning Storm",
+      "id": 2009201555,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "duckytubezombie",
+      "name": "Ducky Tube Zombie",
+      "id": 2009201560,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "duckytubeconehead",
+      "name": "Ducky Tube Conehead",
+      "id": 2009201561,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "duckytubebuckethead",
+      "name": "Ducky Tube Buckethead",
+      "id": 2009201562,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "acrobatimp",
+      "name": "Acrobat Imp",
+      "id": 2009201568,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "bowlingzombie",
+      "name": "Bowling Zombie",
+      "id": 2009201569,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "volcanicblastright",
+      "name": "Trick - Volcanic Blast (Right)",
+      "id": 2009201571,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "landscaper",
+      "name": "Landscaper Zombie",
+      "id": 2052927028,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              906630489
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "lumberjack",
+      "name": "LumberJack Zombie",
+      "id": 2058277093,
+      "almanac": true,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "cheesypool",
+      "name": "Cheesy_Pool",
+      "id": 2069876574,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Lifespan": {
+            "TimeInMs": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "Lifespan"
+                }
+              }
+            }
+          }
+        },
+        {
+          "ChangeCellTags": {
+            "AddTags": [
+              2135224659
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "screendoorzombieftuelevel3",
+      "name": "Screen Door Zombie (FTUE_Level3)",
+      "id": 2100764316,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "ObstaclePusher": {
+            "ObstacleId": 131727901,
+            "DistanceXFromUnitInCg": 20,
+            "StayAttachedWhenBounced": true
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1686077238
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "slimetile",
+      "name": "Slime Tile",
+      "id": 2103018257,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Lifespan": {
+            "TimeInMs": {
+              "Base": 20000,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 500,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              906630489
+            ]
+          }
+        },
+        {
+          "ChangeCellTags": {
+            "AddTags": [
+              486904071
+            ]
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "esgargotobstacle",
+      "name": "Zombomination #1: Es-Garg-ot (Obstacle)",
+      "id": 2127752864,
+      "almanac": false,
+      "damageTypeId": 18,
+      "damageType": "dud_obstacle",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 0.5,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 0.5,
+        "plant_explosive": 3.0,
+        "plant_sonic": 0.5
+      },
+      "attributes": [
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              906630489
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "balloonaticbomb",
+      "name": "Balloonatic Bomb",
+      "id": 214520067,
+      "almanac": false,
+      "damageTypeId": 1485690251,
+      "damageType": "cheesed",
+      "multipliers": {
+        "plant_cold": 4.0,
+        "plant_electric": 0.5,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "pigeon",
+      "name": "Zombie Pigeon",
+      "id": 219633407,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 4000,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "AfterSpawnTargetableDelay": {
+            "TimeInMs": {
+              "Base": 4000,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 22,
+                "name": "FlyingStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "flagftue",
+      "name": "Flag Zombie (FTUE)",
+      "id": 243344794,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "gravestone_rogue_necro",
+      "name": "rogue_necro_gravestone",
+      "id": 286822392,
+      "almanac": false,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 19,
+                "name": "StatusEffectResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 41,
+                "name": "KinematicMovementImmunityStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1073927805
+            ]
+          }
+        },
+        {
+          "ChangeCellTags": {
+            "AddTags": [
+              1967187366
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "beachflag",
+      "name": "Beach Flag Zombie",
+      "id": 310514151,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "impftue",
+      "name": "Imp (FTUE)",
+      "id": 322096544,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 100,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "coneheadftue",
+      "name": "Conehead (FTUE)",
+      "id": 348752071,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "RuntimeStat": {
+                  "Stat": {
+                    "number": 70,
+                    "name": "ArmorValueStat"
+                  }
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "RuntimeStat": {
+                  "Stat": {
+                    "number": 71,
+                    "name": "ArmorStacksStat"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "screendoorzombie",
+      "name": "Screen Door Zombie",
+      "id": 381611715,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "ObstaclePusher": {
+            "ObstacleId": 762805918,
+            "DistanceXFromUnitInCg": 20,
+            "StayAttachedWhenBounced": true
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1686077238
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "volleyballdeflector",
+      "name": "VolleyballZombie_Deflector",
+      "id": 40098968,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Lifespan": {
+            "TimeInMs": {
+              "Base": 1000,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "AfterSpawnTargetableDelay": {
+            "TimeInMs": {
+              "Base": 5000,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "lifeguardgarg",
+      "name": "Lifeguard Garg",
+      "id": 412675226,
+      "almanac": true,
+      "damageTypeId": 1346784345,
+      "damageType": "slimed",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 1,
+        "plant_acidic": 4.0,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 74,
+                "name": "SlimedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "lineswingerbuckethead",
+      "name": "Swinging Buckethead",
+      "id": 419276629,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              2104739275
+            ]
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "volcanobrowncoat",
+      "name": "Volcano Browncoat",
+      "id": 438982695,
+      "almanac": true,
+      "damageTypeId": 1485690251,
+      "damageType": "cheesed",
+      "multipliers": {
+        "plant_cold": 4.0,
+        "plant_electric": 0.5,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 75,
+                "name": "ParchedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "counterpunch",
+      "name": "Counter-Punch Zombie",
+      "id": 454564648,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "ObstaclePusher": {
+            "ObstacleId": 807921961,
+            "StayAttachedWhenBounced": true
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              15
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "esgargotftuec",
+      "name": "Zombomination #1: Es-Garg-ot (FTUEC)",
+      "id": 46328964,
+      "almanac": false,
+      "damageTypeId": 18,
+      "damageType": "dud_obstacle",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 0.5,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 0.5,
+        "plant_explosive": 3.0,
+        "plant_sonic": 0.5
+      },
+      "attributes": [
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              906630489
+            ]
+          }
+        },
+        {
+          "RandomlySelectsAbilities": {}
+        }
+      ]
+    },
+    {
+      "key": "rogue_lightningstrikeunit",
+      "name": "rogue_lightningstrike_unit",
+      "id": 465623827,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547,
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "electriciantrap",
+      "name": "Electrician Zombie Trap",
+      "id": 490070877,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 500,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "beachconehead",
+      "name": "Beach Conehead",
+      "id": 490925217,
+      "almanac": true,
+      "damageTypeId": 1346784345,
+      "damageType": "slimed",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 1,
+        "plant_acidic": 4.0,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 74,
+                "name": "SlimedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "lineswingerconehead",
+      "name": "Swinging Conehead",
+      "id": 494521323,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              2104739275
+            ]
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "gargantuarftue",
+      "name": "Gargantuar (FTUE)",
+      "id": 512111005,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "esgargotftue",
+      "name": "Zombomination #1: Es-Garg-ot (FTUE)",
+      "id": 529047471,
+      "almanac": false,
+      "damageTypeId": 18,
+      "damageType": "dud_obstacle",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 0.5,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 0.5,
+        "plant_explosive": 3.0,
+        "plant_sonic": 0.5
+      },
+      "attributes": [
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              906630489
+            ]
+          }
+        },
+        {
+          "RandomlySelectsAbilities": {}
+        }
+      ]
+    },
+    {
+      "key": "beachbrowncoat",
+      "name": "Beach Browncoat",
+      "id": 538677029,
+      "almanac": true,
+      "damageTypeId": 1346784345,
+      "damageType": "slimed",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 1,
+        "plant_acidic": 4.0,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 74,
+                "name": "SlimedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "shocktopusinkexplosion",
+      "name": "Zombie_Shocktopus_InkExplosion",
+      "id": 550844538,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1312202658
+            ]
+          }
+        },
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 100,
+              "ScaledValue": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "trouthouse",
+      "name": "Zombomination #4: Trouthouse",
+      "id": 580626606,
+      "almanac": true,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "UniqueOnBoard": {}
+        },
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 15,
+                "name": "FreezeResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 16,
+                "name": "ChillResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "magmazombiefrozen",
+      "name": "Magma Zombie Frozen (CS)",
+      "id": 615725377,
+      "almanac": false,
+      "damageTypeId": 1485690251,
+      "damageType": "cheesed",
+      "multipliers": {
+        "plant_cold": 4.0,
+        "plant_electric": 0.5,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "zscoutimptrumpet",
+      "name": "Z-Scout Imp (Follower)",
+      "id": 620390511,
+      "almanac": false,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "screendoorzombieftue",
+      "name": "Screen Door Zombie (FTUE)",
+      "id": 63287845,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "ObstaclePusher": {
+            "ObstacleId": 1172168190,
+            "DistanceXFromUnitInCg": 20,
+            "StayAttachedWhenBounced": true
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1686077238
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "volcanologist",
+      "name": "Volcanologist Zombie",
+      "id": 638843130,
+      "almanac": true,
+      "damageTypeId": 1485690251,
+      "damageType": "cheesed",
+      "multipliers": {
+        "plant_cold": 4.0,
+        "plant_electric": 0.5,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1257970868,
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "zscoutimpflag",
+      "name": "Z-Scout Imp",
+      "id": 673589420,
+      "almanac": true,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 100,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "UnitFormation": {
+            "UnitId": 620390511,
+            "NumUnits": {
+              "Base": 4,
+              "ScaledValue": {}
+            },
+            "DistanceXFromUnitInCg": 75,
+            "FormationUnitsShouldGenerateScore": true,
+            "FormationPattern": {
+              "Horizontal": {}
+            },
+            "SyncForcedMovementOnFollowers": true
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "bucketheadftue",
+      "name": "Buckethead (FTUE)",
+      "id": 688727405,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "RuntimeStat": {
+                  "Stat": {
+                    "number": 70,
+                    "name": "ArmorValueStat"
+                  }
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "RuntimeStat": {
+                  "Stat": {
+                    "number": 71,
+                    "name": "ArmorStacksStat"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "zscoutleader",
+      "name": "Z-Scout Leader (Camp Gargantuar)",
+      "id": 72612994,
+      "almanac": true,
+      "damageTypeId": 524664841,
+      "damageType": "soaked",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 4.0,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "balloonzombieftuec",
+      "name": "Balloon Zombie (FTUEC)",
+      "id": 729757997,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 22,
+                "name": "FlyingStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "cheese",
+      "name": "Cheese",
+      "id": 735725220,
+      "almanac": false,
+      "damageTypeId": 1485690251,
+      "damageType": "cheesed",
+      "multipliers": {
+        "plant_cold": 4.0,
+        "plant_electric": 0.5,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 19,
+                "name": "StatusEffectResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 41,
+                "name": "KinematicMovementImmunityStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1073927805
+            ]
+          }
+        },
+        {
+          "ChangeCellTags": {
+            "AddTags": [
+              1967187366
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "screendoor",
+      "name": "Screen Door",
+      "id": 762805918,
+      "almanac": false,
+      "damageTypeId": 18,
+      "damageType": "dud_obstacle",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 0.5,
+        "plant_acidic": 0.5,
+        "plant_fire": 1,
+        "plant_neutral": 0.5,
+        "plant_explosive": 3.0,
+        "plant_sonic": 0.5
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 14,
+                "name": "StunResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 15,
+                "name": "FreezeResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 16,
+                "name": "ChillResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1073927805,
+              29,
+              2100706593,
+              481234946,
+              2082141164
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "slimetile_ftue",
+      "name": "Slime Tile (FTUE)",
+      "id": 764733924,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Lifespan": {
+            "TimeInMs": {
+              "Base": 20000,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 500,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              906630489
+            ]
+          }
+        },
+        {
+          "ChangeCellTags": {
+            "AddTags": [
+              486904071
+            ]
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "counterpunchobstacle",
+      "name": "Counter-Punch_MeleeObstacle",
+      "id": 807921961,
+      "almanac": false,
+      "damageTypeId": 4,
+      "damageType": "cold",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 15,
+                "name": "FreezeResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 16,
+                "name": "ChillResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 14,
+                "name": "StunResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 24,
+                "name": "FlatDamageResistance"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              15
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "flag",
+      "name": "Flag Zombie",
+      "id": 847079624,
+      "almanac": true,
+      "damageTypeId": 1690919164,
+      "damageType": "dry",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "zombee",
+      "name": "BuzzBox: ZomBee",
+      "id": 869414082,
+      "almanac": true,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 2000,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              906630489
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "beachbuckethead",
+      "name": "Beach Buckethead",
+      "id": 880847456,
+      "almanac": true,
+      "damageTypeId": 1346784345,
+      "damageType": "slimed",
+      "multipliers": {
+        "plant_cold": 0.5,
+        "plant_electric": 1,
+        "plant_acidic": 4.0,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 74,
+                "name": "SlimedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "buzzbox",
+      "name": "Zombomination #2: Buzz Box",
+      "id": 881915032,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              906630489
+            ]
+          }
+        },
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 1000,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 15,
+                "name": "FreezeResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 16,
+                "name": "ChillResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "bowlingzombie_ftue",
+      "name": "Bowling Zombie (FTUEC)",
+      "id": 898452512,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": []
+    },
+    {
+      "key": "acidrain",
+      "name": "Acid Rain",
+      "id": 900821684,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1312202658
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "magmazombie",
+      "name": "Magma Zombie",
+      "id": 906308000,
+      "almanac": true,
+      "damageTypeId": 1485690251,
+      "damageType": "cheesed",
+      "multipliers": {
+        "plant_cold": 4.0,
+        "plant_electric": 0.5,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 75,
+                "name": "ParchedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "volcanoconehead",
+      "name": "Volcano Conehead",
+      "id": 923968627,
+      "almanac": true,
+      "damageTypeId": 1485690251,
+      "damageType": "cheesed",
+      "multipliers": {
+        "plant_cold": 4.0,
+        "plant_electric": 0.5,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "Armor": {
+            "ArmorValue": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorValue"
+                }
+              }
+            },
+            "NumStacks": {
+              "IsScaled": true,
+              "ScaledValue": {
+                "BaseStat": {
+                  "ValueKey": "ArmorStacks"
+                }
+              }
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 75,
+                "name": "ParchedStat"
+              },
+              "Value": {
+                "Base": 1,
+                "ScaledValue": {}
+              },
+              "ReplaceSelf": true
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        }
+      ]
+    },
+    {
+      "key": "volcanicblastmid",
+      "name": "Trick - Volcanic Blast (Mid)",
+      "id": 925854950,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "volleyballparasol",
+      "name": "Volleyball_UpperImp",
+      "id": 925920945,
+      "almanac": false,
+      "damageTypeId": 4,
+      "damageType": "cold",
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 25,
+                "name": "PercentDamageResistance"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              },
+              "StackId": 925920945
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 15,
+                "name": "FreezeResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 16,
+                "name": "ChillResistanceStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 76,
+                "name": "WetStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 80,
+                "name": "FrostedStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 75,
+                "name": "ParchedStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "InitialStatModifiers": {
+            "Data": {
+              "Stat": {
+                "number": 74,
+                "name": "SlimedStat"
+              },
+              "Value": {
+                "Base": 100,
+                "ScaledValue": {}
+              }
+            },
+            "Duration": {
+              "Permanent": {}
+            }
+          }
+        },
+        {
+          "TargetingImmunity": {
+            "Tags": [
+              1073927805,
+              29,
+              1686077238
+            ]
+          }
+        },
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              2100706593
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "volcanicblastfull",
+      "name": "Trick - Volcanic Blast (Full)",
+      "id": 97293364,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "key": "impboyscoutdev",
+      "name": "Imp (Boyscout Dev)",
+      "id": 97394054,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "AfterSpawnActionDelay": {
+            "TimeInMs": {
+              "Base": 100,
+              "ScaledValue": {}
+            }
+          }
+        },
+        {
+          "UnitFormation": {
+            "UnitId": 2009201310,
+            "NumUnits": {
+              "Base": 6,
+              "ScaledValue": {}
+            },
+            "DistanceXFromUnitInCg": 100,
+            "FollowersCannotAttack": true,
+            "FormationPattern": {
+              "Horizontal": {
+                "HasCustomEndUnit": true,
+                "EndUnitId": 1
+              }
+            },
+            "SyncForcedMovementOnFollowers": true
+          }
+        }
+      ]
+    },
+    {
+      "key": "volcanicblastleft",
+      "name": "Trick - Volcanic Blast (Left)",
+      "id": 974079298,
+      "almanac": false,
+      "damageTypeId": null,
+      "damageType": null,
+      "multipliers": {
+        "plant_cold": 1,
+        "plant_electric": 1,
+        "plant_acidic": 1,
+        "plant_fire": 1,
+        "plant_neutral": 1,
+        "plant_explosive": 1,
+        "plant_sonic": 1
+      },
+      "attributes": [
+        {
+          "TargetingRequirement": {
+            "Tags": [
+              1969569547
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Multipliers are derived from explicit damage type configuration; missing matchups default to 1 provisionally. Runtime rounding unverified. Almanac entries may use spawner aliases; availability is not inferred from unit presence."
+  ]
+}

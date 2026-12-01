@@ -1,0 +1,67 @@
+{
+  "key": "magmazombiefrozen",
+  "name": "Magma Zombie Frozen (CS)",
+  "id": 615725377,
+  "almanac": false,
+  "damageTypeId": 1485690251,
+  "damageType": "cheesed",
+  "multipliers": {
+    "plant_cold": 4.0,
+    "plant_electric": 0.5,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "Armor": {
+        "ArmorValue": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "ArmorValue"
+            }
+          }
+        },
+        "NumStacks": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "ArmorStacks"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "tags": [
+    1179927439
+  ],
+  "stats": {
+    "Health": {
+      "Values": [
+        3792
+      ]
+    },
+    "Armor": {
+      "Values": [
+        7584
+      ]
+    },
+    "ArmorValue": {
+      "Values": [
+        3792
+      ]
+    },
+    "ArmorStacks": {
+      "Values": [
+        1
+      ]
+    }
+  },
+  "abilityIds": [],
+  "abilityNames": [],
+  "abilities": []
+}

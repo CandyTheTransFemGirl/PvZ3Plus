@@ -1,0 +1,290 @@
+{
+  "key": "cheesypool",
+  "name": "Cheesy_Pool",
+  "id": 2069876574,
+  "almanac": false,
+  "damageTypeId": null,
+  "damageType": null,
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "Lifespan": {
+        "TimeInMs": {
+          "IsScaled": true,
+          "ScaledValue": {
+            "BaseStat": {
+              "ValueKey": "Lifespan"
+            }
+          }
+        }
+      }
+    },
+    {
+      "ChangeCellTags": {
+        "AddTags": [
+          2135224659
+        ]
+      }
+    }
+  ],
+  "tags": [
+    1371094655
+  ],
+  "stats": {
+    "Health": {
+      "Values": [
+        999999
+      ]
+    },
+    "ArmorValue": {
+      "Values": [
+        0
+      ]
+    }
+  },
+  "abilityIds": [
+    81462337,
+    1658064142
+  ],
+  "abilityNames": [
+    "Obstacle_CheesyPool_OnDeath ",
+    "Obstacle_Cheesy_Pool_Primary"
+  ],
+  "abilities": [
+    {
+      "Id": 81462337,
+      "Name": "Obstacle_CheesyPool_OnDeath ",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 8,
+          "name": "BoardLocation"
+        },
+        "MaxTargets": 1,
+        "TargetCriteria": [
+          {
+            "Tags": {
+              "Tags": [
+                280889318
+              ],
+              "MustHaveTags": true
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "BoardLocation": {
+            "TargetPatternId": 1
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2069876574,
+      "TriggerData": {
+        "Trigger": {
+          "number": 5,
+          "name": "OnDeath"
+        },
+        "TriggerConstraints": [
+          {
+            "SelfDied": {}
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "IsImmuneToEnemiesWhileActive": true,
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "RemoveTag": {
+                          "Tag": 280889318
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1658064142,
+      "Name": "Obstacle_Cheesy_Pool_Primary",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 5,
+          "name": "Plants"
+        },
+        "MaxTargets": 9999,
+        "TargetingStrategy": {
+          "TargetPattern": {
+            "TargetPatternId": 1
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {
+              "BaseStat": {
+                "ValueKey": "AttackSpeed"
+              }
+            }
+          },
+          "Max": {
+            "ScaledValue": {
+              "BaseStat": {
+                "ValueKey": "AttackSpeed"
+              }
+            }
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2069876574,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed",
+                      "ScaledBy": {
+                        "number": 1,
+                        "name": "UnitLevel"
+                      }
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "IsScaled": true,
+                            "ScaledValue": {
+                              "BaseStat": {
+                                "ValueKey": "Damage",
+                                "ScaledBy": {
+                                  "number": 1,
+                                  "name": "UnitLevel"
+                                }
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

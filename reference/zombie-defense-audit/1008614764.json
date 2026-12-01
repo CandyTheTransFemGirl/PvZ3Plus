@@ -1,0 +1,229 @@
+{
+  "key": "trickspawnesgargotobstacle",
+  "name": "Trick - Spawn Esgargot Obstacle",
+  "id": 1008614764,
+  "almanac": false,
+  "damageTypeId": null,
+  "damageType": null,
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1969569547
+        ]
+      }
+    }
+  ],
+  "tags": [],
+  "stats": {
+    "Health": {
+      "Values": [
+        100
+      ]
+    }
+  },
+  "abilityIds": [
+    1719915846
+  ],
+  "abilityNames": [
+    "Trick_SpawnObstacleEsgargot"
+  ],
+  "abilities": [
+    {
+      "Id": 1719915846,
+      "Name": "Trick_SpawnObstacleEsgargot",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 6,
+          "name": "Zombies"
+        },
+        "MaxTargets": 999,
+        "Priority": {
+          "number": 5,
+          "name": "TargetPrioritizeAny"
+        },
+        "TargetCriteria": [
+          {
+            "NotSelf": {}
+          }
+        ],
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "Base": 3,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 5,
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1523219925,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "Not": {
+              "Constraint": {
+                "MinTargets": {
+                  "MinTargets": {
+                    "Base": 2,
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2127752864,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "Base": 300,
+                            "ScaledValue": {}
+                          },
+                          "CopyOrientationOfTarget": true
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 8,
+                  "name": "BoardLocation"
+                },
+                "MaxTargets": 1,
+                "TargetingStrategy": {
+                  "BoardLocation": {
+                    "TargetPatternId": 1,
+                    "FallbackBehaviour": {
+                      "number": 1,
+                      "name": "FallbackPickFromTargetArea"
+                    },
+                    "ShiftOutOfRowBoundsLocatonsIn": true,
+                    "ShiftOutOfColumnBoundsLocationsIn": true
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 60000,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "Base": 60000,
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "DestroySelf": {}
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

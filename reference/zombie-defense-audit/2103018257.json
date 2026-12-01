@@ -1,0 +1,680 @@
+{
+  "key": "slimetile",
+  "name": "Slime Tile",
+  "id": 2103018257,
+  "almanac": false,
+  "damageTypeId": null,
+  "damageType": null,
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [
+    {
+      "Lifespan": {
+        "TimeInMs": {
+          "Base": 20000,
+          "ScaledValue": {}
+        }
+      }
+    },
+    {
+      "AfterSpawnActionDelay": {
+        "TimeInMs": {
+          "Base": 500,
+          "ScaledValue": {}
+        }
+      }
+    },
+    {
+      "TargetingImmunity": {
+        "Tags": [
+          906630489
+        ]
+      }
+    },
+    {
+      "ChangeCellTags": {
+        "AddTags": [
+          486904071
+        ]
+      }
+    },
+    {
+      "TargetingRequirement": {
+        "Tags": [
+          1312202658
+        ]
+      }
+    }
+  ],
+  "tags": [
+    486904071,
+    2074622736
+  ],
+  "stats": {
+    "Health": {
+      "Values": [
+        999999
+      ]
+    },
+    "Armor": {
+      "Values": [
+        0
+      ]
+    },
+    "ArmorValue": {
+      "Values": [
+        0
+      ]
+    }
+  },
+  "abilityIds": [
+    35733857,
+    1198062465,
+    1336950227,
+    1542178263,
+    1868597187
+  ],
+  "abilityNames": [
+    "Obstacle_SlimeTile_SpeedEsGargot",
+    "Obstacle_SlimeTile_DestroyPuddle",
+    "Obstacle_SlimeTile_AttackPlant",
+    "Obstacle_SlimeTile_OnDeath",
+    "Obstacle_SlimeTile_SlowZombies"
+  ],
+  "abilities": [
+    {
+      "Id": 35733857,
+      "Name": "Obstacle_SlimeTile_SpeedEsGargot",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 6,
+          "name": "Zombies"
+        },
+        "MaxTargets": 1,
+        "TargetCriteria": [
+          {
+            "AnyOf": {
+              "Criteria": [
+                {
+                  "SpecificUnit": {
+                    "UnitId": 1169201263
+                  }
+                },
+                {
+                  "SpecificUnit": {
+                    "UnitId": 529047471
+                  }
+                },
+                {
+                  "SpecificUnit": {
+                    "UnitId": 46328964
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "BackwardDistanceInCentrids": -50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "Base": 50,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 50,
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2103018257,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "RestoreCharges": {
+                          "AbilityId": 475191560,
+                          "HasOverrideChargeAmount": true,
+                          "OverrideChargeAmount": {
+                            "Base": 1,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1198062465,
+      "Name": "Obstacle_SlimeTile_DestroyPuddle",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 10,
+          "name": "FactionlessUnits"
+        },
+        "MaxTargets": 1,
+        "TargetCriteria": [
+          {
+            "SpecificUnit": {
+              "UnitId": 2009201542
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "TargetPattern": {
+            "TargetPatternId": 1
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2103018257,
+      "TriggerData": {
+        "Trigger": {
+          "number": 1,
+          "name": "OnActivate"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Destroy": {
+                          "ShouldGenerateScore": true,
+                          "DeathPresentationTag": "Default"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1336950227,
+      "Name": "Obstacle_SlimeTile_AttackPlant",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 5,
+          "name": "Plants"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "TargetPattern": {
+            "TargetPatternId": 1
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "Tags": [
+          5,
+          1467741446
+        ]
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2103018257,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DeathPresentationTag": "Default",
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1542178263,
+      "Name": "Obstacle_SlimeTile_OnDeath",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 8,
+          "name": "BoardLocation"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "BoardLocation": {
+            "TargetPatternId": 1
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "TriggerData": {
+        "Trigger": {
+          "number": 5,
+          "name": "OnDeath"
+        },
+        "TriggerConstraints": [
+          {
+            "SelfDied": {}
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "RemoveTag": {
+                          "Tag": 486904071
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1868597187,
+      "Name": "Obstacle_SlimeTile_SlowZombies",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 6,
+          "name": "Zombies"
+        },
+        "MaxTargets": 9999,
+        "TargetCriteria": [
+          {
+            "Tags": {
+              "Tags": [
+                1515593238
+              ]
+            }
+          },
+          {
+            "Tags": {
+              "Tags": [
+                7
+              ]
+            }
+          },
+          {
+            "Tags": {
+              "Tags": [
+                1114859139
+              ]
+            }
+          }
+        ],
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 50,
+                "BackwardDistanceInCentrids": 50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "Tags": [
+          1,
+          2100635465
+        ]
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "Base": 200,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 200,
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2103018257,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ModifyUnitStats": {
+                          "Modifiers": [
+                            {
+                              "Stat": {
+                                "number": 12,
+                                "name": "MovementSpeedRawStat"
+                              },
+                              "Value": {
+                                "Base": -50,
+                                "ScaledValue": {}
+                              }
+                            }
+                          ],
+                          "Duration": {
+                            "Timed": {
+                              "TimeInMs": {
+                                "Base": 500,
+                                "ScaledValue": {}
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    }
+  ]
+}

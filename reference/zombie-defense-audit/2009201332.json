@@ -1,0 +1,757 @@
+{
+  "key": "chickenwrangler",
+  "name": "Chicken Wrangler",
+  "id": 2009201332,
+  "almanac": true,
+  "damageTypeId": 1690919164,
+  "damageType": "dry",
+  "multipliers": {
+    "plant_cold": 1,
+    "plant_electric": 1,
+    "plant_acidic": 1,
+    "plant_fire": 1,
+    "plant_neutral": 1,
+    "plant_explosive": 1,
+    "plant_sonic": 1
+  },
+  "attributes": [],
+  "tags": [],
+  "stats": {
+    "Health": {
+      "Values": [
+        1017
+      ]
+    },
+    "Armor": {
+      "Values": [
+        0
+      ]
+    },
+    "ArmorValue": {
+      "Values": [
+        0
+      ]
+    }
+  },
+  "abilityIds": [
+    1,
+    179713720,
+    365992201,
+    948039569,
+    1735929981
+  ],
+  "abilityNames": [
+    "Zombie_Default_Attack",
+    "Zombie_ChickenWrangler_Attack",
+    "Zombie_ChickenWrangler_OnDeath",
+    "Zombie_ChickenWrangler_SpawnChickens",
+    "Zombie_ChickenWrangler_LowBounceback"
+  ],
+  "abilities": [
+    {
+      "Id": 1,
+      "Name": "Zombie_Default_Attack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 50,
+                "BackwardDistanceInCentrids": 50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 1,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 400,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 6,
+                            "name": "Bite"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 179713720,
+      "Name": "Zombie_ChickenWrangler_Attack",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 2,
+          "name": "Enemies"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "Lane": {
+            "Lanes": [
+              {
+                "ForwardDistanceInCentrids": 50,
+                "BackwardDistanceInCentrids": 50
+              }
+            ]
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2009201332,
+      "TriggerData": {
+        "Trigger": {
+          "number": 2,
+          "name": "OnAction"
+        },
+        "TriggerConstraints": [
+          {
+            "MustHaveVisibleTarget": {}
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Melee": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 600,
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "IsScaled": true,
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Attack": {
+                          "DamageOverride": {
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Impact": {
+                          "ImpactType": {
+                            "number": 6,
+                            "name": "Bite"
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Id": 365992201,
+      "Name": "Zombie_ChickenWrangler_OnDeath",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 8,
+          "name": "BoardLocation"
+        },
+        "MaxTargets": 2,
+        "TargetingStrategy": {
+          "BoardLocation": {
+            "TargetPatternId": 840457828
+          }
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2009201332,
+      "TriggerData": {
+        "Trigger": {
+          "number": 5,
+          "name": "OnDeath"
+        },
+        "TriggerConstraints": [
+          {
+            "SelfDied": {}
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2009201331,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 2,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 3,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "DelayBetweenSpawns": 75,
+                          "HasRandomSpawnOffset": true,
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "Base": 10,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 200,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "Base": 75,
+                            "ScaledValue": {}
+                          },
+                          "SpawnedUnitsGenerateNoScore": true
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2009201331,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 2,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 3,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "DelayBetweenSpawns": 75,
+                          "HasRandomSpawnOffset": true,
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "Base": 10,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 200,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "Base": 75,
+                            "ScaledValue": {}
+                          },
+                          "SpawnedUnitsGenerateNoScore": true
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 948039569,
+      "Name": "Zombie_ChickenWrangler_SpawnChickens",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2009201332,
+      "TriggerData": {
+        "Trigger": {
+          "number": 6,
+          "name": "OnTakeAnyDamage"
+        },
+        "TriggerConstraints": [
+          {
+            "HealthThreshold": {
+              "HealthPercent": {
+                "Base": 30,
+                "ScaledValue": {}
+              }
+            }
+          }
+        ],
+        "HasCharges": true,
+        "NumCharges": {
+          "Base": 1,
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "ActionDelayInMs": 200,
+                "DelayBetweenActionsInMs": 100,
+                "AdditionalActionsPerCycle": {
+                  "Base": 14,
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "Base": 850,
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "Base": 100,
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "SpawnUnits": {
+                          "UnitId": 2009201331,
+                          "NumUnits": {
+                            "Min": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 1,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "DelayBetweenSpawns": 100,
+                          "HasRandomSpawnOffset": true,
+                          "InitialRandomSpawnDelay": {
+                            "Min": {
+                              "ScaledValue": {}
+                            },
+                            "Max": {
+                              "Base": 500,
+                              "ScaledValue": {}
+                            }
+                          },
+                          "PlacementOffsetX": {
+                            "Base": 100,
+                            "ScaledValue": {}
+                          },
+                          "SpawnedUnitsGenerateNoScore": true
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "TargetDefinition": {
+                "Targeting": {
+                  "number": 8,
+                  "name": "BoardLocation"
+                },
+                "MaxTargets": 1,
+                "Priority": {
+                  "number": 5,
+                  "name": "TargetPrioritizeAny"
+                },
+                "TargetingStrategy": {
+                  "BoardLocation": {
+                    "TargetPatternId": 840457828,
+                    "ShiftOutOfRowBoundsLocatonsIn": true,
+                    "ShiftOutOfColumnBoundsLocationsIn": true
+                  }
+                },
+                "MinMaxTargets": {
+                  "Min": {
+                    "ScaledValue": {}
+                  },
+                  "Max": {
+                    "ScaledValue": {}
+                  }
+                }
+              }
+            },
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {}
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "ChangeMovementSpeed": {
+                          "SpeedXInCentigridsPerSec": {
+                            "Base": 20,
+                            "ScaledValue": {}
+                          }
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "Transform": {
+                          "TransformationId": 1,
+                          "OnlyChangeAnimationState": true
+                        }
+                      }
+                    },
+                    {
+                      "Effect": {
+                        "ChangeBehaviorState": {
+                          "BehaviorId": 1
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 50,
+            "name": "SpecialAbility"
+          }
+        }
+      ]
+    },
+    {
+      "Id": 1735929981,
+      "Name": "Zombie_ChickenWrangler_LowBounceback",
+      "TargetDefinition": {
+        "Targeting": {
+          "number": 1,
+          "name": "Self"
+        },
+        "MaxTargets": 1,
+        "IsLockedToTargets": true,
+        "TargetingStrategy": {
+          "AllUnits": {}
+        },
+        "MinMaxTargets": {
+          "Min": {
+            "ScaledValue": {}
+          },
+          "Max": {
+            "ScaledValue": {}
+          }
+        }
+      },
+      "Cooldown": {
+        "CooldownInMs": {
+          "Min": {
+            "Base": 4000,
+            "ScaledValue": {}
+          },
+          "Max": {
+            "Base": 4000,
+            "ScaledValue": {}
+          }
+        },
+        "CooldownInAbilityUses": {
+          "ScaledValue": {}
+        },
+        "ScalableInitialCooldownInMs": {
+          "ScaledValue": {}
+        }
+      },
+      "SourceUnitId": 2009201332,
+      "TriggerData": {
+        "Trigger": {
+          "number": 6,
+          "name": "OnTakeAnyDamage"
+        },
+        "TriggerConstraints": [
+          {
+            "AttackerTags": {
+              "Tags": [
+                906630489
+              ],
+              "DoesHaveTags": true
+            }
+          }
+        ],
+        "NumCharges": {
+          "ScaledValue": {}
+        }
+      },
+      "TimelineGroups": [
+        {
+          "Timelines": [
+            {
+              "ActionType": {
+                "Instant": {}
+              },
+              "ActionCycle": {
+                "AdditionalActionsPerCycle": {
+                  "ScaledValue": {}
+                },
+                "ScalableIntervalInMs": {
+                  "ScaledValue": {
+                    "BaseStat": {
+                      "ValueKey": "AttackSpeed"
+                    }
+                  }
+                },
+                "ScalableDelayBetweenActionsInMs": {
+                  "ScaledValue": {}
+                }
+              },
+              "Actions": [
+                {
+                  "Effects": [
+                    {
+                      "Effect": {
+                        "Bounce": {
+                          "DisplacementInCentigrids": {
+                            "Base": -50,
+                            "ScaledValue": {}
+                          },
+                          "TimeInMs": {
+                            "Base": 250,
+                            "ScaledValue": {}
+                          },
+                          "MaxHeightInCentigrids": 30,
+                          "DisplacementIsRelativeToOrientation": true,
+                          "CanPushNonCellOccupierOffBoard": true
+                        }
+                      }
+                    }
+                  ]
+                }
+              ],
+              "InheritTriggerTargeting": true
+            }
+          ],
+          "AnimationType": {
+            "number": 40,
+            "name": "PassiveAbility"
+          }
+        }
+      ]
+    }
+  ]
+}
