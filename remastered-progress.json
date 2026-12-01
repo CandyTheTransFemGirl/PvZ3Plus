@@ -1,12 +1,12 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 556,
-  "level": 1,
-  "stars": 3,
-  "wins": 1,
-  "losses": 0,
+  "revision": 557,
+  "level": 2,
+  "stars": 6,
+  "wins": 2,
+  "losses": 1,
   "coins": 100,
-  "wild": 5,
+  "wild": 10,
   "potion": 0,
   "wanted": null,
   "seeds": {
@@ -14,7 +14,7 @@
   },
   "records": {
     "cabbagepult": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "iceberglettuce": {
@@ -66,7 +66,7 @@
       "seen": false
     },
     "slawslinger": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "slingpea": {
@@ -139,7 +139,7 @@
     },
     "imp": {
       "owned": false,
-      "seen": false
+      "seen": true
     },
     "gargantuar": {
       "owned": false,
@@ -218,7 +218,9 @@
     "Upgraded Sunflower and Peashooter to level 2 for 600 coins and 50 Meteorite Shards.",
     "Unlocked Wall-nut using 25 Wild Seeds.",
     "T1 Adventure Tutorial: simulated victory, 3 stars, 4 zombies defeated, no plants lost. Earned 5 Wild Seeds, 25 Wall-nut seeds (duplicate), Tall-nut and Peanut. Earlier invalid attempts excluded.",
-    "Upgraded Wall-nut to level 2 for 300 coins and 25 Meteorite Shards."
+    "Upgraded Wall-nut to level 2 for 300 coins and 25 Meteorite Shards.",
+    "T2 attempt 1: simulated defeat at 98.1s, 8/9 zombies defeated.",
+    "T2 attempt 2: simulated victory at 74.25s, 3 stars, 6318 points, 9/9 zombies defeated, no plants lost. Earned 5 Wild Seeds and unlocked Cabbage-pult and Slaw Slinger."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -26375,7 +26377,9 @@
     "sunflower": 2,
     "wallnut": 2,
     "tallnut": 1,
-    "peanut": 1
+    "peanut": 1,
+    "cabbagepult": 1,
+    "slawslinger": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
