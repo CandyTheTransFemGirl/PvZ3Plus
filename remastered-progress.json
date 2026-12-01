@@ -1,12 +1,12 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 621,
+  "revision": 622,
   "level": 8,
-  "stars": 22,
+  "stars": 21,
   "wins": 8,
   "losses": 6,
   "coins": 950,
-  "wild": 10,
+  "wild": 5,
   "potion": 0,
   "wanted": null,
   "seeds": {
@@ -235,7 +235,8 @@
     "Adventure Level 6 simulated attempt: defeat at 119.1s, 8/27 scheduled zombies defeated, 315 sun left, mower used in lane 4 at 107s, lane 1 breach. Preplanted Wall-nut and Spikeweed pairs included; approximate health-based wave scheduling. No victory rewards; Level 6 remains active.",
     "Adventure Level 6 simulated retry: victory at 342.7s. All 27 scheduled zombies and 15 summoned chickens defeated; 3127 sun left, 1 mower retained, no non-mine plants lost. Four Twin Sunflowers, four Bamboo Shoots, three Peanuts, three Spikeweeds and one Potato Mine survived. One conservative star, 300 coins, 25 Meteorite Shards. Health-threshold scheduling and combat approximated. Level 7 unlocked.",
     "Adventure Level 6 scoring correction: three stars instead of one, +2 total stars and +5 Wild Seeds. Exact kill score unverified; supplied spawn summary supports three-star threshold. No additional victory or first-clear coins/shards awarded.",
-    "Adventure Level 7 simulated victory at 217.5s: 38/38 main zombies, 15/15 chickens, 798 sun, 1/1 mower, 7 non-mine plants lost. Approximate column-weighted score 3406 of 4175 base kill points (81.58%), 3 stars, +5 Wild Seeds. All three preplanted Spikeweeds survived. Exact user-provided spawn schedule; planting costs, passive sun and combat interactions approximated. First-clear coins and Meteorite Shards pending verification; no unverified rewards credited. Level 8 unlocked."
+    "Adventure Level 7 simulated victory at 217.5s: 38/38 main zombies, 15/15 chickens, 798 sun, 1/1 mower, 7 non-mine plants lost. Approximate column-weighted score 3406 of 4175 base kill points (81.58%), 3 stars, +5 Wild Seeds. All three preplanted Spikeweeds survived. Exact user-provided spawn schedule; planting costs, passive sun and combat interactions approximated. First-clear coins and Meteorite Shards pending verification; no unverified rewards credited. Level 8 unlocked.",
+    "Adventure Level 7 corrected cost replay (replaces revision 621 result, not an additional attempt): Wall-nut costs 75 and Zaptail costs 75 per index.html, Peanut total 175. Victory at 223.9s, 38/38 main zombies and 15/15 chickens defeated, 404 sun left, 4250 sun spent, mower used in lane 3, 12 non-mine plants lost, all three preplanted Spikeweeds survived. Estimated column-weighted kill score 3039/4175 (72.79%), two stars under the same base-only scoring model; removed one star and five Wild Seeds previously credited. Other scoring bonuses, passive sun and combat interactions remain approximate. First-clear coin/shard rewards still pending verification. Level 8 remains unlocked; win/loss counts unchanged."
   ],
   "xp": {},
   "upcomingUpdates": [
