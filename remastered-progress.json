@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 640,
+  "revision": 641,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -62,7 +62,7 @@
       "seen": true
     },
     "repeater": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "slawslinger": {
@@ -719,6 +719,24 @@
         "meteorChunks": 20,
         "mulch": 3,
         "compost": 3
+      }
+    },
+    {
+      "id": "candy-1796182430430-gr9jr4jagah",
+      "sender": "candy",
+      "recipient": "assistant-player",
+      "type": "custom",
+      "title": "Oops.",
+      "body": ":p",
+      "deliverAt": "2026-12-02T03:33:48.711Z",
+      "read": false,
+      "claimed": false,
+      "rewards": {
+        "coins": 13000,
+        "wild": 10,
+        "gems": 15,
+        "meteorShards": 12,
+        "meteorChunks": 60
       }
     }
   ],
@@ -27176,7 +27194,8 @@
     "zaptail": 1,
     "twinsunflower": 5,
     "devastater": 2,
-    "gatlingpea": 1
+    "gatlingpea": 1,
+    "repeater": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
