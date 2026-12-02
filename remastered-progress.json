@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 634,
+  "revision": 635,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -90,7 +90,7 @@
       "seen": true
     },
     "gatlingpea": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "juggernut": {
@@ -701,7 +701,26 @@
       "revokeOnExpiry": true
     }
   },
-  "mailbox": [],
+  "mailbox": [
+    {
+      "id": "candy-1796182224884-ft7v7t1wldg",
+      "sender": "candy",
+      "recipient": "assistant-player",
+      "type": "custom",
+      "title": "I forgot to give you a starter T3",
+      "body": "Here.",
+      "deliverAt": "2026-12-02T03:30:23.186Z",
+      "read": false,
+      "claimed": false,
+      "rewards": {
+        "wild": 10,
+        "meteorShards": 90,
+        "meteorChunks": 20,
+        "mulch": 3,
+        "compost": 3
+      }
+    }
+  ],
   "temporaryPlantAccess": [],
   "playerCommunication": {
     "messages": [
@@ -27118,7 +27137,8 @@
     "bambooshoots": 2,
     "zaptail": 1,
     "twinsunflower": 5,
-    "devastater": 2
+    "devastater": 2,
+    "gatlingpea": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
