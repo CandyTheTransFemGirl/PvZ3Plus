@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 641,
+  "revision": 642,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -94,7 +94,7 @@
       "seen": false
     },
     "juggernut": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "balloonzombie": {
@@ -737,6 +737,22 @@
         "gems": 15,
         "meteorShards": 12,
         "meteorChunks": 60
+      }
+    },
+    {
+      "id": "candy-1796182668757-blhxnydvl3q",
+      "sender": "candy",
+      "recipient": "assistant-player",
+      "type": "custom",
+      "title": "Wheel results",
+      "body": "Lucky.",
+      "deliverAt": "2026-12-02T03:37:46.742Z",
+      "read": false,
+      "claimed": false,
+      "rewards": {
+        "seeds": {
+          "wallnut": 100
+        }
       }
     }
   ],
@@ -27195,7 +27211,8 @@
     "twinsunflower": 5,
     "devastater": 2,
     "gatlingpea": 1,
-    "repeater": 1
+    "repeater": 1,
+    "juggernut": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
