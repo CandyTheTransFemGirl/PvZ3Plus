@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 629,
+  "revision": 630,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -7720,6 +7720,33 @@
             "createdAt": "2026-12-02T03:25:36.223Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATA_PUSH_437B96CD32D04A095F98C8648F838DB67287017D"
+          },
+          {
+            "id": "data-push-4995c305bf5d702589defcae46d9a6f03fff6956",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-12-02T03:28:06.147Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_4995C305BF5D702589DEFCAE46D9A6F03FFF6956"
+          },
+          {
+            "id": "data-push-2a7fd16c9c0270e1eb1802c31712db688be935ec",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: remastered-progress.json. Checking what changed.",
+            "createdAt": "2026-12-02T03:28:06.151Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_2A7FD16C9C0270E1EB1802C31712DB688BE935EC"
+          },
+          {
+            "id": "data-push-93c71a89d9d7262b6a02e9e9e9294d60ba924d37",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: pvz3-zombies.txt. Checking what changed.",
+            "createdAt": "2026-12-02T03:28:06.158Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_93C71A89D9D7262B6A02E9E9E9294D60BA924D37"
           }
         ],
         "typing": [],
@@ -8012,9 +8039,73 @@
             "723baed71797008d79dae81e8988e36614e8d05f",
             "fdec917af366fa946e9c0ee187a802d8c7d1cb41",
             "ce0ea9f15b0cec92f7af1a12ab58a73725e11430",
-            "8f9e91e66afc89294ffc7ffbd033e8bea85b4edb"
+            "8f9e91e66afc89294ffc7ffbd033e8bea85b4edb",
+            "4995c305bf5d702589defcae46d9a6f03fff6956",
+            "2a7fd16c9c0270e1eb1802c31712db688be935ec",
+            "68ae96ff701ad143d7f8214f1dc0ed4cf42426f9",
+            "0ac54cac227f3318a5e588dca9453281f0773bf2",
+            "93c71a89d9d7262b6a02e9e9e9294d60ba924d37",
+            "9aa48333071ab703aec537341b9c0d4c371ee0b3",
+            "254d41ac827e6203fb18dd0f32fda66600885799"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "4995c305bf5d702589defcae46d9a6f03fff6956",
+              "at": "2026-12-01T13:56:57Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "2a7fd16c9c0270e1eb1802c31712db688be935ec",
+              "at": "2026-12-01T14:03:58Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "68ae96ff701ad143d7f8214f1dc0ed4cf42426f9",
+              "at": "2026-12-01T15:04:18Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "0ac54cac227f3318a5e588dca9453281f0773bf2",
+              "at": "2026-12-01T15:08:17Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "93c71a89d9d7262b6a02e9e9e9294d60ba924d37",
+              "at": "2026-12-02T02:30:25Z",
+              "files": [
+                "pvz3-zombies.txt"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "9aa48333071ab703aec537341b9c0d4c371ee0b3",
+              "at": "2026-12-02T02:35:01Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "254d41ac827e6203fb18dd0f32fda66600885799",
+              "at": "2026-12-02T03:26:02Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
