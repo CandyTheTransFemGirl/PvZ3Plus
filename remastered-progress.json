@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 683,
+  "revision": 684,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -9923,22 +9923,28 @@
           "level": 5,
           "name": "Bad Day?",
           "lawn": "Challenge Levels",
-          "rules": "Only Cabbage-pult can be used as your main attacker",
+          "rules": "Only Cabbage-pult can be used as your main attacker\nYou can click on the repeater to move it some where else. It cannot be used to make anything.",
           "layout": "1 repeater in l3",
-          "updatedAt": "2026-12-02T04:34:58.936Z",
+          "updatedAt": "2026-12-02T04:36:55.395Z",
           "zombies": [
             {
               "id": "parasolzombie",
-              "level": 10,
+              "level": 15,
               "count": 1
             },
             {
               "id": "conehead",
-              "level": 3,
+              "level": 5,
               "count": 1
             }
           ],
-          "hazards": [],
+          "hazards": [
+            {
+              "type": "Gravestone",
+              "count": 9,
+              "placement": "Random"
+            }
+          ],
           "rewards": [
             {
               "condition": "firstClear",
