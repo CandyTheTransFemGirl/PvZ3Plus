@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 664,
+  "revision": 665,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -9381,6 +9381,57 @@
               "type": "wild",
               "plantId": "bopchoy",
               "amount": 300,
+              "custom": ""
+            }
+          ]
+        },
+        "2": {
+          "level": 2,
+          "name": "Volleyball Meeting",
+          "lawn": "Sewer",
+          "rules": "Dark Tiles\nVolleyball Zombie is featured.\nThe Spawns are the wave pool",
+          "layout": "",
+          "updatedAt": "2026-12-02T04:15:13.304Z",
+          "zombies": [
+            {
+              "id": "volleyballzombie",
+              "level": 20,
+              "count": 1
+            },
+            {
+              "id": "sewerbuckethead",
+              "level": 2,
+              "count": 1
+            },
+            {
+              "id": "slippingimp",
+              "level": 6,
+              "count": 1
+            },
+            {
+              "id": "sewerconehead",
+              "level": 2,
+              "count": 1
+            },
+            {
+              "id": "sewerbrowncoat",
+              "level": 2,
+              "count": 1
+            }
+          ],
+          "hazards": [
+            {
+              "type": "Dark and light tiles",
+              "count": 15,
+              "placement": "Random"
+            }
+          ],
+          "rewards": [
+            {
+              "condition": "firstClear",
+              "type": "plantUnlock",
+              "plantId": "bonkchoy",
+              "amount": 1,
               "custom": ""
             }
           ]
