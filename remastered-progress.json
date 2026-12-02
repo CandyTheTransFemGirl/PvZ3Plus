@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 644,
+  "revision": 645,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -7847,6 +7847,15 @@
             "createdAt": "2026-12-02T03:39:41.649Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATAMINE_LIVE_CANDY_1796182781649_Y8R5M9M6UO"
+          },
+          {
+            "id": "data-push-7d3f3e467363e20460b76e92ee70ac646038efb8",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: remastered-progress.json. Checking what changed.",
+            "createdAt": "2026-12-02T03:40:39.803Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_7D3F3E467363E20460B76E92EE70AC646038EFB8"
           }
         ],
         "typing": [],
@@ -8147,9 +8156,19 @@
             "93c71a89d9d7262b6a02e9e9e9294d60ba924d37",
             "9aa48333071ab703aec537341b9c0d4c371ee0b3",
             "254d41ac827e6203fb18dd0f32fda66600885799",
-            "19be91b71a15f3aa9ac957294821f1d03b3b026f"
+            "19be91b71a15f3aa9ac957294821f1d03b3b026f",
+            "7d3f3e467363e20460b76e92ee70ac646038efb8"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "7d3f3e467363e20460b76e92ee70ac646038efb8",
+              "at": "2026-12-02T03:40:24Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            }
+          ]
         },
         "activeInvestigation": {
           "id": "datamine-live-candy-1796182781649-y8r5m9m6uo",
