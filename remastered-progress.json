@@ -1,12 +1,12 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 636,
+  "revision": 637,
   "level": 8,
   "stars": 21,
   "wins": 8,
   "losses": 6,
   "coins": 150,
-  "wild": 5,
+  "wild": 15,
   "potion": 0,
   "wanted": null,
   "seeds": {
@@ -237,7 +237,8 @@
     "Adventure Level 6 scoring correction: three stars instead of one, +2 total stars and +5 Wild Seeds. Exact kill score unverified; supplied spawn summary supports three-star threshold. No additional victory or first-clear coins/shards awarded.",
     "Adventure Level 7 simulated victory at 217.5s: 38/38 main zombies, 15/15 chickens, 798 sun, 1/1 mower, 7 non-mine plants lost. Approximate column-weighted score 3406 of 4175 base kill points (81.58%), 3 stars, +5 Wild Seeds. All three preplanted Spikeweeds survived. Exact user-provided spawn schedule; planting costs, passive sun and combat interactions approximated. First-clear coins and Meteorite Shards pending verification; no unverified rewards credited. Level 8 unlocked.",
     "Adventure Level 7 corrected cost replay (replaces revision 621 result, not an additional attempt): Wall-nut costs 75 and Zaptail costs 75 per index.html, Peanut total 175. Victory at 223.9s, 38/38 main zombies and 15/15 chickens defeated, 404 sun left, 4250 sun spent, mower used in lane 3, 12 non-mine plants lost, all three preplanted Spikeweeds survived. Estimated column-weighted kill score 3039/4175 (72.79%), two stars under the same base-only scoring model; removed one star and five Wild Seeds previously credited. Other scoring bonuses, passive sun and combat interactions remain approximate. First-clear coin/shard rewards still pending verification. Level 8 remains unlocked; win/loss counts unchanged.",
-    "Sprout upgraded Bamboo Shoots and Cabbage-pult to level 2 for 800 coins and 75 Meteorite Shards before Adventure Level 8."
+    "Sprout upgraded Bamboo Shoots and Cabbage-pult to level 2 for 800 coins and 75 Meteorite Shards before Adventure Level 8.",
+    "Sprout claimed Candy's starter T3 mailbox gift: 10 Wild Seeds, 90 Meteorite Shards, 20 Meteorite Chunks, 3 Mulch and 3 Compost. Gatling Pea already granted by admin."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -710,8 +711,8 @@
       "title": "I forgot to give you a starter T3",
       "body": "Here.",
       "deliverAt": "2026-12-02T03:30:23.186Z",
-      "read": false,
-      "claimed": false,
+      "read": true,
+      "claimed": true,
       "rewards": {
         "wild": 10,
         "meteorShards": 90,
@@ -26966,8 +26967,8 @@
     "customContent": false,
     "statsSource": "reference/decoded/36.0.95/unit-stats.json"
   },
-  "meteorShards": 250,
-  "meteorChunks": 85,
+  "meteorShards": 340,
+  "meteorChunks": 105,
   "upgradeCosts": {
     "1": {
       "2": {
@@ -27532,5 +27533,7 @@
       "startAt": "2027-01-12T20:00:00Z",
       "rewardTrackPending": true
     }
-  }
+  },
+  "mulch": 3,
+  "compost": 3
 }
