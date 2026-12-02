@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 656,
+  "revision": 657,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -9259,10 +9259,30 @@
   "achievements": [],
   "activities": {
     "quests": [],
-    "events": [],
+    "events": [
+      {
+        "id": "candy-1796184440317-8e5nd27832e",
+        "title": "Challenge Levels",
+        "description": "",
+        "startAt": "2026-12-02T04:06:00.000Z",
+        "endAt": "2026-12-06T08:12:00.000Z",
+        "template": "dave",
+        "rewards": {},
+        "otherReward": ""
+      }
+    ],
     "goals": []
   },
-  "eventContent": {},
+  "eventContent": {
+    "candy-1796184440317-8e5nd27832e": {
+      "quests": [],
+      "shop": [],
+      "rewardTrack": [],
+      "rewardClaims": [],
+      "points": 0,
+      "balance": 0
+    }
+  },
   "npcResponseQueue": [],
   "adventureLevels": {},
   "playerPopulation": [
