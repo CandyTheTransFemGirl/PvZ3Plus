@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 658,
+  "revision": 659,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -9294,7 +9294,65 @@
       "rewardTrack": [],
       "rewardClaims": [],
       "points": 0,
-      "balance": 0
+      "balance": 0,
+      "levels": {
+        "1": {
+          "level": 1,
+          "name": "Reflection Problems!",
+          "lawn": "Challenge Levels",
+          "rules": "",
+          "layout": "",
+          "updatedAt": "2026-12-02T04:09:09.347Z",
+          "zombies": [
+            {
+              "id": "batterzombie",
+              "level": 5,
+              "count": 1
+            },
+            {
+              "id": "counterpunchzombie",
+              "level": 7,
+              "count": 1
+            },
+            {
+              "id": "goalie",
+              "level": 4,
+              "count": 1
+            },
+            {
+              "id": "browncoat",
+              "level": 3,
+              "count": 1
+            },
+            {
+              "id": "conehead",
+              "level": 3,
+              "count": 1
+            },
+            {
+              "id": "buckethead",
+              "level": 4,
+              "count": 1
+            }
+          ],
+          "hazards": [
+            {
+              "type": "Gravestone",
+              "count": 5,
+              "placement": "Random"
+            }
+          ],
+          "rewards": [
+            {
+              "condition": "firstClear",
+              "type": "wild",
+              "plantId": "bopchoy",
+              "amount": 300,
+              "custom": ""
+            }
+          ]
+        }
+      }
     }
   },
   "npcResponseQueue": [],
