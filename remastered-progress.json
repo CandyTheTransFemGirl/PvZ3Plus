@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 680,
+  "revision": 681,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -9898,6 +9898,36 @@
               "plantId": "lightningreed",
               "amount": 95000,
               "custom": "Achievement: \"Ultimate Defender\""
+            }
+          ]
+        },
+        "5": {
+          "level": 5,
+          "name": "Bad Day?",
+          "lawn": "Challenge Levels",
+          "rules": "Only Cabbage-pult can be used as your main attacker",
+          "layout": "1 repeater in l3",
+          "updatedAt": "2026-12-02T04:34:58.936Z",
+          "zombies": [
+            {
+              "id": "parasolzombie",
+              "level": 10,
+              "count": 1
+            },
+            {
+              "id": "conehead",
+              "level": 3,
+              "count": 1
+            }
+          ],
+          "hazards": [],
+          "rewards": [
+            {
+              "condition": "firstClear",
+              "type": "plantUnlock",
+              "plantId": "dangerine",
+              "amount": 1,
+              "custom": "Achievement: \"Against All odds\""
             }
           ]
         }
