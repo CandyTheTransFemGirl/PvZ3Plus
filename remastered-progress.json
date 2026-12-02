@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 667,
+  "revision": 668,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -9460,6 +9460,46 @@
               "plantId": "bonkchoy",
               "amount": 1,
               "custom": ""
+            }
+          ]
+        },
+        "3": {
+          "level": 3,
+          "name": "Oops! All Zombominations!",
+          "lawn": "Burbs",
+          "rules": "40000 Starting sun. Nothing appears until final wave.",
+          "layout": "Nothing is on the lawn",
+          "updatedAt": "2026-12-02T04:21:25.141Z",
+          "zombies": [
+            {
+              "id": "buzzbox",
+              "level": 20,
+              "count": 1
+            },
+            {
+              "id": "esgargot",
+              "level": 20,
+              "count": 1
+            },
+            {
+              "id": "shocktopus",
+              "level": 20,
+              "count": 1
+            },
+            {
+              "id": "trouthouse",
+              "level": 20,
+              "count": 1
+            }
+          ],
+          "hazards": [],
+          "rewards": [
+            {
+              "condition": "firstClear",
+              "type": "wild",
+              "plantId": "",
+              "amount": 1000,
+              "custom": "Also gives this achievement: \"Zombomination Boss\""
             }
           ]
         }
