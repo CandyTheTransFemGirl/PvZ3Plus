@@ -1,16 +1,16 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 643,
+  "revision": 644,
   "level": 8,
   "stars": 21,
   "wins": 8,
   "losses": 6,
-  "coins": 150,
-  "wild": 15,
+  "coins": 13150,
+  "wild": 25,
   "potion": 0,
   "wanted": null,
   "seeds": {
-    "wallnut": 25
+    "wallnut": 125
   },
   "records": {
     "cabbagepult": {
@@ -238,7 +238,8 @@
     "Adventure Level 7 simulated victory at 217.5s: 38/38 main zombies, 15/15 chickens, 798 sun, 1/1 mower, 7 non-mine plants lost. Approximate column-weighted score 3406 of 4175 base kill points (81.58%), 3 stars, +5 Wild Seeds. All three preplanted Spikeweeds survived. Exact user-provided spawn schedule; planting costs, passive sun and combat interactions approximated. First-clear coins and Meteorite Shards pending verification; no unverified rewards credited. Level 8 unlocked.",
     "Adventure Level 7 corrected cost replay (replaces revision 621 result, not an additional attempt): Wall-nut costs 75 and Zaptail costs 75 per index.html, Peanut total 175. Victory at 223.9s, 38/38 main zombies and 15/15 chickens defeated, 404 sun left, 4250 sun spent, mower used in lane 3, 12 non-mine plants lost, all three preplanted Spikeweeds survived. Estimated column-weighted kill score 3039/4175 (72.79%), two stars under the same base-only scoring model; removed one star and five Wild Seeds previously credited. Other scoring bonuses, passive sun and combat interactions remain approximate. First-clear coin/shard rewards still pending verification. Level 8 remains unlocked; win/loss counts unchanged.",
     "Sprout upgraded Bamboo Shoots and Cabbage-pult to level 2 for 800 coins and 75 Meteorite Shards before Adventure Level 8.",
-    "Sprout claimed Candy's starter T3 mailbox gift: 10 Wild Seeds, 90 Meteorite Shards, 20 Meteorite Chunks, 3 Mulch and 3 Compost. Gatling Pea already granted by admin."
+    "Sprout claimed Candy's starter T3 mailbox gift: 10 Wild Seeds, 90 Meteorite Shards, 20 Meteorite Chunks, 3 Mulch and 3 Compost. Gatling Pea already granted by admin.",
+    "Sprout claimed remaining Candy gifts: Oops. {\"coins\":13000,\"wild\":10,\"gems\":15,\"meteorShards\":12,\"meteorChunks\":60}; Wheel results {\"seeds\":{\"wallnut\":100}}. Repeater and Jugger-nut already unlocked by admin."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -729,8 +730,8 @@
       "title": "Oops.",
       "body": ":p",
       "deliverAt": "2026-12-02T03:33:48.711Z",
-      "read": false,
-      "claimed": false,
+      "read": true,
+      "claimed": true,
       "rewards": {
         "coins": 13000,
         "wild": 10,
@@ -747,8 +748,8 @@
       "title": "Wheel results",
       "body": "Lucky.",
       "deliverAt": "2026-12-02T03:37:46.742Z",
-      "read": false,
-      "claimed": false,
+      "read": true,
+      "claimed": true,
       "rewards": {
         "seeds": {
           "wallnut": 100
@@ -26800,7 +26801,7 @@
     "requiresOwnedFusionIngredients": true,
     "temporaryAccessCounts": false
   },
-  "gems": 200,
+  "gems": 215,
   "releaseSchedule": {
     "keylyepie": {
       "updateLabel": "Sewer Expansion Update",
@@ -27038,8 +27039,8 @@
     "customContent": false,
     "statsSource": "reference/decoded/36.0.95/unit-stats.json"
   },
-  "meteorShards": 340,
-  "meteorChunks": 105,
+  "meteorShards": 352,
+  "meteorChunks": 165,
   "upgradeCosts": {
     "1": {
       "2": {
