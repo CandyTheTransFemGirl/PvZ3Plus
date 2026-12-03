@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 863,
+  "revision": 864,
   "level": 8,
   "stars": 21,
   "wins": 9,
@@ -9449,6 +9449,24 @@
             "createdAt": "2026-12-03T19:26:22.409Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATAMINE_LIVE_CANDY_1796325982408_H0EQ9XR8EDN"
+          },
+          {
+            "id": "data-push-afcbf344a44216e167c7826080564f5742ac00d6",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: lvl10plants.txt. Checking what changed.",
+            "createdAt": "2026-12-03T19:26:36.598Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_AFCBF344A44216E167C7826080564F5742AC00D6"
+          },
+          {
+            "id": "data-push-15a16dd9efd0da295538ecb7af2601f2f6b711bc",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-12-03T19:26:36.598Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_15A16DD9EFD0DA295538ECB7AF2601F2F6B711BC"
           }
         ],
         "typing": [],
@@ -9476,8 +9494,6 @@
         "maxMembers": 5,
         "dataPushes": {
           "seen": [
-            "c5179bad97065fa2cd1b65d9b5289be7075ce217",
-            "9fe3468dd877c8e966272d49e3cc24eec2f2a584",
             "ec7a301277d82146ed4f3e6824a5a04c051a57fc",
             "641ba218385c06f8c08282b2dc6b5fcadeee74c8",
             "47f0b3f89b3940a8111713c9a6359c816640ad4f",
@@ -9775,9 +9791,28 @@
             "aef0bfd0bb450075c1561cdd27ceeddd2c0741ea",
             "78c153a3aff556ad6afb2a31aa02c2fc35f2b36d",
             "b7c44cf0581b266c11da35dc50b34bbf89bc671e",
-            "61c6dd3281e0dd6704d1a823005a9ab36fe41219"
+            "61c6dd3281e0dd6704d1a823005a9ab36fe41219",
+            "afcbf344a44216e167c7826080564f5742ac00d6",
+            "15a16dd9efd0da295538ecb7af2601f2f6b711bc"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "afcbf344a44216e167c7826080564f5742ac00d6",
+              "at": "2026-12-03T19:22:32Z",
+              "files": [
+                "lvl10plants.txt"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "15a16dd9efd0da295538ecb7af2601f2f6b711bc",
+              "at": "2026-12-03T19:25:12Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            }
+          ]
         },
         "activeInvestigation": {
           "id": "datamine-live-candy-1796325982408-h0eq9xr8edn",
