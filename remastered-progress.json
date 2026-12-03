@@ -1,11 +1,11 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 817,
+  "revision": 818,
   "level": 8,
   "stars": 21,
   "wins": 9,
   "losses": 7,
-  "coins": 53740,
+  "coins": 53750,
   "wild": 0,
   "potion": 0,
   "wanted": null,
@@ -335,7 +335,8 @@
     "Sprout unlocked Sun-tower (Tier 3) using 100 Sunflower Seeds.",
     "Sprout unlocked prickerelweed using base seeds and Wild Seeds.",
     "Sprout unlocked puffshroom using base seeds and Wild Seeds.",
-    "Sprout lost Balloonatic Lawn Patrol Level 1 on the first simulated attempt, then cleared it on retry (19 waves, 85 zombies defeated, including 3 Balloonatics)."
+    "Sprout lost Balloonatic Lawn Patrol Level 1 on the first simulated attempt, then cleared it on retry (19 waves, 85 zombies defeated, including 3 Balloonatics).",
+    "Sprout claimed Balloonatic Lawn Patrol Level 1 first-clear rewards: 10 coins and 2 Meteorite Shards."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -31253,7 +31254,7 @@
     "customContent": false,
     "statsSource": "reference/decoded/36.0.95/unit-stats.json"
   },
-  "meteorShards": 95752,
+  "meteorShards": 95754,
   "meteorChunks": 8760,
   "upgradeCosts": {
     "1": {
@@ -31865,7 +31866,12 @@
         "balloonaticsDefeated": 3,
         "sunRemaining": 2494,
         "blasts": 8,
-        "blastsBlocked": 4
+        "blastsBlocked": 4,
+        "rewards": {
+          "coins": 10,
+          "meteorShards": 2,
+          "source": "RoadTripConfig LawnPatrol_Balloonatic first-time win difficulty 1"
+        }
       }
     }
   }
