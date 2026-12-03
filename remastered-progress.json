@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 766,
+  "revision": 767,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -11,7 +11,7 @@
   "wanted": null,
   "seeds": {
     "wallnut": 50,
-    "sunflower": 935
+    "sunflower": 835
   },
   "records": {
     "cabbagepult": {
@@ -251,6 +251,9 @@
     "threepeanut": {
       "owned": true,
       "planted": false
+    },
+    "suntower": {
+      "owned": true
     }
   },
   "history": [
@@ -303,7 +306,8 @@
     "Sprout used Level 10 Dust on cabbagevolt.",
     "Sprout used Level 10 Dust on gatlingpea.",
     "Sprout used Level 10 Dust on snowbellista.",
-    "Sprout used Level 10 Dust on threenut."
+    "Sprout used Level 10 Dust on threenut.",
+    "Sprout unlocked Sun-tower (Tier 3) using 100 Sunflower Seeds."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -30906,7 +30910,8 @@
     "snowpea": 1,
     "gremonade": 1,
     "bonkchoy": 1,
-    "threepeanut": 10
+    "threepeanut": 10,
+    "suntower": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
