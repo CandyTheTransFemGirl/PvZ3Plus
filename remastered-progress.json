@@ -1,16 +1,16 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 702,
+  "revision": 703,
   "level": 8,
   "stars": 21,
   "wins": 8,
   "losses": 6,
   "coins": 9550,
-  "wild": 25,
+  "wild": 0,
   "potion": 0,
   "wanted": null,
   "seeds": {
-    "wallnut": 125
+    "wallnut": 50
   },
   "records": {
     "cabbagepult": {
@@ -212,6 +212,10 @@
     "umbrellaleaf": {
       "owned": false,
       "seen": false
+    },
+    "threenut": {
+      "owned": true,
+      "planted": false
     }
   },
   "history": [
@@ -240,7 +244,8 @@
     "Sprout upgraded Bamboo Shoots and Cabbage-pult to level 2 for 800 coins and 75 Meteorite Shards before Adventure Level 8.",
     "Sprout claimed Candy's starter T3 mailbox gift: 10 Wild Seeds, 90 Meteorite Shards, 20 Meteorite Chunks, 3 Mulch and 3 Compost. Gatling Pea already granted by admin.",
     "Sprout claimed remaining Candy gifts: Oops. {\"coins\":13000,\"wild\":10,\"gems\":15,\"meteorShards\":12,\"meteorChunks\":60}; Wheel results {\"seeds\":{\"wallnut\":100}}. Repeater and Jugger-nut already unlocked by admin.",
-    "Sprout prepared for Reflection Problems! Upgraded cabbagepult to level 3, slawslinger to level 2, juggernut to level 2, zaptail to level 2, wallnut to level 3. Spent 3600 coins and 325 Meteorite Shards."
+    "Sprout prepared for Reflection Problems! Upgraded cabbagepult to level 3, slawslinger to level 2, juggernut to level 2, zaptail to level 2, wallnut to level 3. Spent 3600 coins and 325 Meteorite Shards.",
+    "Sprout unlocked Three-nut (Tier 3) using 75 Wall-nut Seeds and 25 Wild Seeds."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -28136,7 +28141,8 @@
     "devastater": 2,
     "gatlingpea": 1,
     "repeater": 1,
-    "juggernut": 2
+    "juggernut": 2,
+    "threenut": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
