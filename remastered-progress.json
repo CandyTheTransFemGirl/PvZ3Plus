@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 886,
+  "revision": 887,
   "level": 8,
   "stars": 21,
   "wins": 9,
@@ -9651,6 +9651,24 @@
             "createdAt": "2026-12-03T21:45:35.862Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATAMINE_LIVE_CANDY_1796334335862_JFZHIMNITP"
+          },
+          {
+            "id": "data-push-0721e456aac49b09d95432411f840417cd6e895f",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: Alarmbells_EE.gif, Bassbristle_EE (1).gif, Boomboxwood_EE (1).gif, Burstthistle (Almanac)_EE (2).gif, Clapchoy_EE (1).gif, Electricianzombie - Eletrician Walk_EE (1).gif, Iceclimber - Walk_EE (2).gif, Iceclimber_EE (1).gif, Keylyepie (Plant)_EE (1).gif, Snowmanimps (Obstacle) - Imps Walk_EE (1).gif, Snowmanimps (Zombie) - Imps Walk_EE.gif. Checking what changed.",
+            "createdAt": "2026-12-03T21:50:54.500Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_0721E456AAC49B09D95432411F840417CD6E895F"
+          },
+          {
+            "id": "data-push-f5e5d8a86c02617ccd830bb816d31cfe8f968be2",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: animations.json, animations/Alarmbells_EE.gif, animations/Bassbristle_EE (1).gif, animations/Boomboxwood_EE (1).gif, animations/Burstthistle (Almanac)_EE (2).gif, animations/Clapchoy_EE (1).gif, animations/Electricianzombie - Eletrician Walk_EE (1).gif, animations/Iceclimber - Walk_EE (2).gif, animations/Iceclimber_EE (1).gif, animations/Keylyepie (Plant)_EE (1).gif, animations/Snowmanimps (Obstacle) - Imps Walk_EE (1).gif, animations/Snowmanimps (Zombie) - Imps Walk_EE.gif. Checking what changed.",
+            "createdAt": "2026-12-03T21:50:54.501Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_F5E5D8A86C02617CCD830BB816D31CFE8F968BE2"
           }
         ],
         "typing": [],
@@ -9678,8 +9696,6 @@
         "maxMembers": 5,
         "dataPushes": {
           "seen": [
-            "fccfaca03c480fcb06e62ba068e29d04177fb95a",
-            "c1eee2cce06ad594a2d9890b8352bf798d0fdf9f",
             "21341f66d131ee2133ab98750bf3a5d6f00f96ac",
             "c63dbed348350c8cfd738f8dfafb70d618dc1fc2",
             "e05834ff340c9da2201a1a45451089fa5f8463e7",
@@ -9977,9 +9993,49 @@
             "f8a81f7a1868225ab4fe65609efe44d3e9a76fdf",
             "ed95e114284b9fae35a41554dd5075a1ef409787",
             "50cf1131983bae64c118187de6860a7d2db1eaf8",
-            "74c0e10d5b37dd7492d662b387c1ce0368fa6076"
+            "74c0e10d5b37dd7492d662b387c1ce0368fa6076",
+            "0721e456aac49b09d95432411f840417cd6e895f",
+            "f5e5d8a86c02617ccd830bb816d31cfe8f968be2"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "0721e456aac49b09d95432411f840417cd6e895f",
+              "at": "2026-12-03T21:44:10Z",
+              "files": [
+                "Alarmbells_EE.gif",
+                "Bassbristle_EE (1).gif",
+                "Boomboxwood_EE (1).gif",
+                "Burstthistle (Almanac)_EE (2).gif",
+                "Clapchoy_EE (1).gif",
+                "Electricianzombie - Eletrician Walk_EE (1).gif",
+                "Iceclimber - Walk_EE (2).gif",
+                "Iceclimber_EE (1).gif",
+                "Keylyepie (Plant)_EE (1).gif",
+                "Snowmanimps (Obstacle) - Imps Walk_EE (1).gif",
+                "Snowmanimps (Zombie) - Imps Walk_EE.gif"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "f5e5d8a86c02617ccd830bb816d31cfe8f968be2",
+              "at": "2026-12-03T21:44:46Z",
+              "files": [
+                "animations.json",
+                "animations/Alarmbells_EE.gif",
+                "animations/Bassbristle_EE (1).gif",
+                "animations/Boomboxwood_EE (1).gif",
+                "animations/Burstthistle (Almanac)_EE (2).gif",
+                "animations/Clapchoy_EE (1).gif",
+                "animations/Electricianzombie - Eletrician Walk_EE (1).gif",
+                "animations/Iceclimber - Walk_EE (2).gif",
+                "animations/Iceclimber_EE (1).gif",
+                "animations/Keylyepie (Plant)_EE (1).gif",
+                "animations/Snowmanimps (Obstacle) - Imps Walk_EE (1).gif",
+                "animations/Snowmanimps (Zombie) - Imps Walk_EE.gif"
+              ],
+              "clues": []
+            }
+          ]
         },
         "activeInvestigation": {
           "id": "datamine-live-candy-1796334335862-jfzhimnitp",
