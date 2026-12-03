@@ -1,17 +1,17 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 752,
+  "revision": 753,
   "level": 8,
   "stars": 21,
   "wins": 8,
   "losses": 6,
-  "coins": 12615,
-  "wild": 75,
+  "coins": 53615,
+  "wild": 475,
   "potion": 0,
   "wanted": null,
   "seeds": {
     "wallnut": 50,
-    "sunflower": 225
+    "sunflower": 935
   },
   "records": {
     "cabbagepult": {
@@ -19,7 +19,7 @@
       "seen": true
     },
     "iceberglettuce": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "peashooter": {
@@ -211,12 +211,24 @@
       "seen": false
     },
     "umbrellaleaf": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "threenut": {
       "owned": true,
       "planted": false
+    },
+    "snowbellista": {
+      "owned": true
+    },
+    "coldslaw": {
+      "owned": true
+    },
+    "jumbrellaleaf": {
+      "owned": true
+    },
+    "sunflowerseed": {
+      "owned": true
     }
   },
   "history": [
@@ -247,7 +259,11 @@
     "Sprout claimed remaining Candy gifts: Oops. {\"coins\":13000,\"wild\":10,\"gems\":15,\"meteorShards\":12,\"meteorChunks\":60}; Wheel results {\"seeds\":{\"wallnut\":100}}. Repeater and Jugger-nut already unlocked by admin.",
     "Sprout prepared for Reflection Problems! Upgraded cabbagepult to level 3, slawslinger to level 2, juggernut to level 2, zaptail to level 2, wallnut to level 3. Spent 3600 coins and 325 Meteorite Shards.",
     "Sprout unlocked Three-nut (Tier 3) using 75 Wall-nut Seeds and 25 Wild Seeds.",
-    "Sprout claimed rewards from Dirt Sheet Update and Dirt Sheet Update Notice."
+    "Sprout claimed rewards from Dirt Sheet Update and Dirt Sheet Update Notice.",
+    "Sprout purchased Having trouble making a choice?.",
+    "Sprout purchased Premium Plant Pass.",
+    "Sprout purchased Mega Sunflower Upgrade Pack!.",
+    "Sprout upgraded Twin Sunflower to level 10 using base Sunflower Seeds."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -393,8 +409,10 @@
     "maxRank": 20,
     "rank": 0,
     "points": 0,
-    "premium": false,
-    "claimed": [],
+    "premium": true,
+    "claimed": [
+      "premium:0"
+    ],
     "exclusiveUnlock": true,
     "seedUnlockAllowed": false,
     "seedUnlockAllowedAfterExpiry": true,
@@ -30107,7 +30125,7 @@
     "requiresOwnedFusionIngredients": true,
     "temporaryAccessCounts": false
   },
-  "gems": 465,
+  "gems": 415,
   "releaseSchedule": {
     "keylyepie": {
       "updateLabel": "Sewer Expansion Update",
@@ -30384,7 +30402,29 @@
         }
       }
     ],
-    "purchases": [],
+    "purchases": [
+      {
+        "offerId": "candy-1796275581308-ky3my25zke",
+        "playerId": "assistant-player",
+        "at": "2026-12-03T05:29:59.065Z",
+        "price": 50,
+        "currency": "gems"
+      },
+      {
+        "offerId": "candy-1795729889624-wsx0hweqv3",
+        "playerId": "assistant-player",
+        "at": "2026-12-03T05:29:59.065Z",
+        "price": 275,
+        "currency": "gems"
+      },
+      {
+        "offerId": "candy-1796275014311-610asmh8cw",
+        "playerId": "assistant-player",
+        "at": "2026-12-03T05:29:59.065Z",
+        "price": 465,
+        "currency": "gems"
+      }
+    ],
     "rules": {
       "visibility": "all players",
       "catalog": "shared",
@@ -30537,8 +30577,8 @@
     "customContent": false,
     "statsSource": "reference/decoded/36.0.95/unit-stats.json"
   },
-  "meteorShards": 752,
-  "meteorChunks": 355,
+  "meteorShards": 95752,
+  "meteorChunks": 8760,
   "upgradeCosts": {
     "1": {
       "2": {
@@ -30721,12 +30761,18 @@
     "potatomine": 2,
     "bambooshoots": 2,
     "zaptail": 2,
-    "twinsunflower": 5,
+    "twinsunflower": 10,
     "devastater": 2,
     "gatlingpea": 1,
     "repeater": 1,
     "juggernut": 2,
-    "threenut": 1
+    "threenut": 1,
+    "snowbellista": 1,
+    "coldslaw": 1,
+    "jumbrellaleaf": 1,
+    "umbrellaleaf": 1,
+    "iceberglettuce": 1,
+    "sunflowerseed": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
