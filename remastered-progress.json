@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 755,
+  "revision": 756,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -855,6 +855,23 @@
       },
       "broadcast": true,
       "bodyStringId": "ID_CHAT_CANDY_1796273747176_SXMZTCW5C6K"
+    },
+    {
+      "id": "candy-1796275916705-upcvyqkrh8",
+      "sender": "candy",
+      "recipient": "assistant-player",
+      "type": "custom",
+      "title": "Your LVL 10 prize.",
+      "body": "Have fun lol.\nThese get an plant to level 10. Choose wisely.",
+      "deliverAt": "2026-12-03T05:31:54.674Z",
+      "read": false,
+      "claimed": false,
+      "rewards": {
+        "coins": 125,
+        "wild": 100,
+        "gems": 50,
+        "dust": 5
+      }
     }
   ],
   "temporaryPlantAccess": [],
