@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 879,
+  "revision": 880,
   "level": 8,
   "stars": 21,
   "wins": 9,
@@ -9606,6 +9606,24 @@
             "createdAt": "2026-12-03T21:02:24.382Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATA_PUSH_F8A81F7A1868225AB4FE65609EFE44D3E9A76FDF"
+          },
+          {
+            "id": "data-push-ed95e114284b9fae35a41554dd5075a1ef409787",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: remastered-progress.json. Checking what changed.",
+            "createdAt": "2026-12-03T21:37:32.377Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_ED95E114284B9FAE35A41554DD5075A1EF409787"
+          },
+          {
+            "id": "data-push-50cf1131983bae64c118187de6860a7d2db1eaf8",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html, remastered-progress.json. Checking what changed.",
+            "createdAt": "2026-12-03T21:37:32.377Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_50CF1131983BAE64C118187DE6860A7D2DB1EAF8"
           }
         ],
         "typing": [],
@@ -9633,8 +9651,6 @@
         "maxMembers": 5,
         "dataPushes": {
           "seen": [
-            "8ea73fb21b1dcddc0db3447a80e65667b8a52198",
-            "4e71809438bc37e8c5c508bbee356f2c81e34a80",
             "b4b680862991ba700ac0b4ba724cd83748ed6046",
             "fccfaca03c480fcb06e62ba068e29d04177fb95a",
             "c1eee2cce06ad594a2d9890b8352bf798d0fdf9f",
@@ -9932,9 +9948,29 @@
             "416f278a201e0062d4ff59ab0d234eb25890eda4",
             "f6ea248ecf9ff0c4017374366e29ce40fc53a0f1",
             "a52f7e2f2c96c5ea0a83d2ee7ce661be428cc08a",
-            "f8a81f7a1868225ab4fe65609efe44d3e9a76fdf"
+            "f8a81f7a1868225ab4fe65609efe44d3e9a76fdf",
+            "ed95e114284b9fae35a41554dd5075a1ef409787",
+            "50cf1131983bae64c118187de6860a7d2db1eaf8"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "ed95e114284b9fae35a41554dd5075a1ef409787",
+              "at": "2026-12-03T21:03:29Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "50cf1131983bae64c118187de6860a7d2db1eaf8",
+              "at": "2026-12-03T21:08:29Z",
+              "files": [
+                "index.html",
+                "remastered-progress.json"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
