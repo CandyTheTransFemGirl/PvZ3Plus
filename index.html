@@ -220,10 +220,10 @@ function scaledZombieStats(k,level){
    stats.Health=health('3591');
    stats.Damage=damage('100')+'\nHeavy';
    stats.DPS=damage('100')+' (Log) / '+(Math.round(baseDamage/1.5*10)/10).toLocaleString('en-GB')+' (No log)\nto a single plant';
-   stats['Log Health']='1,625';
+   stats['Log Health']=health('1625');
    stats['Dropped Log Health']=health('4053');
    Object.assign(stats,ref.exactLevels?.[level]||{});
-   const abilities=ref.abilities.map(a=>a.replace('150 damage while carrying a log',damage('150')+' damage while carrying a log').replace('4,053 health, then',health('4053')+' health, then'));
+   const abilities=ref.abilities.map(a=>a.replace('1,625 health',health('1625')+' health').replace('150 damage while carrying a log',hordeNumber('150',effects,'DamageStat',2)+' damage while carrying a log').replace('4,053 health, then',health('4053')+' health, then'));
    return {stats,abilities,level,confirmed:true};
   }
  }
