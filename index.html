@@ -259,7 +259,7 @@ function applyLockedPlantArt(art,k,n){
 }
 function openCharacterDetails(k,n,t,locked,personalLocked=false,ownerPreview=false){
 ownerPreview=ownerPreview===true&&!!ownerCredential;
-const preview=(ownerPreview||releaseVisible(k))&&!unitAvailable(k);const silhouette=!preview&&(t==='plants'||t==='zombies')&&(locked||personalLocked)&&!isMystery(k);
+const preview=(ownerPreview||releaseVisible(k))&&!unitAvailable(k);const silhouette=!ownerPreview&&(t==='plants'||t==='zombies')&&(locked||personalLocked||!unitAvailable(k))&&!isMystery(k);
 document.getElementById('characterDetails')?.remove();
 const d=document.createElement('dialog');d.id='characterDetails';if(t==='zombies')d.classList.add('zombieDialog');
 d.style.cssText='position:fixed!important;inset:0!important;margin:auto!important;width:min(92vw,520px)!important;max-width:92vw!important;height:min(82dvh,680px)!important;max-height:82dvh!important;padding:0!important;overflow:hidden!important;background:#17262d;color:#eaf5ed;border:1px solid #79b751;border-radius:12px;box-sizing:border-box';
