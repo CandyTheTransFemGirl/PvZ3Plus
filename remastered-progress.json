@@ -1,12 +1,12 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 760,
+  "revision": 761,
   "level": 8,
   "stars": 21,
   "wins": 8,
   "losses": 6,
   "coins": 53740,
-  "wild": 575,
+  "wild": 450,
   "potion": 0,
   "wanted": null,
   "seeds": {
@@ -31,7 +31,7 @@
       "seen": true
     },
     "spikeweed": {
-      "owned": false,
+      "owned": true,
       "seen": true
     },
     "sunflower": {
@@ -151,7 +151,7 @@
       "seen": false
     },
     "tanglekelp": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "wranglekelp": {
@@ -191,7 +191,7 @@
       "seen": true
     },
     "bopchoy": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "digger": {
@@ -203,11 +203,11 @@
       "seen": false
     },
     "limebomb": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "sunshroom": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "umbrellaleaf": {
@@ -264,7 +264,12 @@
     "Sprout purchased Premium Plant Pass.",
     "Sprout purchased Mega Sunflower Upgrade Pack!.",
     "Sprout upgraded Twin Sunflower to level 10 using base Sunflower Seeds.",
-    "Sprout claimed Your LVL 10 prize."
+    "Sprout claimed Your LVL 10 prize.",
+    "Sprout unlocked Bop Choy (Tier 1) using 25 Wild Seeds.",
+    "Sprout unlocked Lime-bomb (Tier 1) using 25 Wild Seeds.",
+    "Sprout unlocked Spikeweed (Tier 1) using 25 Wild Seeds.",
+    "Sprout unlocked Sun-shroom (Tier 1) using 25 Wild Seeds.",
+    "Sprout unlocked Tangle Kelp (Tier 1) using 25 Wild Seeds."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -30836,7 +30841,12 @@
     "jumbrellaleaf": 1,
     "umbrellaleaf": 1,
     "iceberglettuce": 1,
-    "sunflowerseed": 1
+    "sunflowerseed": 1,
+    "bopchoy": 1,
+    "limebomb": 1,
+    "spikeweed": 1,
+    "sunshroom": 1,
+    "tanglekelp": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
