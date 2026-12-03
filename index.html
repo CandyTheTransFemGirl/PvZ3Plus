@@ -200,7 +200,7 @@ async function loadHordeModifiers(){
 }
 Object.assign(hordeZombieIds,{sewerbrowncoat:538677029,sewerconehead:490925217,sewerbuckethead:880847456});
 function hordeEffects(id,level){
- const group=hordeModifiers?.[level-1]?.Groups.find(g=>g.UnitsEffected?.UnitsEffectedIds?.UnitIds?.includes(id));
+ const group=hordeModifiers?.[level-1]?.Groups?.find(g=>g.UnitsEffected?.UnitsEffectedIds?.UnitIds?.includes(id));
  if(!group)return null;
  return new Map((group.ModifierEffects||[]).map(e=>e.CombatModifierStatBlock).filter(e=>e?.ValueType?.name==='PercentStatBlockValueType').map(e=>[e.Stat.name,e.Value]));
 }
@@ -210,7 +210,24 @@ function hordeNumber(raw,effects,stat,decimals=0){
 }
 function scaledZombieStats(k,level){
  const ref=explorerZombieReference[k],stats={...ref.stats},id=hordeZombieIds[k];
- if(ref.exactLevels?.[level])return {stats:{...ref.exactLevels[level]},abilities:ref.abilities,level,confirmed:true};
+ // Strongman follows the standard Horde modifiers (validated at levels 4 and 20).
+ if(k==='strongmanzombie'&&hordeModifiers&&Number.isInteger(level)&&level>=1&&level<=20){
+  const effects=level===1?new Map():hordeEffects(1,level);
+  if(effects){
+   const damage=raw=>hordeNumber(raw,effects,'DamageStat');
+   const health=raw=>hordeNumber(raw,effects,'HealthStat');
+   const baseDamage=Number(damage('100').replace(/,/g,''));
+   stats.Health=health('3591');
+   stats.Damage=damage('100')+'\nHeavy';
+   stats.DPS=damage('100')+' (Log) / '+(Math.round(baseDamage/1.5*10)/10).toLocaleString('en-GB')+' (No log)\nto a single plant';
+   stats['Log Health']='1,625';
+   stats['Dropped Log Health']=health('4053');
+   Object.assign(stats,ref.exactLevels?.[level]||{});
+   const abilities=ref.abilities.map(a=>a.replace('150 damage while carrying a log',damage('150')+' damage while carrying a log').replace('4,053 health, then',health('4053')+' health, then'));
+   return {stats,abilities,level,confirmed:true};
+  }
+ }
+ if(ref.exactLevels?.[level])return {stats:{...stats,...ref.exactLevels[level]},abilities:ref.abilities,level,confirmed:true};
  if(!hordeModifiers||!Number.isInteger(level)||level<1||level>20||id==null)return {stats,abilities:ref.abilities,level:1,confirmed:false};
  const effects=hordeEffects(id,level);
  if(!effects)return {stats,abilities:ref.abilities,level:1,confirmed:false};
