@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 699,
+  "revision": 700,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -8244,6 +8244,15 @@
             "createdAt": "2026-12-03T03:07:54.086Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATA_PUSH_BEF3064702B3C1381CE70057A7D84A402813D888"
+          },
+          {
+            "id": "data-push-d10dc339f01857bbacc0b47ed1964b257eea73dc",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: animations.json, animations/Strongmanzombie (Almanac)_EE (1).gif. Checking what changed.",
+            "createdAt": "2026-12-03T03:08:01.658Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_D10DC339F01857BBACC0B47ED1964B257EEA73DC"
           }
         ],
         "typing": [],
@@ -8551,7 +8560,8 @@
             "5ea718aad9893c35634717fab225e6edddd37470",
             "0d6ad4fe962a868a0d5c09e70b9a99a7f34af3e0",
             "4849053ee871a1fde2bc6244bd631aaebbfef642",
-            "bef3064702b3c1381ce70057a7d84a402813d888"
+            "bef3064702b3c1381ce70057a7d84a402813d888",
+            "d10dc339f01857bbacc0b47ed1964b257eea73dc"
           ],
           "queue": [
             {
@@ -8559,6 +8569,15 @@
               "at": "2026-12-03T03:07:18Z",
               "files": [
                 "Strongmanzombie (Almanac)_EE (1).gif"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "d10dc339f01857bbacc0b47ed1964b257eea73dc",
+              "at": "2026-12-03T03:07:50Z",
+              "files": [
+                "animations.json",
+                "animations/Strongmanzombie (Almanac)_EE (1).gif"
               ],
               "clues": []
             }
