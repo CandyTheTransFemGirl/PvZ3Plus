@@ -1,12 +1,12 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 763,
+  "revision": 764,
   "level": 8,
   "stars": 21,
   "wins": 8,
   "losses": 6,
   "coins": 53740,
-  "wild": 450,
+  "wild": 100,
   "potion": 0,
   "wanted": null,
   "seeds": {
@@ -75,7 +75,7 @@
       "seen": false
     },
     "snowpea": {
-      "owned": false,
+      "owned": true,
       "seen": false
     },
     "solarpea": {
@@ -229,6 +229,28 @@
     },
     "sunflowerseed": {
       "owned": true
+    },
+    "electricpeashooter": {
+      "owned": true
+    },
+    "cabbagevolt": {
+      "owned": true
+    },
+    "buzzchoy": {
+      "owned": true
+    },
+    "quillshot": {
+      "owned": true
+    },
+    "gremonade": {
+      "owned": true
+    },
+    "bonkchoy": {
+      "owned": true
+    },
+    "threepeanut": {
+      "owned": true,
+      "planted": false
     }
   },
   "history": [
@@ -269,7 +291,19 @@
     "Sprout unlocked Lime-bomb (Tier 1) using 25 Wild Seeds.",
     "Sprout unlocked Spikeweed (Tier 1) using 25 Wild Seeds.",
     "Sprout unlocked Sun-shroom (Tier 1) using 25 Wild Seeds.",
-    "Sprout unlocked Tangle Kelp (Tier 1) using 25 Wild Seeds."
+    "Sprout unlocked Tangle Kelp (Tier 1) using 25 Wild Seeds.",
+    "Sprout unlocked electricpeashooter using base seeds and Wild Seeds.",
+    "Sprout unlocked cabbagevolt using base seeds and Wild Seeds.",
+    "Sprout unlocked buzzchoy using base seeds and Wild Seeds.",
+    "Sprout unlocked quillshot using base seeds and Wild Seeds.",
+    "Sprout unlocked snowpea using base seeds and Wild Seeds.",
+    "Sprout unlocked gremonade using base seeds and Wild Seeds.",
+    "Sprout unlocked bonkchoy using base seeds and Wild Seeds.",
+    "Sprout used Level 10 Dust on electricpeashooter.",
+    "Sprout used Level 10 Dust on cabbagevolt.",
+    "Sprout used Level 10 Dust on gatlingpea.",
+    "Sprout used Level 10 Dust on snowbellista.",
+    "Sprout used Level 10 Dust on threenut."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -30841,11 +30875,11 @@
     "zaptail": 2,
     "twinsunflower": 10,
     "devastater": 2,
-    "gatlingpea": 1,
+    "gatlingpea": 10,
     "repeater": 1,
     "juggernut": 2,
-    "threenut": 1,
-    "snowbellista": 1,
+    "threenut": 10,
+    "snowbellista": 10,
     "coldslaw": 1,
     "jumbrellaleaf": 1,
     "umbrellaleaf": 1,
@@ -30855,7 +30889,15 @@
     "limebomb": 1,
     "spikeweed": 1,
     "sunshroom": 1,
-    "tanglekelp": 1
+    "tanglekelp": 1,
+    "electricpeashooter": 10,
+    "cabbagevolt": 10,
+    "buzzchoy": 1,
+    "quillshot": 1,
+    "snowpea": 1,
+    "gremonade": 1,
+    "bonkchoy": 1,
+    "threepeanut": 10
   },
   "releaseRules": {
     "previewMinutes": 5,
@@ -31238,5 +31280,5 @@
   },
   "mulch": 4,
   "compost": 3,
-  "dust": 5
+  "dust": 0
 }
