@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 819,
+  "revision": 820,
   "level": 8,
   "stars": 21,
   "wins": 9,
@@ -9100,6 +9100,15 @@
             "createdAt": "2026-12-03T13:49:31.009Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATA_PUSH_E3212172FDF7CF69E50643F35664FA1C0E07B5D1"
+          },
+          {
+            "id": "data-push-f973dad124bfe29600ce6cc4b87547aee4ab026e",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: remastered-progress.json. Checking what changed.",
+            "createdAt": "2026-12-03T14:19:33.872Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_F973DAD124BFE29600CE6CC4B87547AEE4AB026E"
           }
         ],
         "typing": [],
@@ -9127,8 +9136,6 @@
         "maxMembers": 5,
         "dataPushes": {
           "seen": [
-            "9cf98fa8c949706de9a35eeaf78fe12880849de4",
-            "700f16c96ae6fedf6e8b666293aaf9093be3718b",
             "e43a0094b29df56d4c0e44260065eda845333a49",
             "59226f35e3fd720fc443a7a8227820a5d288cf1c",
             "b1504a78b65e1dd1d59dda89d297b1793341a3ef",
@@ -9426,9 +9433,28 @@
             "8681a81dac0b18aa445a155d7c019281839e80b0",
             "4c77c1dcd96790452e9a061c4a06171c8c71cc48",
             "74fd0566dd1718cf817a4e5e095840ac93fb6351",
-            "e3212172fdf7cf69e50643f35664fa1c0e07b5d1"
+            "e3212172fdf7cf69e50643f35664fa1c0e07b5d1",
+            "f973dad124bfe29600ce6cc4b87547aee4ab026e",
+            "3fb010b22aee99c5f05542beb25cd65a4c727d13"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "f973dad124bfe29600ce6cc4b87547aee4ab026e",
+              "at": "2026-12-03T13:59:28Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "3fb010b22aee99c5f05542beb25cd65a4c727d13",
+              "at": "2026-12-03T14:00:43Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
