@@ -1,12 +1,12 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 772,
+  "revision": 773,
   "level": 8,
   "stars": 21,
   "wins": 8,
   "losses": 6,
   "coins": 53740,
-  "wild": 100,
+  "wild": 0,
   "potion": 0,
   "wanted": null,
   "seeds": {
@@ -254,6 +254,12 @@
     },
     "suntower": {
       "owned": true
+    },
+    "prickerelweed": {
+      "owned": true
+    },
+    "puffshroom": {
+      "owned": true
     }
   },
   "history": [
@@ -307,7 +313,9 @@
     "Sprout used Level 10 Dust on gatlingpea.",
     "Sprout used Level 10 Dust on snowbellista.",
     "Sprout used Level 10 Dust on threenut.",
-    "Sprout unlocked Sun-tower (Tier 3) using 100 Sunflower Seeds."
+    "Sprout unlocked Sun-tower (Tier 3) using 100 Sunflower Seeds.",
+    "Sprout unlocked prickerelweed using base seeds and Wild Seeds.",
+    "Sprout unlocked puffshroom using base seeds and Wild Seeds."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -30956,7 +30964,9 @@
     "gremonade": 1,
     "bonkchoy": 1,
     "threepeanut": 10,
-    "suntower": 1
+    "suntower": 1,
+    "prickerelweed": 1,
+    "puffshroom": 1
   },
   "releaseRules": {
     "previewMinutes": 5,
