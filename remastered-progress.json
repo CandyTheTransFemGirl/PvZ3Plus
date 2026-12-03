@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 718,
+  "revision": 719,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -8360,6 +8360,33 @@
             "createdAt": "2026-12-03T04:30:17.311Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATA_PUSH_CE0B7E4298ABB5E0A686954DCBA0E899B0839CCA"
+          },
+          {
+            "id": "data-push-f49222072e60710c72078336eddd8f39289c0e55",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: Counterpunch (Almanac)_EE (1).gif, Surveillancezombie (Almanac)_EE.gif, Swissstallion - Walk_EE.gif, Weatherzombie (Almanac)_EE.gif, Yuzookatree (Almanac)_EE.gif. Checking what changed.",
+            "createdAt": "2026-12-03T04:40:53.817Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_F49222072E60710C72078336EDDD8F39289C0E55"
+          },
+          {
+            "id": "data-push-4003c0058c0f400b8b473280e130903706f57341",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: animations.json, animations/Counterpunch (Almanac)_EE (1).gif, animations/Surveillancezombie (Almanac)_EE.gif, animations/Swissstallion - Walk_EE.gif, animations/Weatherzombie (Almanac)_EE.gif, animations/Yuzookatree (Almanac)_EE.gif. Checking what changed.",
+            "createdAt": "2026-12-03T04:40:53.818Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_4003C0058C0F400B8B473280E130903706F57341"
+          },
+          {
+            "id": "data-push-e058ea6dd00bf72eba1904df8f12b1750d707b47",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: animations.json. Checking what changed.",
+            "createdAt": "2026-12-03T04:40:53.818Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_E058EA6DD00BF72EBA1904DF8F12B1750D707B47"
           }
         ],
         "typing": [],
@@ -8678,9 +8705,46 @@
             "786c0b4a6f7c0cfdbb6bdbac551eb58f021cb3b4",
             "1ea5cf7abe2cc23ecd4fef340c16bc76baf6a48f",
             "671a32315acbaf2a955e66597b789bee93ca7cba",
-            "0f129a6a03222a0007a37301a231ea6fe37f9074"
+            "0f129a6a03222a0007a37301a231ea6fe37f9074",
+            "f49222072e60710c72078336eddd8f39289c0e55",
+            "4003c0058c0f400b8b473280e130903706f57341",
+            "e058ea6dd00bf72eba1904df8f12b1750d707b47"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "f49222072e60710c72078336eddd8f39289c0e55",
+              "at": "2026-12-03T04:32:22Z",
+              "files": [
+                "Counterpunch (Almanac)_EE (1).gif",
+                "Surveillancezombie (Almanac)_EE.gif",
+                "Swissstallion - Walk_EE.gif",
+                "Weatherzombie (Almanac)_EE.gif",
+                "Yuzookatree (Almanac)_EE.gif"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "4003c0058c0f400b8b473280e130903706f57341",
+              "at": "2026-12-03T04:33:02Z",
+              "files": [
+                "animations.json",
+                "animations/Counterpunch (Almanac)_EE (1).gif",
+                "animations/Surveillancezombie (Almanac)_EE.gif",
+                "animations/Swissstallion - Walk_EE.gif",
+                "animations/Weatherzombie (Almanac)_EE.gif",
+                "animations/Yuzookatree (Almanac)_EE.gif"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "e058ea6dd00bf72eba1904df8f12b1750d707b47",
+              "at": "2026-12-03T04:33:33Z",
+              "files": [
+                "animations.json"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
