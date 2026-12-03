@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 875,
+  "revision": 876,
   "level": 8,
   "stars": 21,
   "wins": 9,
@@ -9540,6 +9540,24 @@
             "createdAt": "2026-12-03T20:07:47.647Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATAMINE_LIVE_CANDY_1796328467647_SLG0L63P86F"
+          },
+          {
+            "id": "data-push-a52f7e2f2c96c5ea0a83d2ee7ce661be428cc08a",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: Lilypad - Idle_EE.gif, Shrubzero_EE (1).gif, almanacentryunlock_arrowheads_EE.png, portrait_frostroot_EE.png, portrait_shrubzero_EE.png, portrait_yuzookatree_EE.png. Checking what changed.",
+            "createdAt": "2026-12-03T21:02:24.379Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_A52F7E2F2C96C5EA0A83D2EE7CE661BE428CC08A"
+          },
+          {
+            "id": "data-push-f8a81f7a1868225ab4fe65609efe44d3e9a76fdf",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: animations.json, animations/Lilypad - Idle_EE.gif, animations/Shrubzero_EE (1).gif. Checking what changed.",
+            "createdAt": "2026-12-03T21:02:24.382Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_F8A81F7A1868225AB4FE65609EFE44D3E9A76FDF"
           }
         ],
         "typing": [],
@@ -9567,8 +9585,6 @@
         "maxMembers": 5,
         "dataPushes": {
           "seen": [
-            "e443c0c111063480035aaa35730d49f5f396f519",
-            "5721e71b2d1b470bb4d6719bfecec211babdb906",
             "8ea73fb21b1dcddc0db3447a80e65667b8a52198",
             "4e71809438bc37e8c5c508bbee356f2c81e34a80",
             "b4b680862991ba700ac0b4ba724cd83748ed6046",
@@ -9866,9 +9882,35 @@
             "15a16dd9efd0da295538ecb7af2601f2f6b711bc",
             "ab8d28bfc18252e54cdf4088b0b1f09da3222b61",
             "416f278a201e0062d4ff59ab0d234eb25890eda4",
-            "f6ea248ecf9ff0c4017374366e29ce40fc53a0f1"
+            "f6ea248ecf9ff0c4017374366e29ce40fc53a0f1",
+            "a52f7e2f2c96c5ea0a83d2ee7ce661be428cc08a",
+            "f8a81f7a1868225ab4fe65609efe44d3e9a76fdf"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "a52f7e2f2c96c5ea0a83d2ee7ce661be428cc08a",
+              "at": "2026-12-03T20:58:39Z",
+              "files": [
+                "Lilypad - Idle_EE.gif",
+                "Shrubzero_EE (1).gif",
+                "almanacentryunlock_arrowheads_EE.png",
+                "portrait_frostroot_EE.png",
+                "portrait_shrubzero_EE.png",
+                "portrait_yuzookatree_EE.png"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "f8a81f7a1868225ab4fe65609efe44d3e9a76fdf",
+              "at": "2026-12-03T20:59:05Z",
+              "files": [
+                "animations.json",
+                "animations/Lilypad - Idle_EE.gif",
+                "animations/Shrubzero_EE (1).gif"
+              ],
+              "clues": []
+            }
+          ]
         },
         "activeInvestigation": {
           "id": "datamine-live-candy-1796328467647-slg0l63p86f",
