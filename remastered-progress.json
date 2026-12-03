@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 791,
+  "revision": 792,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -10805,7 +10805,25 @@
         }
       ],
       "shop": [],
-      "rewardTrack": [],
+      "rewardTrack": [
+        {
+          "id": "candy-1796278087034-r1hgd2y0xvs",
+          "title": "Reward 1",
+          "threshold": 175,
+          "plantId": "",
+          "reward": {
+            "coins": 50,
+            "wild": 25,
+            "gems": 0,
+            "points": 0,
+            "seeds": 50,
+            "xp": 0,
+            "currency": 0,
+            "seedId": "zaptail",
+            "xpId": ""
+          }
+        }
+      ],
       "rewardClaims": [],
       "points": 0,
       "balance": 0
