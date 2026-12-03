@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 811,
+  "revision": 812,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -9016,6 +9016,42 @@
             "createdAt": "2026-12-03T12:17:42.998Z",
             "replyTo": "datamine-live-candy-1796300248369-orp62ge9uf",
             "bodyStringId": "ID_CHAT_DATAMINE_RESULT_CANDY_1796300262998_KX98881UAK"
+          },
+          {
+            "id": "data-push-f16251ceda07e77f90e46a3b7628e79630d61e14",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: levelparam_diverpultzombie_EE.png, levelparam_hazmatzombie_EE.png, levelparam_swissstallion_EE.png, thunderchoystats.txt. Checking what changed.",
+            "createdAt": "2026-12-03T13:19:25.576Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_F16251CEDA07E77F90E46A3B7628E79630D61E14"
+          },
+          {
+            "id": "data-push-c1d42726e4372d72051bfe3c5abd2bf8a007a975",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-12-03T13:19:25.577Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_C1D42726E4372D72051BFE3C5ABD2BF8A007A975"
+          },
+          {
+            "id": "data-push-b698f8cda5ab38f635d5aa7263a85bb8f4d4271b",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: portraits.json. Checking what changed.",
+            "createdAt": "2026-12-03T13:19:25.577Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_B698F8CDA5AB38F635D5AA7263A85BB8F4D4271B"
+          },
+          {
+            "id": "data-push-8681a81dac0b18aa445a155d7c019281839e80b0",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: plant-stats.txt. Checking what changed.",
+            "createdAt": "2026-12-03T13:19:25.578Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_8681A81DAC0B18AA445A155D7C019281839E80B0"
           }
         ],
         "typing": [],
@@ -9043,12 +9079,6 @@
         "maxMembers": 5,
         "dataPushes": {
           "seen": [
-            "136ccfb82d4fb39c360d574ec5863c9725ed8f68",
-            "86ec6cadc7075b68c94291e0ee9afc775db5a455",
-            "55cf7f3b093e0a7e5c936af4241d52cb271be6bd",
-            "b4cb37a7d34c35d1ce39d447e83b0f097be80957",
-            "372985259d4a8d1e2fb995e64b2117cdf7b06a01",
-            "46f1f1c3b365eb3475cf56bdea9097f0b4b7687c",
             "682d4d4be0627520a849bd3fb7c977ca3e851ebe",
             "9cf98fa8c949706de9a35eeaf78fe12880849de4",
             "700f16c96ae6fedf6e8b666293aaf9093be3718b",
@@ -9342,9 +9372,67 @@
             "ff2036a2c320ae268f339a060f2ad0f56697a1a5",
             "89585011ab76d9d2ffe7653d366df6fecbddb15e",
             "c91d39eebe6fcc84cee99dcb92a2dc5f2d51dd40",
-            "6465c18eae45c730393da2c0a24a555ef1a32122"
+            "6465c18eae45c730393da2c0a24a555ef1a32122",
+            "f16251ceda07e77f90e46a3b7628e79630d61e14",
+            "c1d42726e4372d72051bfe3c5abd2bf8a007a975",
+            "b698f8cda5ab38f635d5aa7263a85bb8f4d4271b",
+            "8681a81dac0b18aa445a155d7c019281839e80b0",
+            "4c77c1dcd96790452e9a061c4a06171c8c71cc48",
+            "74fd0566dd1718cf817a4e5e095840ac93fb6351"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "f16251ceda07e77f90e46a3b7628e79630d61e14",
+              "at": "2026-12-03T12:23:37Z",
+              "files": [
+                "levelparam_diverpultzombie_EE.png",
+                "levelparam_hazmatzombie_EE.png",
+                "levelparam_swissstallion_EE.png",
+                "thunderchoystats.txt"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "c1d42726e4372d72051bfe3c5abd2bf8a007a975",
+              "at": "2026-12-03T12:26:57Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "b698f8cda5ab38f635d5aa7263a85bb8f4d4271b",
+              "at": "2026-12-03T12:27:05Z",
+              "files": [
+                "portraits.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "8681a81dac0b18aa445a155d7c019281839e80b0",
+              "at": "2026-12-03T12:59:25Z",
+              "files": [
+                "plant-stats.txt"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "4c77c1dcd96790452e9a061c4a06171c8c71cc48",
+              "at": "2026-12-03T13:01:40Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "74fd0566dd1718cf817a4e5e095840ac93fb6351",
+              "at": "2026-12-03T13:13:44Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
