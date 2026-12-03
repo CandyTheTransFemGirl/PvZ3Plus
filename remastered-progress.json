@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 889,
+  "revision": 890,
   "level": 8,
   "stars": 21,
   "wins": 9,
@@ -9669,6 +9669,24 @@
             "createdAt": "2026-12-03T21:50:54.501Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATA_PUSH_F5E5D8A86C02617CCD830BB816D31CFE8F968BE2"
+          },
+          {
+            "id": "data-push-0b245dcc3761711c735fef44cf769cfef2540470",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: animations.json, index.html, portraits.json, remastered-progress.json. Checking what changed.",
+            "createdAt": "2026-12-03T21:58:38.513Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_0B245DCC3761711C735FEF44CF769CFEF2540470"
+          },
+          {
+            "id": "data-push-5d8c9366719f69099c152d55104e0bf1e3f3a235",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: animations.json. Checking what changed.",
+            "createdAt": "2026-12-03T21:58:38.514Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_5D8C9366719F69099C152D55104E0BF1E3F3A235"
           }
         ],
         "typing": [],
@@ -9696,8 +9714,6 @@
         "maxMembers": 5,
         "dataPushes": {
           "seen": [
-            "21341f66d131ee2133ab98750bf3a5d6f00f96ac",
-            "c63dbed348350c8cfd738f8dfafb70d618dc1fc2",
             "e05834ff340c9da2201a1a45451089fa5f8463e7",
             "36e77ad3036ee19da05bbc5b1c9b3ea2809b29d9",
             "c6d5a13e378fa48f12f81c8cf93d3bdaf60de461",
@@ -9995,9 +10011,31 @@
             "50cf1131983bae64c118187de6860a7d2db1eaf8",
             "74c0e10d5b37dd7492d662b387c1ce0368fa6076",
             "0721e456aac49b09d95432411f840417cd6e895f",
-            "f5e5d8a86c02617ccd830bb816d31cfe8f968be2"
+            "f5e5d8a86c02617ccd830bb816d31cfe8f968be2",
+            "0b245dcc3761711c735fef44cf769cfef2540470",
+            "5d8c9366719f69099c152d55104e0bf1e3f3a235"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "0b245dcc3761711c735fef44cf769cfef2540470",
+              "at": "2026-12-03T21:54:26Z",
+              "files": [
+                "animations.json",
+                "index.html",
+                "portraits.json",
+                "remastered-progress.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "5d8c9366719f69099c152d55104e0bf1e3f3a235",
+              "at": "2026-12-03T21:54:49Z",
+              "files": [
+                "animations.json"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
