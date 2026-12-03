@@ -1,17 +1,18 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 848,
+  "revision": 849,
   "level": 8,
   "stars": 21,
   "wins": 9,
   "losses": 7,
-  "coins": 53750,
-  "wild": 0,
+  "coins": 330050,
+  "wild": 276300,
   "potion": 0,
   "wanted": null,
   "seeds": {
     "wallnut": 50,
-    "sunflower": 835
+    "sunflower": 835,
+    "zaptail": 276300
   },
   "records": {
     "cabbagepult": {
@@ -480,11 +481,12 @@
     "freeUnlockRank": 17,
     "premiumUnlockRank": 0,
     "maxRank": 20,
-    "rank": 0,
-    "points": 0,
+    "rank": 1,
+    "points": 155,
     "premium": true,
     "claimed": [
-      "premium:0"
+      "premium:0",
+      "premium:1"
     ],
     "exclusiveUnlock": true,
     "seedUnlockAllowed": false,
@@ -651,7 +653,8 @@
       5670,
       6025
     ],
-    "skipCostGems": 170
+    "skipCostGems": 170,
+    "loginQuestClaimed": true
   },
   "plantPassRules": {
     "featuredPlantUnlock": "pass-only while featured pass active",
@@ -955,11 +958,12 @@
       "title": "2764",
       "body": "1.",
       "deliverAt": "2026-12-03T18:04:45.852Z",
-      "read": false,
-      "claimed": false,
+      "read": true,
+      "claimed": true,
       "rewards": {
         "gems": 27164
-      }
+      },
+      "claimedAt": "2026-12-03T18:09:32.230Z"
     }
   ],
   "temporaryPlantAccess": [],
@@ -30987,7 +30991,7 @@
     "requiresOwnedFusionIngredients": true,
     "temporaryAccessCounts": false
   },
-  "gems": 465,
+  "gems": 276499,
   "releaseSchedule": {
     "keylyepie": {
       "updateLabel": "Sewer Expansion Update",
@@ -31312,6 +31316,13 @@
         "at": "2026-12-03T05:29:59.065Z",
         "price": 465,
         "currency": "gems"
+      },
+      {
+        "offerId": "candy-1796320943824-rbi15loakpm",
+        "playerId": "assistant-player",
+        "at": "2026-12-03T18:09:32.230Z",
+        "price": 27630,
+        "currency": "gems"
       }
     ],
     "rules": {
@@ -31466,8 +31477,8 @@
     "customContent": false,
     "statsSource": "reference/decoded/36.0.95/unit-stats.json"
   },
-  "meteorShards": 95754,
-  "meteorChunks": 8760,
+  "meteorShards": 372054,
+  "meteorChunks": 285060,
   "upgradeCosts": {
     "1": {
       "2": {
@@ -32058,9 +32069,9 @@
       "rewardTrackPending": true
     }
   },
-  "mulch": 4,
-  "compost": 3,
-  "dust": 0,
+  "mulch": 276304,
+  "compost": 276303,
+  "dust": 276300,
   "lawnPatrol": {
     "balloonatic": {
       "level": 1,
