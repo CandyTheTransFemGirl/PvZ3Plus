@@ -60,7 +60,7 @@ jobs:
               if key not in ranks or rank>ranks[key]:
                   mapping[key]='./'+quote(p.as_posix(),safe='/')
                   ranks[key]=rank
-          aliases={"slaybells":"bovinebells","windchiller":"shrubzero","arrowheads":"arrowhead","weatherwoman":"weatherzombie","counterpunchzombie":"counterpunch","burstthistle":"burstthistleattack"}
+          aliases={"slaybells":"bovinebells","windchiller":"shrubzero","arrowheads":"arrowhead","weatherwoman":"weatherzombie","counterpunchzombie":"counterpunch","burstthistle":"burstthistleattack","electrician":"electricianzombieeletrician","iceclimberzombie":"iceclimber"}
           for target, source in aliases.items():
               if source in mapping and target not in mapping:
                   mapping[target]=mapping[source]
