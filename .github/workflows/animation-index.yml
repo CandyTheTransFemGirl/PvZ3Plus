@@ -60,8 +60,10 @@ jobs:
               if key not in ranks or rank>ranks[key]:
                   mapping[key]='./'+quote(p.as_posix(),safe='/')
                   ranks[key]=rank
-          if 'bovinebells' in mapping:
-              mapping['slaybells']=mapping['bovinebells']
+          aliases={"slaybells":"bovinebells","windchiller":"shrubzero","arrowheads":"arrowhead","weatherwoman":"weatherzombie","counterpunchzombie":"counterpunch","burstthistle":"burstthistleattack"}
+          for target, source in aliases.items():
+              if source in mapping and target not in mapping:
+                  mapping[target]=mapping[source]
           Path('animations.json').write_text(json.dumps(mapping,indent=2,sort_keys=True)+'\n')
           print(json.dumps(mapping,indent=2))
           PY
