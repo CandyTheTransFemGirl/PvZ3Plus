@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 802,
+  "revision": 803,
   "level": 8,
   "stars": 21,
   "wins": 8,
@@ -10948,7 +10948,70 @@
       ],
       "rewardClaims": [],
       "points": 0,
-      "balance": 0
+      "balance": 0,
+      "levels": {
+        "1": {
+          "level": 1,
+          "name": "Campgrounds Endless",
+          "lawn": "Campground",
+          "rules": "Every 5 minutes you survive you get 100 Event Quest points!\nYou have zapture Tangle-pult and tingling pult available even if not unlocked.\nThe zombies go up by +1 level Every 10 waves.",
+          "layout": "",
+          "updatedAt": "2026-12-03T06:17:29.213Z",
+          "zombies": [
+            {
+              "id": "hiker",
+              "level": 1,
+              "count": 1
+            },
+            {
+              "id": "hikerconehead",
+              "level": 1,
+              "count": 1
+            },
+            {
+              "id": "hikerbuckethead",
+              "level": 1,
+              "count": 1
+            },
+            {
+              "id": "canoezombie",
+              "level": 1,
+              "count": 1
+            },
+            {
+              "id": "zscoutleader",
+              "level": 1,
+              "count": 1
+            },
+            {
+              "id": "zscoutimpflag",
+              "level": 1,
+              "count": 1
+            },
+            {
+              "id": "lumberjack",
+              "level": 1,
+              "count": 1
+            }
+          ],
+          "hazards": [
+            {
+              "type": "Water",
+              "count": 10,
+              "placement": "Random"
+            }
+          ],
+          "rewards": [
+            {
+              "condition": "firstClear",
+              "type": "eventPoints",
+              "plantId": "",
+              "amount": 275,
+              "custom": ""
+            }
+          ]
+        }
+      }
     }
   },
   "npcResponseQueue": [],
