@@ -1,16 +1,17 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 731,
+  "revision": 732,
   "level": 8,
   "stars": 21,
   "wins": 8,
   "losses": 6,
-  "coins": 9550,
-  "wild": 0,
+  "coins": 12615,
+  "wild": 75,
   "potion": 0,
   "wanted": null,
   "seeds": {
-    "wallnut": 50
+    "wallnut": 50,
+    "sunflower": 225
   },
   "records": {
     "cabbagepult": {
@@ -245,7 +246,8 @@
     "Sprout claimed Candy's starter T3 mailbox gift: 10 Wild Seeds, 90 Meteorite Shards, 20 Meteorite Chunks, 3 Mulch and 3 Compost. Gatling Pea already granted by admin.",
     "Sprout claimed remaining Candy gifts: Oops. {\"coins\":13000,\"wild\":10,\"gems\":15,\"meteorShards\":12,\"meteorChunks\":60}; Wheel results {\"seeds\":{\"wallnut\":100}}. Repeater and Jugger-nut already unlocked by admin.",
     "Sprout prepared for Reflection Problems! Upgraded cabbagepult to level 3, slawslinger to level 2, juggernut to level 2, zaptail to level 2, wallnut to level 3. Spent 3600 coins and 325 Meteorite Shards.",
-    "Sprout unlocked Three-nut (Tier 3) using 75 Wall-nut Seeds and 25 Wild Seeds."
+    "Sprout unlocked Three-nut (Tier 3) using 75 Wall-nut Seeds and 25 Wild Seeds.",
+    "Sprout claimed rewards from Dirt Sheet Update and Dirt Sheet Update Notice."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -257,10 +259,22 @@
         "Yuzooka Tree",
         "Burst Thistle",
         "Plantern",
+        "4-Leaf Blover",
+        "Arrowheads",
+        "56-Leaf Blover",
+        "Canopea",
+        "Celery Stalker",
+        "Chomper",
+        "Explode-o-nut",
         "Brieologist",
-        "Bungee Zombie"
+        "Bungee Zombie",
+        "Electrician",
+        "Rolling Cheese Imp",
+        "Weather Woman",
+        "Needler Zombie",
+        "Drone Imp"
       ],
-      "plantCount": 10,
+      "plantCount": 11,
       "zombieCount": 7,
       "confirmed": true,
       "releaseAt": "2026-12-03T21:00:00Z"
@@ -783,7 +797,7 @@
       "body": "Content Update 2 is near! \nSo here's the rest of the list: \n4-Leaf Blover\nArrowheads\n56-Leaf Blover\nCanopea\nCelery Stalker\nChomper\nExplode-o-nut\nZombies: \nElectrician\nRolling Cheese Imp\nWeather Woman\nNeedler Zombie",
       "deliverAt": "2026-12-03T04:51:47.502Z",
       "read": true,
-      "claimed": false,
+      "claimed": true,
       "rewards": {
         "coins": 3000,
         "wild": 50,
@@ -807,7 +821,7 @@
       "body": "We added an extra plant and as for the 7th zombie.. it is.. Drone Imp.\nNot just drone imp but... that's a surprise for later ehehe~",
       "deliverAt": "2026-12-03T04:55:45.289Z",
       "read": true,
-      "claimed": false,
+      "claimed": true,
       "rewards": {
         "coins": 65,
         "wild": 25,
@@ -29959,7 +29973,7 @@
     "requiresOwnedFusionIngredients": true,
     "temporaryAccessCounts": false
   },
-  "gems": 215,
+  "gems": 465,
   "releaseSchedule": {
     "keylyepie": {
       "updateLabel": "Sewer Expansion Update",
@@ -30018,6 +30032,114 @@
     },
     "iceclimberzombie": {
       "releaseAt": "2026-12-12T18:00:00Z"
+    },
+    "lilypad": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "plantObtainableAt": "2026-12-03T21:00:00Z"
+    },
+    "yuzookatree": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "plantObtainableAt": "2026-12-03T21:00:00Z"
+    },
+    "burstthistle": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "plantObtainableAt": "2026-12-03T21:00:00Z"
+    },
+    "plantern": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "plantObtainableAt": "2026-12-03T21:00:00Z"
+    },
+    "fourleafblover": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "plantObtainableAt": "2026-12-03T21:00:00Z"
+    },
+    "arrowheads": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "plantObtainableAt": "2026-12-03T21:00:00Z"
+    },
+    "56leafblover": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "plantObtainableAt": "2026-12-03T21:00:00Z"
+    },
+    "canopea": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "plantObtainableAt": "2026-12-03T21:00:00Z"
+    },
+    "celerystalker": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "plantObtainableAt": "2026-12-03T21:00:00Z"
+    },
+    "chomper": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "plantObtainableAt": "2026-12-03T21:00:00Z"
+    },
+    "explodeonut": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "plantObtainableAt": "2026-12-03T21:00:00Z"
+    },
+    "brieologist": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "zombieEncounterableAt": "2026-12-03T21:00:00Z"
+    },
+    "bungeezombie": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "zombieEncounterableAt": "2026-12-03T21:00:00Z"
+    },
+    "electrician": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "zombieEncounterableAt": "2026-12-03T21:00:00Z"
+    },
+    "rollingcheeseimp": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "zombieEncounterableAt": "2026-12-03T21:00:00Z"
+    },
+    "weatherwoman": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "zombieEncounterableAt": "2026-12-03T21:00:00Z"
+    },
+    "needlerzombie": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "zombieEncounterableAt": "2026-12-03T21:00:00Z"
+    },
+    "droneimp": {
+      "releaseAt": "2026-12-03T21:00:00Z",
+      "updateLabel": "Content Update 2",
+      "confirmed": true,
+      "zombieEncounterableAt": "2026-12-03T21:00:00Z"
     }
   },
   "adventureMaxLevel": null,
@@ -30187,7 +30309,14 @@
     "enabled": false
   },
   "waitingChat": [],
-  "universeRoster": [],
+  "universeRoster": [
+    {
+      "id": "needlerzombie",
+      "name": "Needler Zombie",
+      "type": "zombies",
+      "group": "Upcoming"
+    }
+  ],
   "remastered": {
     "startingPlants": [
       "sunflower",
@@ -30197,8 +30326,8 @@
     "customContent": false,
     "statsSource": "reference/decoded/36.0.95/unit-stats.json"
   },
-  "meteorShards": 27,
-  "meteorChunks": 165,
+  "meteorShards": 752,
+  "meteorChunks": 355,
   "upgradeCosts": {
     "1": {
       "2": {
@@ -30767,6 +30896,6 @@
       "rewardTrackPending": true
     }
   },
-  "mulch": 3,
+  "mulch": 4,
   "compost": 3
 }
