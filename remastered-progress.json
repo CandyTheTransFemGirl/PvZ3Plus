@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 824,
+  "revision": 825,
   "level": 8,
   "stars": 21,
   "wins": 9,
@@ -9127,6 +9127,24 @@
             "createdAt": "2026-12-03T14:31:24.762Z",
             "replyTo": "datamine-live-candy-1796308015735-5kwfzxzc2yo",
             "bodyStringId": "ID_CHAT_DATAMINE_RESULT_CANDY_1796308284762_AZPFSPRL7"
+          },
+          {
+            "id": "data-push-42ae2ef1bb9071ed1d94295002c62327d531d2aa",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: morestats.txt. Checking what changed.",
+            "createdAt": "2026-12-03T14:31:37.519Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_42AE2EF1BB9071ED1D94295002C62327D531D2AA"
+          },
+          {
+            "id": "data-push-24bf4d466edcaa238fdb393964379f8c5ef8292f",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-12-03T14:31:37.520Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_24BF4D466EDCAA238FDB393964379F8C5EF8292F"
           }
         ],
         "typing": [],
@@ -9154,9 +9172,6 @@
         "maxMembers": 5,
         "dataPushes": {
           "seen": [
-            "e43a0094b29df56d4c0e44260065eda845333a49",
-            "59226f35e3fd720fc443a7a8227820a5d288cf1c",
-            "b1504a78b65e1dd1d59dda89d297b1793341a3ef",
             "9ab5031bfd59c25dd60a97c66140d6b12784453c",
             "72adf4d5cd911827fd27f40a05eb81e546078629",
             "68385f86b024ad78bb5ec60e518075ec4b35843d",
@@ -9453,9 +9468,37 @@
             "74fd0566dd1718cf817a4e5e095840ac93fb6351",
             "e3212172fdf7cf69e50643f35664fa1c0e07b5d1",
             "f973dad124bfe29600ce6cc4b87547aee4ab026e",
-            "3fb010b22aee99c5f05542beb25cd65a4c727d13"
+            "3fb010b22aee99c5f05542beb25cd65a4c727d13",
+            "42ae2ef1bb9071ed1d94295002c62327d531d2aa",
+            "24bf4d466edcaa238fdb393964379f8c5ef8292f",
+            "05ae86787224704ff9eabe9a8166d8078c86711b"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "42ae2ef1bb9071ed1d94295002c62327d531d2aa",
+              "at": "2026-12-03T14:27:10Z",
+              "files": [
+                "morestats.txt"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "24bf4d466edcaa238fdb393964379f8c5ef8292f",
+              "at": "2026-12-03T14:29:46Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "05ae86787224704ff9eabe9a8166d8078c86711b",
+              "at": "2026-12-03T14:30:02Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
