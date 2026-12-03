@@ -1,12 +1,12 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 756,
+  "revision": 757,
   "level": 8,
   "stars": 21,
   "wins": 8,
   "losses": 6,
-  "coins": 53615,
-  "wild": 475,
+  "coins": 53740,
+  "wild": 575,
   "potion": 0,
   "wanted": null,
   "seeds": {
@@ -263,7 +263,8 @@
     "Sprout purchased Having trouble making a choice?.",
     "Sprout purchased Premium Plant Pass.",
     "Sprout purchased Mega Sunflower Upgrade Pack!.",
-    "Sprout upgraded Twin Sunflower to level 10 using base Sunflower Seeds."
+    "Sprout upgraded Twin Sunflower to level 10 using base Sunflower Seeds.",
+    "Sprout claimed Your LVL 10 prize."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -864,14 +865,15 @@
       "title": "Your LVL 10 prize.",
       "body": "Have fun lol.\nThese get an plant to level 10. Choose wisely.",
       "deliverAt": "2026-12-03T05:31:54.674Z",
-      "read": false,
-      "claimed": false,
+      "read": true,
+      "claimed": true,
       "rewards": {
         "coins": 125,
         "wild": 100,
         "gems": 50,
         "dust": 5
-      }
+      },
+      "claimedAt": "2026-12-03T05:32:33.361Z"
     }
   ],
   "temporaryPlantAccess": [],
@@ -30160,7 +30162,7 @@
     "requiresOwnedFusionIngredients": true,
     "temporaryAccessCounts": false
   },
-  "gems": 415,
+  "gems": 465,
   "releaseSchedule": {
     "keylyepie": {
       "updateLabel": "Sewer Expansion Update",
@@ -31189,5 +31191,6 @@
     }
   },
   "mulch": 4,
-  "compost": 3
+  "compost": 3,
+  "dust": 5
 }
