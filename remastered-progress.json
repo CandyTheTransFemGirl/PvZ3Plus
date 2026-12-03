@@ -1,10 +1,10 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 816,
+  "revision": 817,
   "level": 8,
   "stars": 21,
-  "wins": 8,
-  "losses": 6,
+  "wins": 9,
+  "losses": 7,
   "coins": 53740,
   "wild": 0,
   "potion": 0,
@@ -20,7 +20,7 @@
     },
     "iceberglettuce": {
       "owned": true,
-      "seen": false
+      "seen": true
     },
     "peashooter": {
       "owned": true,
@@ -76,7 +76,7 @@
     },
     "snowpea": {
       "owned": true,
-      "seen": false
+      "seen": true
     },
     "solarpea": {
       "owned": false,
@@ -212,20 +212,23 @@
     },
     "umbrellaleaf": {
       "owned": true,
-      "seen": false
+      "seen": true
     },
     "threenut": {
       "owned": true,
       "planted": false
     },
     "snowbellista": {
-      "owned": true
+      "owned": true,
+      "seen": true
     },
     "coldslaw": {
-      "owned": true
+      "owned": true,
+      "seen": true
     },
     "jumbrellaleaf": {
-      "owned": true
+      "owned": true,
+      "seen": true
     },
     "sunflowerseed": {
       "owned": true
@@ -260,6 +263,22 @@
     },
     "puffshroom": {
       "owned": true
+    },
+    "volcanobrowncoat": {
+      "owned": false,
+      "seen": true
+    },
+    "volcanoconehead": {
+      "owned": false,
+      "seen": true
+    },
+    "volcanobuckethead": {
+      "owned": false,
+      "seen": true
+    },
+    "balloonatic": {
+      "owned": false,
+      "seen": true
     }
   },
   "history": [
@@ -315,7 +334,8 @@
     "Sprout used Level 10 Dust on threenut.",
     "Sprout unlocked Sun-tower (Tier 3) using 100 Sunflower Seeds.",
     "Sprout unlocked prickerelweed using base seeds and Wild Seeds.",
-    "Sprout unlocked puffshroom using base seeds and Wild Seeds."
+    "Sprout unlocked puffshroom using base seeds and Wild Seeds.",
+    "Sprout lost Balloonatic Lawn Patrol Level 1 on the first simulated attempt, then cleared it on retry (19 waves, 85 zombies defeated, including 3 Balloonatics)."
   ],
   "xp": {},
   "upcomingUpdates": [
@@ -31827,5 +31847,26 @@
   },
   "mulch": 4,
   "compost": 3,
-  "dust": 0
+  "dust": 0,
+  "lawnPatrol": {
+    "balloonatic": {
+      "level": 1,
+      "highestCleared": 1,
+      "attempts": 2,
+      "wins": 1,
+      "losses": 1,
+      "lastResult": {
+        "level": 1,
+        "result": "victory",
+        "simulated": true,
+        "durationSeconds": 312.75,
+        "wavesCleared": 19,
+        "zombiesDefeated": 85,
+        "balloonaticsDefeated": 3,
+        "sunRemaining": 2494,
+        "blasts": 8,
+        "blastsBlocked": 4
+      }
+    }
+  }
 }
