@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 898,
+  "revision": 899,
   "level": 8,
   "stars": 21,
   "wins": 9,
@@ -9745,6 +9745,15 @@
             "createdAt": "2026-12-04T15:05:25.649Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATA_PUSH_B327A33A4670422548257EEF5BF39D4A44E5512D"
+          },
+          {
+            "id": "data-push-6b4e7dc19f48b99d302ce70830c236c84582e980",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-12-04T15:08:50.657Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_6B4E7DC19F48B99D302CE70830C236C84582E980"
           }
         ],
         "typing": [],
@@ -9772,7 +9781,6 @@
         "maxMembers": 5,
         "dataPushes": {
           "seen": [
-            "c2407457962c18f8e11f2f4d47a2f84108fdbf4c",
             "bddcbf9f3e628fc6cbe7be4f0acdf83209141ec4",
             "f6771ffe8ecdcbe9ec2b9eb5d63accce3271fb15",
             "103f36aa232d45cdc111666559cec370db179cde",
@@ -10071,9 +10079,19 @@
             "6e2fa1cc0dffd271c3358d61994a621547d27766",
             "7a4b5e509051d77e0d984df166af56e184441781",
             "b327a33a4670422548257eef5bf39d4a44e5512d",
-            "3af30da59c5173ad6a8511dceeda09f17c70c634"
+            "3af30da59c5173ad6a8511dceeda09f17c70c634",
+            "6b4e7dc19f48b99d302ce70830c236c84582e980"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "6b4e7dc19f48b99d302ce70830c236c84582e980",
+              "at": "2026-12-04T15:07:56Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            }
+          ]
         }
       }
     ],
