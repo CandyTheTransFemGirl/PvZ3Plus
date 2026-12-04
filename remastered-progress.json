@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 925,
+  "revision": 926,
   "level": 8,
   "stars": 21,
   "wins": 9,
@@ -9934,6 +9934,15 @@
             "createdAt": "2026-12-04T15:36:29.424Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATAMINE_LIVE_CANDY_1796398589423_WWQBDRYK8L"
+          },
+          {
+            "id": "data-push-05b0df07df56fc5ad5a034b0d8fd86bb359f9380",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-12-04T15:40:36.416Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_05B0DF07DF56FC5AD5A034B0D8FD86BB359F9380"
           }
         ],
         "typing": [],
@@ -9961,8 +9970,6 @@
         "maxMembers": 5,
         "dataPushes": {
           "seen": [
-            "c73f52e6224ea1553d832117401097642973ed39",
-            "50600379f3dde5c519da88692b9e8dba511cfb11",
             "1fbbcdb503ddb58998b69a74c8f863cb6d82497e",
             "a47ec654139894c6df6046cfc38dfda7bf94d559",
             "9ee63841cab0a6f9fa9da6abacff92af6912ff32",
@@ -10260,9 +10267,28 @@
             "fdeb94b55a26bf4eb1b343990cb31b470374bbc9",
             "12a77fc4f7316b3804d15711e569c6e2e5ed54a6",
             "42058f6112f10643cec8d213cee76b18d6b748a9",
-            "2843b06d45de50bd63108fbbf9f659e3f2065caa"
+            "2843b06d45de50bd63108fbbf9f659e3f2065caa",
+            "05b0df07df56fc5ad5a034b0d8fd86bb359f9380",
+            "b64a3f9ccdc7cf1555d2aa02031d89570ac8fc93"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "05b0df07df56fc5ad5a034b0d8fd86bb359f9380",
+              "at": "2026-12-04T15:37:42Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "b64a3f9ccdc7cf1555d2aa02031d89570ac8fc93",
+              "at": "2026-12-04T15:39:09Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            }
+          ]
         },
         "activeInvestigation": {
           "id": "datamine-live-candy-1796398589423-wwqbdryk8l",
