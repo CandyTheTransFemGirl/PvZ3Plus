@@ -1,6 +1,6 @@
 {
   "format": "PvZ3PlusAdventureV1",
-  "revision": 953,
+  "revision": 954,
   "level": 0,
   "stars": 0,
   "wins": 0,
@@ -9577,6 +9577,42 @@
             "createdAt": "2026-12-11T03:50:51.834Z",
             "replyTo": null,
             "bodyStringId": "ID_CHAT_DATAMINE_LIVE_CANDY_1796961051834_GN2LMWZTBDK"
+          },
+          {
+            "id": "data-push-36bef4b16804b6efb6a89d35225ab5556aec2374",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: portraits.json. Checking what changed.",
+            "createdAt": "2026-12-11T04:18:41.552Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_36BEF4B16804B6EFB6A89D35225AB5556AEC2374"
+          },
+          {
+            "id": "data-push-4d597699f0f3044625af8e934624b32290896604",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: assets/almanacentryunlock_lilypad_EE.png, assets/portrait_lilypad_EE.png. Checking what changed.",
+            "createdAt": "2026-12-11T04:18:41.552Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_4D597699F0F3044625AF8E934624B32290896604"
+          },
+          {
+            "id": "data-push-5988035d75800639e5f07a04710f91c402688e06",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: index.html. Checking what changed.",
+            "createdAt": "2026-12-11T04:18:41.553Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_5988035D75800639E5F07A04710F91C402688E06"
+          },
+          {
+            "id": "data-push-2783fe150db61fec34464f294d87b7f049f7f28a",
+            "senderId": "generated-4-1",
+            "sender": "MossPop72",
+            "body": "Data Push detected: remastered-progress.json. Checking what changed.",
+            "createdAt": "2026-12-11T04:18:41.553Z",
+            "replyTo": null,
+            "bodyStringId": "ID_CHAT_DATA_PUSH_2783FE150DB61FEC34464F294D87B7F049F7F28A"
           }
         ],
         "typing": [],
@@ -9604,11 +9640,6 @@
         "maxMembers": 5,
         "dataPushes": {
           "seen": [
-            "04c40934ab132151571d9aaa8a1f488fe70886fa",
-            "bbc1e7366657955715f974faacf8683c1885fa4e",
-            "6a6b9660e36c8495dd5b70084cc3dcc4bbe1b501",
-            "7e86a4ede0a78dfd360bf44fc877c6c02fc2cce1",
-            "5f8f2abd006a5aa3bb3ac75d4e1b6d3a8d17179f",
             "658ce3c9fde20b0c80e53bb4cb2bb2955153a5f3",
             "d0ff85279fc8f7259f28925b44edb82c4950bb0f",
             "c73f8ec7e0fcece3255c9a669fcfd1e07b36078f",
@@ -9903,9 +9934,56 @@
             "300b2650307f720f11b55fa5655750d1dfb53488",
             "4b60fe699232f9ae3014e0552afed378994629a8",
             "42d969d62f178020605210737df8c7beab17e990",
-            "ff2a96e941d3b246f6cd116f3177d5bec2786f2d"
+            "ff2a96e941d3b246f6cd116f3177d5bec2786f2d",
+            "36bef4b16804b6efb6a89d35225ab5556aec2374",
+            "4d597699f0f3044625af8e934624b32290896604",
+            "1775655fd0aa4f2ab5602148599af0774f1efbd6",
+            "5988035d75800639e5f07a04710f91c402688e06",
+            "2783fe150db61fec34464f294d87b7f049f7f28a"
           ],
-          "queue": []
+          "queue": [
+            {
+              "sha": "36bef4b16804b6efb6a89d35225ab5556aec2374",
+              "at": "2026-12-11T03:57:33Z",
+              "files": [
+                "portraits.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "4d597699f0f3044625af8e934624b32290896604",
+              "at": "2026-12-11T03:58:12Z",
+              "files": [
+                "assets/almanacentryunlock_lilypad_EE.png",
+                "assets/portrait_lilypad_EE.png"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "1775655fd0aa4f2ab5602148599af0774f1efbd6",
+              "at": "2026-12-11T04:03:42Z",
+              "files": [
+                "portraits.json"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "5988035d75800639e5f07a04710f91c402688e06",
+              "at": "2026-12-11T04:03:46Z",
+              "files": [
+                "index.html"
+              ],
+              "clues": []
+            },
+            {
+              "sha": "2783fe150db61fec34464f294d87b7f049f7f28a",
+              "at": "2026-12-11T04:18:31Z",
+              "files": [
+                "remastered-progress.json"
+              ],
+              "clues": []
+            }
+          ]
         },
         "activeInvestigation": {
           "id": "datamine-live-candy-1796961051834-gn2lmwztbdk",
